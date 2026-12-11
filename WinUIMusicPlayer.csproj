@@ -20,15 +20,12 @@
     <Nullable>enable</Nullable>
 	<!-- 本地诊断、回归工程及其生成文件不属于主程序；Git 忽略规则不影响 SDK 默认扫描。 -->
 	<DefaultItemExcludes>$(DefaultItemExcludes);artifacts\**;_tools\**</DefaultItemExcludes>
-	<WindowsAppSDKSelfContained>true</WindowsAppSDKSelfContained>
+	<!-- 改用系统已安装的 WindowsAppRuntime 2.7，避免自包含运行时的初始化崩溃 -->
+	<WindowsAppSDKSelfContained>false</WindowsAppSDKSelfContained>
   </PropertyGroup>
   <ItemGroup>
-    <None Remove="Assets\default_cover_black.png" />
-    <None Remove="Assets\default_cover_white.png" />
-    <None Remove="Assets\last.ico" />
-    <None Remove="Assets\next.ico" />
-    <None Remove="Assets\play.ico" />
-    <None Remove="Assets\stop.ico" />
+    <None Remove="Assets\*.png" />
+    <None Remove="Assets\*.ico" />
     <None Remove="Controls\ImageSwitcher.xaml" />
     <None Remove="Controls\ShortcutTextBox.xaml" />
     <None Remove="Controls\LyricsLineControl.xaml" />
@@ -63,12 +60,10 @@
   </ItemGroup>
 
   <ItemGroup>
-    <Content Include="Assets\SplashScreen.scale-200.png" />
-    <Content Include="Assets\LockScreenLogo.scale-200.png" />
-    <Content Include="Assets\Square150x150Logo.scale-200.png" />
-    <Content Include="Assets\Square44x44Logo.scale-200.png" />
-    <Content Include="Assets\Square44x44Logo.targetsize-24_altform-unplated.png" />
-    <Content Include="Assets\Wide310x150Logo.scale-200.png" />
+    <!-- 打包与本地注册都要求图标、磁贴图、启动图随产物落地：
+         缺文件会让托盘图标与任务栏缩略图按钮取图失败，进而拖垮整个进程。 -->
+    <Content Include="Assets\*.png" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+    <Content Include="Assets\*.ico" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
   </ItemGroup>
 
   <ItemGroup>

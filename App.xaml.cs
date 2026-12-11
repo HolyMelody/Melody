@@ -212,6 +212,8 @@ namespace WinUIMusicPlayer
         private readonly SingleInstanceEndpoint _activation;
         private readonly Task<IHost> _hostInitialization;
         private readonly Action<Exception> _exitInitializationFailure;
+        private static readonly object _firstChanceLock = new object();
+        private static int _firstChanceCount;
 
         public static ILogger<T> GetLogger<T>()
         {
@@ -272,6 +274,33 @@ namespace WinUIMusicPlayer
             CrashReportingService.OnFatalException();
         }
 
+        private void CurrentDomain_FirstChanceException(object? sender, System.Runtime.ExceptionServices.FirstChanceExceptionEventArgs e)
+        {
+            // 诊断用：致命 FailFast 之前往往只有一次首次机会异常，必须落地到磁盘，不能走异步日志。
+            lock (_firstChanceLock)
+            {
+                if (_firstChanceCount > 20000) return;
+                _firstChanceCount++;
+                try
+                {
+                    var ex = e.Exception;
+                    var text = new StringBuilder()
+                        .Append(DateTime.Now.ToString("HH:mm:ss.fff")).Append(' ')
+                        .Append(ex.GetType().FullName).Append(": ").AppendLine(ex.Message)
+                        .Append("    at ").Append(ex.TargetSite?.DeclaringType?.Name).Append('.').AppendLine(ex.TargetSite?.Name)
+                        .AppendLine(ex.StackTrace).ToString();
+                    using var stream = new FileStream(Path.Combine(ApplicationHost.LogDirectory, "firstchance.log"),
+                        FileMode.Append, FileAccess.Write, FileShare.ReadWrite);
+                    using var writer = new StreamWriter(stream, Encoding.UTF8) { AutoFlush = true };
+                    writer.WriteLine(text);
+                }
+                catch
+                {
+                    // 诊断通道自身失败时静默，不能影响主流程。
+                }
+            }
+        }
+
         private void TaskScheduler_UnobservedTaskException(object? sender, UnobservedTaskExceptionEventArgs e)
         {
             _logger.LogError(e.Exception, "任务调度器未观察到的异常: {Message}", e.Exception.Message);
@@ -294,7 +323,8 @@ namespace WinUIMusicPlayer
                     message => _logger.LogWarning("{Diagnostic}", message));
                 UnhandledException += App_UnhandledException;
                 AppDomain.CurrentDomain.UnhandledException += CurrentDomain_UnhandledException;
-                //AppDomain.CurrentDomain.FirstChanceException += CurrentDomain_FirstChanceException;
+                if (Environment.GetEnvironmentVariable("MELODY_DIAG_FIRSTCHANCE") == "1")
+                    AppDomain.CurrentDomain.FirstChanceException += CurrentDomain_FirstChanceException;
                 TaskScheduler.UnobservedTaskException += TaskScheduler_UnobservedTaskException;
                 _logger.LogInformation("应用程序初始化开始");
             }
