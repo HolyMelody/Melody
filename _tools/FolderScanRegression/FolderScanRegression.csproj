@@ -1,0 +1,51 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net11.0-windows10.0.26100.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../../External/BassPlayerIpc.Shared/BassPlayerIpc.Shared.csproj" />
+    <Compile Include="../../External/AudioPlayer/Decode/PcmSampleRange.cs;../../External/AudioPlayer/Decode/CuePcmSource.cs" />
+    <Compile Include="../../Helper/UsbExportPaths.cs" />
+
+    <Compile Include="../../Services/PlaybackStatsService.cs;../../Model/Stats/PlaybackHistory.cs;../../Model/Stats/StatsSnapshot.cs" />
+    <Compile Include="../../Services/AddFolderService.cs" />
+    <Compile Include="../../Services/CueSheetReader.cs;../../Services/CueLibrarySchema.cs;../../Services/CueMetadataOverrides.cs;../../Services/MusicDatabaseService.Cue.cs;../../Services/MusicDatabaseService.Covers.cs" />
+    <Compile Include="../../Services/ScanPipeline.cs" />
+    <Compile Include="../../Services/InitialFileScan.cs" />
+    <Compile Include="../../Services/LibraryPlaybackReconciler.cs" />
+    <Compile Include="../../Services/LibraryOperationGate.cs" />
+    <Compile Include="../../Services/AutoRescanService.cs;../../Services/LibraryWatcherService.cs" />
+    <Compile Include="../../Services/LibraryPath.cs" />
+    <Compile Include="../../Services/MusicDatabaseService.Scanning.cs" />
+    <Compile Include="../../Services/MusicDatabaseService.ExternalImports.cs" />
+    <Compile Include="../../Services/OneShotPlaybackService.cs" />
+    <Compile Include="../../Services/MusicDatabaseService.Metadata.cs" />
+    <Compile Include="../../Services/AudioFileWriteGate.cs;../../Services/AudioConverterService.cs;../../AudioConverters/FFmpegAudioConverter.cs;../../Model/ConversionMetadata.cs;../../ViewModel/AudioConversionViewModel.cs;../../Services/ApplicationTasks.cs" />
+    <Compile Include="../../Model/PendingMetadataWrite.cs" />
+    <Compile Include="../../Services/FolderCommands.cs" />
+    <Compile Include="../../Services/FolderAccessService.cs" />
+    <Compile Include="../../ViewModel/Pages/AddFolderViewModel.cs" />
+    <Compile Include="../../ViewModel/ProgressCenter.cs" />
+    <Compile Include="../../Model/Folder.cs;../../Model/ObservableListUpdates.cs" />
+    <Compile Include="../../Model/SubFolder.cs" />
+    <Compile Include="../../Model/MusicLyrics.cs;../../Model/LyricsDocument.cs;../../Model/MusicLyricsRecord.cs" />
+    <Compile Include="../../Model/SongRecord.cs;../../Model/PlayListMusic.cs" />
+    <Compile Include="../../Services/Lyrics/LyricsParser*.cs;../../Services/Lyrics/LyricsRepository.cs;../../Services/Lyrics/LyricsLegacyMigration.cs" />
+    <ProjectReference Include="../../External/Lyricify.Lyrics.Helper/Lyricify.Lyrics.Helper.csproj" />
+    <Compile Include="../../AudioConverters/FFmpegMetadataProbe.cs;../../Utils/WaveSourceFormat.cs;../../Utils/SourceAudioFormat.cs" />
+    <PackageReference Include="CommunityToolkit.Mvvm" Version="8.4.2" />
+    <PackageReference Include="Microsoft.Extensions.DependencyInjection" Version="10.0.13" />
+    <PackageReference Include="sqlite-net-pcl" Version="1.11.285" />
+    <PackageReference Include="FFmpeg.AutoGen" Version="9.0.1.1" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="../../Model/AdditionalMusicMetadata.cs" />
+    <Compile Include="../../Services/MusicMetadataStorage.cs" />
+  </ItemGroup>
+  <ItemGroup><Compile Include="../../Services/SongVersionStore*.cs;../../Services/SongVersionPolicy.cs;../../Services/MusicDatabaseService.Automatic.cs" /></ItemGroup>
+  <ItemGroup><None Update="Fixtures/*.ape;Fixtures/*.flac;Fixtures/*.m4a;Fixtures/*.wv" CopyToOutputDirectory="PreserveNewest" /></ItemGroup>
+</Project>

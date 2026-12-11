@@ -1,0 +1,462 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <Sdk Name="PublishWithSatoriGC" Version="11.0.1-satori.44643583273.1" />
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net11.0-windows10.0.26100.0</TargetFramework>
+    <TargetPlatformMinVersion>10.0.19041.0</TargetPlatformMinVersion>
+    <RootNamespace>WinUIMusicPlayer</RootNamespace>
+    <!-- Runtime Async：运行时驱动 async 状态机（preview 特性，BCL 已默认编译为该模型） -->
+    <Features>$(Features);runtime-async=on</Features>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <!-- 交付链（NativeAOT 子进程、FFmpeg/WavPack 原生 DLL、RID 与 Publish Target）
+         仅产 x64；不再声明 ARM64，避免把 x64 二进制静默打进 ARM64 包。 -->
+    <Platforms>x64</Platforms>
+    <RuntimeIdentifiers>win-x64</RuntimeIdentifiers>
+    <!-- 仓库不随附 pubxml（.gitignore 忽略 *.pubxml），命令行发布直接用 dotnet publish；
+         原先的 PublishProfile 指向不存在的 win-x64.pubxml，仅产生 NETSDK1198 且无实际作用。 -->
+    <UseWinUI>true</UseWinUI>
+    <DefineConstants>$(DefineConstants);DISABLE_XAML_GENERATED_MAIN</DefineConstants>
+    <EnableMsixTooling>true</EnableMsixTooling>
+    <Nullable>enable</Nullable>
+	<!-- 本地诊断、回归工程及其生成文件不属于主程序；Git 忽略规则不影响 SDK 默认扫描。 -->
+	<DefaultItemExcludes>$(DefaultItemExcludes);artifacts\**;_tools\**</DefaultItemExcludes>
+	<WindowsAppSDKSelfContained>true</WindowsAppSDKSelfContained>
+  </PropertyGroup>
+  <ItemGroup>
+    <None Remove="Assets\default_cover_black.png" />
+    <None Remove="Assets\default_cover_white.png" />
+    <None Remove="Assets\last.ico" />
+    <None Remove="Assets\next.ico" />
+    <None Remove="Assets\play.ico" />
+    <None Remove="Assets\stop.ico" />
+    <None Remove="Controls\ImageSwitcher.xaml" />
+    <None Remove="Controls\ShortcutTextBox.xaml" />
+    <None Remove="Controls\LyricsLineControl.xaml" />
+    <None Remove="Controls\NotifyIconControl.xaml" />
+    <None Remove="Controls\ShadowImage.xaml" />
+    <None Remove="Style\BtnStyle.xaml" />
+    <None Remove="Style\ColorStyle.xaml" />
+    <None Remove="Style\ConverterDictionary.xaml" />
+    <None Remove="Style\CustomFontStyle.xaml" />
+    <None Remove="Style\GroupStyleHeader.xaml" />
+    <None Remove="Style\SilderDictionary.xaml" />
+    <None Remove="View\AddFolderPage.xaml" />
+    <None Remove="View\AlbumPage.xaml" />
+    <None Remove="View\ArtistPage.xaml" />
+    <None Remove="View\FavouritePlayListPage.xaml" />
+    <None Remove="View\FolderBrowsePage.xaml" />
+    <None Remove="View\MainPage.xaml" />
+    <None Remove="View\MusicBrowsePage.xaml" />
+    <None Remove="View\PlayingDetailPage.xaml" />
+    <None Remove="View\PlayListPage.xaml" />
+    <None Remove="View\PlayListSongPage.xaml" />
+    <None Remove="View\SettingsPage.xaml" />
+    <None Remove="View\SongArtistListPage.xaml" />
+    <None Remove="View\SongCollectionPage.xaml" />
+    <None Remove="View\SongFolderListPage.xaml" />
+    <None Remove="View\SongListPage.xaml" />
+    <None Remove="View\SubView\AlbumDetailWindow.xaml" />
+    <None Remove="View\SubView\EqualizerDialog.xaml" />
+    <None Remove="View\SubView\MusicDetailsWindow.xaml" />
+    <None Remove="View\SubView\ProgressDialog.xaml" />
+    <None Remove="View\SubView\SettingsDialog.xaml" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Content Include="Assets\SplashScreen.scale-200.png" />
+    <Content Include="Assets\LockScreenLogo.scale-200.png" />
+    <Content Include="Assets\Square150x150Logo.scale-200.png" />
+    <Content Include="Assets\Square44x44Logo.scale-200.png" />
+    <Content Include="Assets\Square44x44Logo.targetsize-24_altform-unplated.png" />
+    <Content Include="Assets\Wide310x150Logo.scale-200.png" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Manifest Include="$(ApplicationManifest)" />
+  </ItemGroup>
+  <ItemGroup>
+	<!-- 独立播放进程（AOT 单文件，仓库内为发布产物暂存）：与应用主程序、ffmpeg DLL 同铺应用根，
+	     AutoGen 默认按 exe 目录定位 DLL，无需任何路径适配 -->
+	<None Remove="Player\AudioAnalysisWorker.exe" />
+    <None Include="Player\AudioAnalysisWorker.exe" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" Link="AudioAnalysisWorker.exe" />
+    <None Include="Player\*.exe" Exclude="Player\AudioAnalysisWorker.exe" CopyToOutputDirectory="PreserveNewest" Link="%(Filename)%(Extension)" />
+	<None Include="Player\*.dll" Exclude="Player\wavpackdll.dll" CopyToOutputDirectory="PreserveNewest" Link="%(Filename)%(Extension)" />
+
+	<!-- FFmpeg 9.0.1 shared DLL（单套分发，全程序唯一样本）：主程序进程内转码与独立播放进程
+	     AudioPlayer（应用根目录，紧邻 DLL）共用这一套。
+	     仅拷贝音频管线实际依赖的四个库：avformat→avcodec→avutil、swresample→avutil；
+	     avdevice/avfilter/swscale（设备采集/滤镜/视频缩放）未使用，不随包分发。
+	     注意：目录通配符意味着升级 FFmpeg 解进新 DLL 会被静默带上包，需人工把关。 -->
+	<None Include="Libraries\FFmpeg\x64\*.dll" Condition="'$(Platform)' == 'x64'" CopyToOutputDirectory="PreserveNewest" Link="%(Filename)%(Extension)" />
+    <None Include="Libraries\WavPack\x64\wavpackdll.dll" Condition="'$(Platform)' == 'x64'" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" Link="wavpackdll.dll" />
+    <None Include="Libraries\WavPack\LICENSE.txt" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" Link="Licenses\WavPack.txt" />
+
+	<!-- 许可证全文与源码来源说明随包分发：本程序 AGPL-3.0、FFmpeg LGPL-2.1。
+	     仅分发精简的 BUILD_INFO.txt，不带含本地构建路径的 BUILD.md；
+	     源码与构建脚本由公开仓库及 BUILD_INFO.txt 中的引用提供。 -->
+    <None Include="LICENSE" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" Link="Licenses\AGPL-3.0.txt" />
+    <None Include="Libraries\FFmpeg\x64\LICENSE.txt" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" Link="Licenses\FFmpeg-LGPL-2.1.txt" />
+    <None Include="Libraries\FFmpeg\x64\BUILD_INFO.txt" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" Link="Licenses\FFmpeg-BUILD-INFO.txt" />
+    <None Update="Libraries\DevWinUI\LICENSE-Controls.txt" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" Link="Licenses\DevWinUI-Controls.txt" />
+    <None Update="Libraries\DevWinUI\LICENSE-StoreCarousel.txt" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" Link="Licenses\DevWinUI-StoreCarousel.txt" />
+  </ItemGroup>
+
+  <!--
+    Defining the "Msix" ProjectCapability here allows the Single-project MSIX Packaging
+    Tools extension to be activated for this project even if the Windows App SDK Nuget
+    package has not yet been restored.
+  -->
+  <ItemGroup Condition="'$(DisableMsixProjectCapabilityAddedByProject)'!='true' and '$(EnableMsixTooling)'=='true'">
+    <ProjectCapability Include="Msix" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Remove="External\**" />
+    <Compile Remove="_tools\**" />
+    <Page Remove="_tools\**" />
+    <ApplicationDefinition Remove="_tools\**" />
+    <EmbeddedResource Remove="External\**" />
+    <None Remove="External\**" />
+    <Page Remove="External\**" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="CommunityToolkit.WinUI.Controls.Sizers" Version="8.2.251219" />
+    <PackageReference Include="CommunityToolkit.Mvvm" Version="8.4.2" />
+    <PackageReference Include="CommunityToolkit.WinUI.Collections" Version="8.2.251219" />
+    <PackageReference Include="CommunityToolkit.WinUI.Controls.ColorPicker" Version="8.2.251219" />
+    <PackageReference Include="CommunityToolkit.WinUI.Controls.Primitives" Version="8.2.251219" />
+    <PackageReference Include="CommunityToolkit.WinUI.Controls.SettingsControls" Version="8.2.251219" />
+    <PackageReference Include="H.NotifyIcon.WinUI" Version="2.4.1" />
+    <PackageReference Include="FFmpeg.AutoGen" Version="9.0.1.1" />
+    <PackageReference Include="Microsoft.Extensions.Hosting" Version="11.0.0" />
+    <PackageReference Include="Microsoft.Graphics.Win2D" Version="1.4.0" />
+    <PackageReference Include="Microsoft.PinYinConverter" Version="1.0.0" />
+    <PackageReference Include="csharp-kana" Version="1.0.2" />
+    <PackageReference Include="csharp-pinyin" Version="1.0.1" />
+    <PackageReference Include="LibNMeCab" Version="0.10.2" />
+    <PackageReference Include="LibNMeCab.IpaDicBin" Version="0.10.0" />
+    <PackageReference Include="Microsoft.Windows.Compatibility" Version="11.0.0" />
+    <PackageReference Include="Microsoft.Windows.CsWinRT" Version="2.3.2-prerelease.261026.1-nogcpressure" />
+    <PackageReference Include="Microsoft.Windows.SDK.BuildTools" Version="10.0.28000.2957" />
+    <PackageReference Include="Microsoft.WindowsAppSDK" Version="2.7.0" />
+    <PackageReference Include="Microsoft.Xaml.Behaviors.WinUI.Managed" Version="3.0.1" />
+    <PackageReference Include="Serilog" Version="4.4.0" />
+    <PackageReference Include="Serilog.Extensions.Logging" Version="10.0.0" />
+    <PackageReference Include="Serilog.Sinks.File" Version="7.0.0" />
+    <PackageReference Include="sqlite-net-pcl" Version="1.11.285" />
+    <PackageReference Include="System.Data.SqlClient" Version="4.9.1" />
+    <PackageReference Include="System.IO.Hashing" Version="11.0.0" />
+    <PackageReference Include="System.Security.Cryptography.Pkcs" Version="11.0.0" />
+    <PackageReference Include="WinUIEx" Version="2.9.3" />
+    <PackageReference Include="z440.atl.core" Version="7.20.1" />
+    <PackageReference Include="ZLinq" Version="1.6.1" />
+  </ItemGroup>
+  <ItemGroup>
+    <Page Update="View\SettingsPage.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+  </ItemGroup>
+  <ItemGroup>
+    <Page Update="View\MusicBrowsePage.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+  </ItemGroup>
+  <ItemGroup>
+    <Page Update="Page\MusicBrowsePage.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+  </ItemGroup>
+  <ItemGroup>
+    <Page Update="Page\AddFolderPage.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+  </ItemGroup>
+  <ItemGroup>
+    <Page Update="View\AddFolderPage.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+  </ItemGroup>
+  <ItemGroup>
+    <None Update="Assets\Music.png">
+      <Pack>True</Pack>
+      <PackagePath>\</PackagePath>
+    </None>
+    <Page Update="View\SubView\SettingsDialog.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Update="Controls\ImageSwitcher.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Update="Controls\ShadowImage.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Update="Style\ColorStyle.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Update="Style\ComboBoxNMenuFlyoutStyle.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Update="View\MainPage.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Update="View\PlayingDetailPage.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Update="View\SongFolderListPage.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Update="View\SongArtistListPage.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Update="Controls\LyricsLineControl.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Update="Controls\ShortcutTextBox.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Update="Controls\Charts\HourlyBarChartControl.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Update="Style\SilderDictionary.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Update="Style\CustomFontStyle.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Update="Style\GroupStyleHeader.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Update="Style\ConverterDictionary.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Update="Style\BtnStyle.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Update="View\SubView\EqualizerDialog.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Update="Controls\NotifyIconControl.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Update="View\SubView\ProgressDialog.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Update="View\SubView\AlbumDetailWindow.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Update="View\SubView\MusicDetailsWindow.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Update="View\AlbumPage.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Update="View\PlayListSongPage.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Update="View\PlayListPage.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+  </ItemGroup>
+  <ItemGroup>
+    <Page Update="View\StatsPage.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+  </ItemGroup>
+  <ItemGroup>
+    <Page Update="View\FavouritePlayListPage.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+  </ItemGroup>
+  <ItemGroup>
+    <Page Update="View\FolderBrowsePage.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+  </ItemGroup>
+  <ItemGroup>
+    <Page Update="View\SongCollectionPage.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+  </ItemGroup>
+  <ItemGroup>
+    <Page Update="View\ArtistPage.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+  </ItemGroup>
+  <ItemGroup>
+    <Page Update="View\SongListPage.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+  </ItemGroup>
+  <ItemGroup>
+	  <TrimmerRootAssembly Include="SQLite-net" />
+	  <TrimmerRootAssembly Include="SQLitePCLRaw.core" />
+	  <TrimmerRootDescriptor Include="TrimmerRoots.xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="doc\img\" />
+  </ItemGroup>
+  <!--
+    Defining the "HasPackageAndPublishMenuAddedByProject" property here allows the Solution
+    Explorer "Package and Publish" context menu entry to be enabled for this project even if
+    the Windows App SDK Nuget package has not yet been restored.
+  -->
+  <PropertyGroup Condition="'$(DisableHasPackageAndPublishMenuAddedByProject)'!='true' and '$(EnableMsixTooling)'=='true'">
+    <HasPackageAndPublishMenu>true</HasPackageAndPublishMenu>
+  </PropertyGroup>
+
+  <!-- Publish Properties -->
+  <PropertyGroup>
+    <SelfContained>true</SelfContained>
+    <PublishReadyToRun Condition="'$(Configuration)' == 'Debug'">False</PublishReadyToRun>
+    <PublishReadyToRun Condition="'$(Configuration)' != 'Debug'">True</PublishReadyToRun>
+    <PublishTrimmed Condition="'$(Configuration)' == 'Debug'">False</PublishTrimmed>
+    <PublishTrimmed Condition="'$(Configuration)' != 'Debug'">True</PublishTrimmed>
+	<BuiltInComInteropSupport>true</BuiltInComInteropSupport>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <DefaultLanguage>en</DefaultLanguage>
+    <AppxPackageSigningEnabled>False</AppxPackageSigningEnabled>
+    <GenerateAppInstallerFile>False</GenerateAppInstallerFile>
+    <AppxPackageSigningTimestampDigestAlgorithm>SHA256</AppxPackageSigningTimestampDigestAlgorithm>
+    <AppxAutoIncrementPackageRevision>True</AppxAutoIncrementPackageRevision>
+    <AppxSymbolPackageEnabled>True</AppxSymbolPackageEnabled>
+    <GenerateTestArtifacts>True</GenerateTestArtifacts>
+    <AppxBundle>Never</AppxBundle>
+    <HoursBetweenUpdateChecks>0</HoursBetweenUpdateChecks>
+    <AppxBundlePlatforms>x64</AppxBundlePlatforms>
+    <PackageIcon>Music.png</PackageIcon>
+    <ApplicationIcon>Assets\icon.ico</ApplicationIcon>
+    <PlatformTarget>x64</PlatformTarget>
+    <NuGetAuditMode>all</NuGetAuditMode>
+    <AssemblyName>Melody</AssemblyName>
+    <Product>Melody</Product>
+    <GenerateTemporaryStoreCertificate>True</GenerateTemporaryStoreCertificate>
+    <UserSecretsId>4aeb06b5-7bbb-4348-aff3-50338e7e8ffd</UserSecretsId>
+	<CETCompat>false</CETCompat>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x86'">
+    <IsPublishable>True</IsPublishable>
+    <Optimize>False</Optimize>
+    <DebugType>full</DebugType>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <IsPublishable>True</IsPublishable>
+    <Optimize>False</Optimize>
+    <DebugType>full</DebugType>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x86'">
+    <IsPublishable>True</IsPublishable>
+    <Optimize>True</Optimize>
+    <DebugType>full</DebugType>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+	 <IsPublishable>True</IsPublishable>
+	 <Optimize>True</Optimize>
+	 <!-- 合作伙伴中心的崩溃堆栈符号化依赖 PDB：符号包(.appxsym)打包时取自构建输出，
+	      PDB 不进入提交给商店的 MSIX，不影响包体积。 -->
+	 <DebugType>portable</DebugType>
+  </PropertyGroup>
+  <ItemGroup>
+    <PRIResource Remove="External\**" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="External\AnimatedWin2dControls\AnimatedWin2dControls\AnimatedWin2dControls.csproj" />
+    <ProjectReference Include="External\BassPlayerIpc.Shared\BassPlayerIpc.Shared.csproj" />
+    <Compile Include="External\AudioPlayer\Decode\PcmSampleRange.cs;External\AudioPlayer\Decode\CuePcmSource.cs" />
+    <ProjectReference Include="External\Lyricify.Lyrics.Helper\Lyricify.Lyrics.Helper.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Update="Assets\default_cover_*.png" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+    <Content Update="Assets\Fonts\UntamedFluentIcons.ttf">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+  </ItemGroup>
+  <ItemGroup>
+  </ItemGroup>
+  <!-- Satori 的资产路径混用分隔符；统一为 FullPath，确保 MSIX 能按优化快照排除 R2R/裁剪前的输入。 -->
+  <Target Name="NormalizeSatoriAssetPathsForMsix" AfterTargets="UseSatoriGC" Condition="'$(UseSatoriGC)' == 'true' and '$(PublishAot)' != 'true'">
+    <ItemGroup>
+      <_SatoriNormalizedRuntimeAsset Include="@(RuntimePackAsset->'%(FullPath)')" />
+      <_SatoriNormalizedCopyLocal Include="@(ReferenceCopyLocalPaths->'%(FullPath)')" />
+
+      <RuntimePackAsset Remove="@(RuntimePackAsset)" />
+      <RuntimePackAsset Include="@(_SatoriNormalizedRuntimeAsset)" />
+
+      <ReferenceCopyLocalPaths Remove="@(ReferenceCopyLocalPaths)" />
+      <ReferenceCopyLocalPaths Include="@(_SatoriNormalizedCopyLocal)" />
+
+      <_SatoriNormalizedRuntimeAsset Remove="@(_SatoriNormalizedRuntimeAsset)" />
+      <_SatoriNormalizedCopyLocal Remove="@(_SatoriNormalizedCopyLocal)" />
+    </ItemGroup>
+  </Target>
+  <ItemGroup>
+    <AnalysisWorkerSources Include="External\AudioAnalysisWorker\*.cs;External\AudioAnalysisWorker\*.csproj;Services\AudioAnalysis\Core\*.cs;External\AudioPlayer\Decode\PcmSampleRange.cs;External\AudioPlayer\Decode\CuePcmSource.cs;External\BassPlayerIpc.Shared\AudioInput.cs;Assets\icon.ico" />
+  </ItemGroup>
+  <!-- AudioPlayer 输入含 IPC 共享源码 BassPlayerIpc.Shared 与内嵌的 dsp-tables.bin；递归 glob 必须排除
+       obj/bin，否则发布自身生成的 .cs 会让哈希漂移导致无限重发布；pubxml 不经命令行使用，不纳入。 -->
+  <ItemGroup>
+    <AudioPlayerSources Include="External\AudioPlayer\**\*.cs;External\AudioPlayer\AudioPlayer.csproj;External\AudioPlayer\Assets\icon.ico;External\AudioPlayer\AudioEnhancement\Coefficients\Assets\dsp-tables.bin;External\BassPlayerIpc.Shared\*.cs;External\BassPlayerIpc.Shared\BassPlayerIpc.Shared.csproj" Exclude="External\AudioPlayer\obj\**;External\AudioPlayer\bin\**" />
+  </ItemGroup>
+  <!-- Player\ 下暂存的两个独立进程 exe 均为 NativeAOT 产物，不可字节复现；时间戳增量会被 git 操作重置后
+       触发无谓重发布并污染仓库。改用源码内容哈希门控：hash 文件与 exe 一起提交，pull 后哈希一致即跳过，
+       源码真实变更才重新发布。 -->
+  <UsingTask TaskName="HashSourceInputs" TaskFactory="RoslynCodeTaskFactory" AssemblyFile="$(MSBuildToolsPath)\Microsoft.Build.Tasks.Core.dll">
+    <ParameterGroup>
+      <Files ParameterType="Microsoft.Build.Framework.ITaskItem[]" Required="true" />
+      <Hash ParameterType="System.String" Output="true" />
+    </ParameterGroup>
+    <Task>
+      <Using Namespace="System" />
+      <Using Namespace="System.IO" />
+      <Using Namespace="System.Linq" />
+      <Using Namespace="System.Security.Cryptography" />
+      <Using Namespace="System.Text" />
+      <Code Type="Fragment" Language="C#">
+        <![CDATA[
+        var sb = new StringBuilder();
+        using (var sha = SHA256.Create())
+        {
+            foreach (string path in Files.Select(f => f.ItemSpec).OrderBy(p => p, StringComparer.OrdinalIgnoreCase))
+            {
+                if (!File.Exists(path)) { Hash = "missing:" + path; return true; }
+                byte[] fileHash;
+                using (Stream stream = File.OpenRead(path)) fileHash = sha.ComputeHash(stream);
+                foreach (byte b in fileHash) sb.Append(b.ToString("x2"));
+                sb.Append('|');
+            }
+            byte[] final = sha.ComputeHash(Encoding.UTF8.GetBytes(sb.ToString()));
+            sb.Clear();
+            foreach (byte b in final) sb.Append(b.ToString("x2"));
+        }
+        Hash = sb.ToString();
+        ]]>
+      </Code>
+    </Task>
+  </UsingTask>
+  <Target Name="PublishAudioAnalysisWorker" BeforeTargets="PrepareForBuild" Condition="'$(Platform)' == 'x64'">
+    <HashSourceInputs Files="@(AnalysisWorkerSources->'%(FullPath)')">
+      <Output TaskParameter="Hash" PropertyName="WorkerInputsHash" />
+    </HashSourceInputs>
+    <ReadLinesFromFile File="$(MSBuildProjectDirectory)\Player\AudioAnalysisWorker.hash" Condition="Exists('$(MSBuildProjectDirectory)\Player\AudioAnalysisWorker.hash')">
+      <Output TaskParameter="Lines" PropertyName="WorkerKnownHash" />
+    </ReadLinesFromFile>
+    <PropertyGroup>
+      <SkipWorkerPublish Condition="Exists('$(MSBuildProjectDirectory)\Player\AudioAnalysisWorker.exe') and '$(WorkerKnownHash)' == '$(WorkerInputsHash)'">true</SkipWorkerPublish>
+    </PropertyGroup>
+    <Message Text="AudioAnalysisWorker 源码未变化，跳过重新发布" Importance="high" Condition="'$(SkipWorkerPublish)' == 'true'" />
+    <Exec Condition="'$(SkipWorkerPublish)' != 'true'" Command="dotnet publish &quot;$(MSBuildProjectDirectory)\External\AudioAnalysisWorker\AudioAnalysisWorker.csproj&quot; -c Release -r win-x64 -p:UseSharedCompilation=false -o &quot;$(MSBuildProjectDirectory)\Player&quot;" />
+    <WriteLinesToFile File="$(MSBuildProjectDirectory)\Player\AudioAnalysisWorker.hash" Lines="$(WorkerInputsHash)" Overwrite="true" Condition="'$(SkipWorkerPublish)' != 'true'" />
+  </Target>
+  <Target Name="PublishAudioPlayer" BeforeTargets="PrepareForBuild" Condition="'$(Platform)' == 'x64'">
+    <HashSourceInputs Files="@(AudioPlayerSources->'%(FullPath)')">
+      <Output TaskParameter="Hash" PropertyName="AudioPlayerInputsHash" />
+    </HashSourceInputs>
+    <ReadLinesFromFile File="$(MSBuildProjectDirectory)\Player\AudioPlayer.hash" Condition="Exists('$(MSBuildProjectDirectory)\Player\AudioPlayer.hash')">
+      <Output TaskParameter="Lines" PropertyName="AudioPlayerKnownHash" />
+    </ReadLinesFromFile>
+    <PropertyGroup>
+      <SkipAudioPlayerPublish Condition="Exists('$(MSBuildProjectDirectory)\Player\AudioPlayer.exe') and '$(AudioPlayerKnownHash)' == '$(AudioPlayerInputsHash)'">true</SkipAudioPlayerPublish>
+    </PropertyGroup>
+    <Message Text="AudioPlayer 源码未变化，跳过重新发布" Importance="high" Condition="'$(SkipAudioPlayerPublish)' == 'true'" />
+    <Exec Condition="'$(SkipAudioPlayerPublish)' != 'true'" Command="dotnet publish &quot;$(MSBuildProjectDirectory)\External\AudioPlayer\AudioPlayer.csproj&quot; -c Release -r win-x64 -p:Platform=x64 -o &quot;$(MSBuildProjectDirectory)\Player&quot;" />
+    <WriteLinesToFile File="$(MSBuildProjectDirectory)\Player\AudioPlayer.hash" Lines="$(AudioPlayerInputsHash)" Overwrite="true" Condition="'$(SkipAudioPlayerPublish)' != 'true'" />
+  </Target>
+</Project>

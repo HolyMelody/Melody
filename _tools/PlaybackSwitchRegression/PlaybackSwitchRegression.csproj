@@ -1,0 +1,37 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net11.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="*.cs" />
+    <Compile Include="../../Reader/AudioCoverReader.cs" />
+    <Compile Include="../../Services/WebDav/WebDavTransport.cs;../../Services/WebDav/WebDavCertificates.cs;../../Services/WebDav/HttpRangeReadStream.cs;../../Services/WebDav/WebDavReadFailure.cs;../../Services/WebDav/RemoteReadSession.cs;../../Services/WebDav/RemoteResourceVersion.cs;../../Services/WebDav/RemoteAudioCache.cs;../../Services/WebDav/WebDavCachePaths.cs;../../Services/WebDav/WebDavPlaybackBridge.cs" />
+    <Compile Include="../../AudioConverters/FFmpegAudioConverter.cs" />
+    <Compile Include="../../Model/ConversionMetadata.cs" />
+    <Compile Include="../../External/AudioAnalysisWorker/AudioDecoder.cs;../../External/AudioAnalysisWorker/SpectrogramDecoder.cs" />
+    <Compile Include="../../Services/AudioAnalysis/Core/SpectrogramAccumulator.cs;../../Services/AudioAnalysis/Core/SpectrogramData.cs" />
+    <None Include="Fixtures/dts-cd.wav" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="Fixtures/dts-*.dts" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="Fixtures/dts-core-padded.mp4" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="Fixtures/eac3-5.1.m4a" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="Fixtures/flac-invalid-tail.flac" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="../FolderScanRegression/Fixtures/Image.*" Link="CueFixtures/%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
+    <Compile Include="../../Model/EqualizerModel.cs" />
+    <Compile Include="../../Model/DspQuickPreset.cs" />
+    <Compile Include="../../Utils/EqualizerHelper.cs" />
+    <!-- Exercise the shipping engine/decoder/interop without starting IPC or a real device. -->
+    <Compile Include="../../External/AudioPlayer/**/*.cs"
+             Exclude="../../External/AudioPlayer/Program.cs;../../External/AudioPlayer/obj/**/*.cs;../../External/AudioPlayer/bin/**/*.cs" />
+    <ProjectReference Include="../../External/BassPlayerIpc.Shared/BassPlayerIpc.Shared.csproj" />
+    <PackageReference Include="FFmpeg.AutoGen" Version="9.0.1.1" />
+    <None Include="../../Libraries/FFmpeg/x64/*.dll" Link="%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="../../Libraries/WavPack/x64/wavpackdll.dll" Link="wavpackdll.dll" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="../../Libraries/WavPack/LICENSE.txt" Link="Licenses/WavPack.txt" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+  <ItemGroup><EmbeddedResource Include="../../External/AudioPlayer/AudioEnhancement/Coefficients/Assets/dsp-tables.bin" LogicalName="AudioPlayer.AudioEnhancement.Coefficients.dsp-tables.bin" /></ItemGroup>
+</Project>

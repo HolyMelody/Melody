@@ -1,0 +1,3535 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AppTitle.Text" xml:space="preserve">
+    <value>Melody</value>
+  </data>
+  <data name="ProgressConnecting" xml:space="preserve">
+    <value>Ses motoruna bağlanılıyor</value>
+  </data>
+  <data name="ProgressLoadingLibrary" xml:space="preserve">
+    <value>Müzik kitaplığı yükleniyor</value>
+  </data>
+  <data name="ProgressScanning" xml:space="preserve">
+    <value>Müzik kitaplığı taranıyor</value>
+  </data>
+  <data name="ProgressRescanning" xml:space="preserve">
+    <value>Müzik kitaplığı yeniden taranıyor</value>
+  </data>
+  <data name="ProgressTransmitting" xml:space="preserve">
+    <value>USB cihazına aktarılıyor</value>
+  </data>
+  <data name="SongTab.Text" xml:space="preserve">
+    <value>Şarkılar</value>
+  </data>
+  <data name="AlbumTab.Text" xml:space="preserve">
+    <value>Albümler</value>
+  </data>
+  <data name="AddFolder.Text" xml:space="preserve">
+    <value>Klasör ekle</value>
+  </data>
+  <data name="MusicBrowse.Text" xml:space="preserve">
+    <value>Müzik kitaplığı</value>
+  </data>
+  <data name="PlayLists.Text" xml:space="preserve">
+    <value>Çalma listeleri</value>
+  </data>
+  <data name="Stats.Text" xml:space="preserve">
+    <value>İstatistikler</value>
+  </data>
+  <data name="StatsTitle" xml:space="preserve">
+    <value>İstatistikler</value>
+  </data>
+  <data name="StatsPageTimeRange.Text" xml:space="preserve">
+    <value>Zaman aralığı</value>
+  </data>
+  <data name="StatsRangePastWeek.Content" xml:space="preserve">
+    <value>Son bir hafta</value>
+  </data>
+  <data name="StatsRangePastMonth.Content" xml:space="preserve">
+    <value>Son bir ay</value>
+  </data>
+  <data name="StatsRangePastQuarter.Content" xml:space="preserve">
+    <value>Son çeyrek</value>
+  </data>
+  <data name="StatsRangePastYear.Content" xml:space="preserve">
+    <value>Son bir yıl</value>
+  </data>
+  <data name="StatsRangeAllTime.Content" xml:space="preserve">
+    <value>Tüm zamanlar</value>
+  </data>
+  <data name="StatsRangeCustom.Content" xml:space="preserve">
+    <value>Özel</value>
+  </data>
+  <data name="StatsCustomStart.Header" xml:space="preserve">
+    <value>Başlangıç</value>
+  </data>
+  <data name="StatsCustomEnd.Header" xml:space="preserve">
+    <value>Bitiş</value>
+  </data>
+  <data name="StatsTotalDuration.Text" xml:space="preserve">
+    <value>Toplam dinleme süresi</value>
+  </data>
+  <data name="StatsTracksPlayed.Text" xml:space="preserve">
+    <value>Çalınan parçalar</value>
+  </data>
+  <data name="StatsTopAlbums.Text" xml:space="preserve">
+    <value>En iyi 5 albüm</value>
+  </data>
+  <data name="StatsActiveDays.Text" xml:space="preserve">
+    <value>Etkin günler</value>
+  </data>
+  <data name="StatsHeatmap.Text" xml:space="preserve">
+    <value>Isı haritası</value>
+  </data>
+  <data name="StatsHeatmapEmpty.Text" xml:space="preserve">
+    <value>Son bir yılda dinleme kaydı yok.</value>
+  </data>
+  <data name="StatsActivityByHour.Text" xml:space="preserve">
+    <value>Saatlik etkinlik</value>
+  </data>
+  <data name="StatsMostActive.Text" xml:space="preserve">
+    <value>En etkin</value>
+  </data>
+  <data name="StatsLeastActive.Text" xml:space="preserve">
+    <value>En az etkin</value>
+  </data>
+  <data name="StatsTopArtists.Text" xml:space="preserve">
+    <value>En iyi 5 sanatçı</value>
+  </data>
+  <data name="StatsTopSongs.Text" xml:space="preserve">
+    <value>En iyi 10 şarkı</value>
+  </data>
+  <data name="StatsTopSongsNext.Text" xml:space="preserve">
+    <value>6-10 arası</value>
+  </data>
+  <data name="StatsTimes.Text" xml:space="preserve">
+    <value>kez</value>
+  </data>
+  <data name="AppMainTitle" xml:space="preserve">
+    <value>Melody</value>
+  </data>
+  <data name="AppPackageTitle" xml:space="preserve">
+    <value>Melody — Hi‑Fi Music Player</value>
+  </data>
+  <data name="ArtistTab.Text" xml:space="preserve">
+    <value>Sanatçılar</value>
+  </data>
+  <data name="FolderTab.Text" xml:space="preserve">
+    <value>Klasörler</value>
+  </data>
+  <data name="FavouriteTab.Text" xml:space="preserve">
+    <value>Favoriler</value>
+  </data>
+  <data name="FavouritePlayListPageEmptyTitle.Text" xml:space="preserve">
+    <value>Henüz favori yok</value>
+  </data>
+  <data name="FavouritePlayListPageEmptySubtitle.Text" xml:space="preserve">
+    <value>Çalarken veya gezinirken bir şarkının yanındaki kalp simgesine dokunun; şarkı burada görünür.</value>
+  </data>
+  <data name="PlaylistTab.Text" xml:space="preserve">
+    <value>Çalma listeleri</value>
+  </data>
+  <data name="PlaylistTitle.Text" xml:space="preserve">
+    <value>Çalma listeleri</value>
+  </data>
+  <data name="PlayListPageCountSuffix.Text" xml:space="preserve">
+    <value>çalma listesi</value>
+  </data>
+  <data name="PlayListPageEmptyTitle.Text" xml:space="preserve">
+    <value>Henüz çalma listesi yok</value>
+  </data>
+  <data name="PlayListPageEmptySubtitle.Text" xml:space="preserve">
+    <value>İlk çalma listenizi oluşturun ve müziğinizi dilediğiniz gibi düzenleyin.</value>
+  </data>
+  <data name="AddPlayList.Text" xml:space="preserve">
+    <value>Yeni çalma listesi</value>
+  </data>
+  <data name="USBDevice.PlaceholderText" xml:space="preserve">
+    <value>USB cihazı</value>
+  </data>
+  <data name="SortOrder.Text" xml:space="preserve">
+    <value>Sıralama düzeni</value>
+  </data>
+  <data name="SortOrderDefault" xml:space="preserve">
+    <value>Varsayılan</value>
+  </data>
+  <data name="SortOrderA_Z" xml:space="preserve">
+    <value>A-Z</value>
+  </data>
+  <data name="SortOrderArtist" xml:space="preserve">
+    <value>Sanatçı</value>
+  </data>
+  <data name="SortOrderAlbum" xml:space="preserve">
+    <value>Albüm</value>
+  </data>
+  <data name="SearchMusic.PlaceholderText" xml:space="preserve">
+    <value>Müzik arama</value>
+  </data>
+  <data name="Settings.Text" xml:space="preserve">
+    <value>Ayarlar</value>
+  </data>
+  <data name="SettingAudio.Text" xml:space="preserve">
+    <value>Ses</value>
+  </data>
+  <data name="SettingOutput.Text" xml:space="preserve">
+    <value>Çıkış ayarları</value>
+  </data>
+  <data name="SettingOutputMode.Header" xml:space="preserve">
+    <value>Çıkış modları</value>
+  </data>
+  <data name="WasapiExclusivePush.Content" xml:space="preserve">
+    <value>Wasapi özel mod (Push)</value>
+  </data>
+  <data name="WasapiExclusiveEvent.Content" xml:space="preserve">
+    <value>Wasapi özel mod (Event)</value>
+  </data>
+  <data name="WasapiShared.Content" xml:space="preserve">
+    <value>Wasapi paylaşılan mod</value>
+  </data>
+  <data name="WaveOut.Content" xml:space="preserve">
+    <value>WaveOut</value>
+  </data>
+  <data name="DirectSound.Content" xml:space="preserve">
+    <value>DirectSound</value>
+  </data>
+  <data name="SettingOutputDevice.Text" xml:space="preserve">
+    <value>Çıkış cihazı</value>
+  </data>
+  <data name="SettingBufferSize.Text" xml:space="preserve">
+    <value>Arabellek boyutu (ms)</value>
+  </data>
+  <data name="SettingFunction.Text" xml:space="preserve">
+    <value>İşlev</value>
+  </data>
+  <data name="DefaultEntryInterface.Text" xml:space="preserve">
+    <value>Varsayılan giriş arabirimi</value>
+  </data>
+  <data name="AddFolderCombox.Content" xml:space="preserve">
+    <value>Klasör ekle</value>
+  </data>
+  <data name="MusicBrowseCombox.Content" xml:space="preserve">
+    <value>Müzik kitaplığı</value>
+  </data>
+  <data name="MusicBrowsePageTitle.Text" xml:space="preserve">
+    <value>Müzik</value>
+  </data>
+  <data name="MusicBrowseEmptyTitle.Text" xml:space="preserve">
+    <value>Kitaplığınız boş</value>
+  </data>
+  <data name="MusicBrowseEmptySubtitle.Text" xml:space="preserve">
+    <value>Kitaplığınızı oluşturmaya başlamak için yerel bir müzik klasörü ekleyin.</value>
+  </data>
+  <data name="PlayListsCombox.Content" xml:space="preserve">
+    <value>Çalma listeleri</value>
+  </data>
+  <data name="AlbumCombox.Content" xml:space="preserve">
+    <value>Albümler</value>
+  </data>
+  <data name="FavouriteCombox.Content" xml:space="preserve">
+    <value>Favoriler</value>
+  </data>
+  <data name="FolderCombox.Content" xml:space="preserve">
+    <value>Klasörler</value>
+  </data>
+  <data name="PlaylistCombox.Content" xml:space="preserve">
+    <value>Çalma listeleri</value>
+  </data>
+  <data name="SongCombox.Content" xml:space="preserve">
+    <value>Şarkılar</value>
+  </data>
+  <data name="ArtistCombox.Content" xml:space="preserve">
+    <value>Sanatçılar</value>
+  </data>
+  <data name="DefaultMusicEntryInterface.Text" xml:space="preserve">
+    <value>Varsayılan müzik giriş arabirimi</value>
+  </data>
+  <data name="SettingInterface.Text" xml:space="preserve">
+    <value>Arabirim ayarları</value>
+  </data>
+  <data name="SettingCover.Text" xml:space="preserve">
+    <value>Kapak ayarları</value>
+  </data>
+  <data name="SettingCoverLyrics.Header" xml:space="preserve">
+    <value>Kapak şarkı sözleri ayarları</value>
+  </data>
+  <data name="SettingLyrics.Text" xml:space="preserve">
+    <value>Şarkı sözleri ayarları</value>
+  </data>
+  <data name="CoverServiceLrcAPISource.Header" xml:space="preserve">
+    <value>Kapak hizmeti LrcAPI kaynağı</value>
+  </data>
+  <data name="CoverServiceLrcAPISourceDoc" xml:space="preserve">
+    <value>belge:https://docs.lrc.cx/docs/QuickStart/</value>
+  </data>
+  <data name="CoverServiceLrcAPISourceAuthCode.Header" xml:space="preserve">
+    <value>Kapak hizmeti LrcAPI kaynağı kimlik doğrulama kodu</value>
+  </data>
+
+  <data name="MaximumNumberOfPreLoadedCovers.Text" xml:space="preserve">
+    <value>Önceden yüklenen en fazla kapak sayısı</value>
+  </data>
+  <data name="AutoCoverMatching.Text" xml:space="preserve">
+    <value>Otomatik kapak eşleştirme</value>
+  </data>
+  <data name="AutoLyricMatching.Text" xml:space="preserve">
+    <value>Otomatik şarkı sözü eşleştirme</value>
+  </data>
+  <data name="NeedConfigureLrcAPIService" xml:space="preserve">
+    <value>LrcAPI hizmetinin yapılandırılması gerekiyor</value>
+  </data>
+  <data name="CloseButtonFunction.Text" xml:space="preserve">
+    <value>Kapat düğmesi işlevi</value>
+  </data>
+  <data name="CloseApp.Content" xml:space="preserve">
+    <value>Uygulamayı kapat</value>
+  </data>
+  <data name="Backgrounder.Content" xml:space="preserve">
+    <value>Arka plana küçült</value>
+  </data>
+  <data name="Appearance.Text" xml:space="preserve">
+    <value>Görünüm</value>
+  </data>
+  <data name="AppStyle.Text" xml:space="preserve">
+    <value>Uygulama stili</value>
+  </data>
+  <data name="MicaStyle.Content" xml:space="preserve">
+    <value>Mica</value>
+  </data>
+  <data name="AcrylicStyle.Content" xml:space="preserve">
+    <value>Acrylic</value>
+  </data>
+  <data name="TransparentAcrylicStyle.Content" xml:space="preserve">
+    <value>Saydam Acrylic</value>
+  </data>
+  <data name="ThemeStyle.Text" xml:space="preserve">
+    <value>Uygulama teması</value>
+  </data>
+  <data name="SystemDefaultTheme.Content" xml:space="preserve">
+    <value>Sistem varsayılanı</value>
+  </data>
+  <data name="Dark.Content" xml:space="preserve">
+    <value>Koyu</value>
+  </data>
+  <data name="Light.Content" xml:space="preserve">
+    <value>Açık</value>
+  </data>
+  <data name="FlyoutPlayItem" xml:space="preserve">
+    <value>Oynat</value>
+  </data>
+  <data name="FlyoutFavoriteItem" xml:space="preserve">
+    <value>Favori ekle/kaldır</value>
+  </data>
+  <data name="FlyoutAddToPlaylistItem" xml:space="preserve">
+    <value>Çalma listesine ekle</value>
+  </data>
+  <data name="FlyoutConvertItem" xml:space="preserve">
+    <value>Dönüştür</value>
+  </data>
+  <data name="FlyoutConvertWavItem.Text" xml:space="preserve">
+    <value>WAV</value>
+  </data>
+  <data name="FlyoutConvertMp3Item.Text" xml:space="preserve">
+    <value>MP3</value>
+  </data>
+  <data name="FlyoutConvertFlacItem.Text" xml:space="preserve">
+    <value>Flac</value>
+  </data>
+  <data name="FlyoutOpenLocationItem" xml:space="preserve">
+    <value>Dosya konumunu aç</value>
+  </data>
+  <data name="FlyoutPropertiesItem" xml:space="preserve">
+    <value>Özellikler</value>
+  </data>
+  <data name="FlyoutDeleteItem" xml:space="preserve">
+    <value>Diskten sil</value>
+  </data>
+  <data name="PlayListDeleteMenu.Text" xml:space="preserve">
+    <value>Çalma listesini sil</value>
+  </data>
+  <data name="FlyoutRemoveFromPlaylistItem" xml:space="preserve">
+    <value>Çalma listesinden kaldır</value>
+  </data>
+  <data name="CancelFavoriteMenuItem.Text" xml:space="preserve">
+    <value>Favorilerden kaldır</value>
+  </data>
+  <data name="SendToUsbDevice" xml:space="preserve">
+    <value>USB cihazına gönder</value>
+  </data>
+  <data name="Path" xml:space="preserve">
+    <value>Yol</value>
+  </data>
+  <data name="FreeSpace" xml:space="preserve">
+    <value>Boş alan</value>
+  </data>
+  <data name="Rescan" xml:space="preserve">
+    <value>Yeniden tara</value>
+  </data>
+  <data name="FlyoutProperties" xml:space="preserve">
+    <value>Özellikler</value>
+  </data>
+  <data name="FlyoutAddToPlaylist" xml:space="preserve">
+    <value>Çalma listesine ekle</value>
+  </data>
+  <data name="FlyoutPlay" xml:space="preserve">
+    <value>Oynat</value>
+  </data>
+  <data name="FlyoutFavorite" xml:space="preserve">
+    <value>Favorilere ekle</value>
+  </data>
+  <data name="AddToFavourite" xml:space="preserve">
+    <value>Favorilere ekle</value>
+  </data>
+  <data name="EnterPlaylistName" xml:space="preserve">
+    <value>Lütfen çalma listesi adını girin</value>
+  </data>
+  <data name="PrimaryButton" xml:space="preserve">
+    <value>Onayla</value>
+  </data>
+  <data name="CloseButton" xml:space="preserve">
+    <value>İptal</value>
+  </data>
+  <data name="DialogClose" xml:space="preserve">
+    <value>Kapat</value>
+  </data>
+  <data name="ModifyPlaylist" xml:space="preserve">
+    <value>Çalma listesini düzenle</value>
+  </data>
+  <data name="Converting" xml:space="preserve">
+    <value>Dönüştürülüyor</value>
+  </data>
+  <data name="Processing" xml:space="preserve">
+    <value>İşleniyor...</value>
+  </data>
+  <data name="AlbumDetailTitleBar.Text" xml:space="preserve">
+    <value>Albüm ayrıntıları</value>
+  </data>
+  <data name="ConfirmFlyout.Text" xml:space="preserve">
+    <value>Meta veriler bu albümdeki tüm şarkılara kaydedilsin mi?</value>
+  </data>
+  <data name="ConfirmButton.Content" xml:space="preserve">
+    <value>Onayla</value>
+  </data>
+  <data name="CancelButton.Content" xml:space="preserve">
+    <value>İptal</value>
+  </data>
+  <data name="SaveButton.Content" xml:space="preserve">
+    <value>Dosyaya yaz</value>
+  </data>
+  <data name="MusicDetailTitleBar.Text" xml:space="preserve">
+    <value>Müzik ayrıntıları</value>
+  </data>
+  <data name="LoadingGrid.Text" xml:space="preserve">
+    <value>Kaydediliyor, lütfen bekleyin...</value>
+  </data>
+  <data name="TitleTextBlock.Text" xml:space="preserve">
+    <value>Başlık</value>
+  </data>
+  <data name="AuthorTextBlock.Text" xml:space="preserve">
+    <value>Sanatçı</value>
+  </data>
+  <data name="AlbumTextBlock.Text" xml:space="preserve">
+    <value>Albüm</value>
+  </data>
+  <data name="YearTextBlock.Text" xml:space="preserve">
+    <value>Yıl</value>
+  </data>
+  <data name="TrackNumberBox.Text" xml:space="preserve">
+    <value>Parça numarası</value>
+  </data>
+  <data name="LyricsTextBox.Content" xml:space="preserve">
+    <value>Şarkı sözlerini çevrimiçi eşleştir</value>
+  </data>
+  <data name="DurationTextBlock.Text" xml:space="preserve">
+    <value>Süre</value>
+  </data>
+  <data name="BitDepthTextBlock.Text" xml:space="preserve">
+    <value>Bit derinliği</value>
+  </data>
+  <data name="BitRateTextBlock.Text" xml:space="preserve">
+    <value>Bit hızı</value>
+  </data>
+  <data name="SampleRateTextBlock.Text" xml:space="preserve">
+    <value>Örnekleme hızı</value>
+  </data>
+  <data name="LastFolderNameTextBlock.Text" xml:space="preserve">
+    <value>Son klasör adı</value>
+  </data>
+  <data name="PathTextBlock.Text" xml:space="preserve">
+    <value>Yol</value>
+  </data>
+  <data name="Lyrics.Text" xml:space="preserve">
+    <value>Şarkı sözleri:</value>
+  </data>
+  <data name="MusicDetailTitle" xml:space="preserve">
+    <value>Müzik ayrıntıları</value>
+  </data>
+  <data name="AlbumDetailTitle" xml:space="preserve">
+    <value>Albüm ayrıntıları</value>
+  </data>
+  <data name="LyricsGetFailed" xml:space="preserve">
+    <value>Şarkı sözleri bulunamadı, müziğin tadını çıkarın</value>
+  </data>
+  <data name="NoRecognizableLyrics" xml:space="preserve">
+    <value>Tanınabilir şarkı sözü yok</value>
+  </data>
+  <data name="Display" xml:space="preserve">
+    <value>Göster</value>
+  </data>
+  <data name="LastSong" xml:space="preserve">
+    <value>Önceki şarkı</value>
+  </data>
+  <data name="NextSong" xml:space="preserve">
+    <value>Sonraki şarkı</value>
+  </data>
+  <data name="PlayNPause" xml:space="preserve">
+    <value>Oynat/Duraklat</value>
+  </data>
+  <data name="Exit" xml:space="preserve">
+    <value>Çıkış</value>
+  </data>
+  <data name="TrayIconInitialized" xml:space="preserve">
+    <value>Tepsi simgesi başlatıldı</value>
+  </data>
+  <data name="UnknownAlbum" xml:space="preserve">
+    <value>Bilinmeyen albüm</value>
+  </data>
+  <data name="UnknownArtist" xml:space="preserve">
+    <value>Bilinmeyen sanatçı</value>
+  </data>
+  <data name="Error" xml:space="preserve">
+    <value>Hata</value>
+  </data>
+  <data name="DSDPlaybackFailed" xml:space="preserve">
+    <value>DSD çalma başarısız oldu</value>
+  </data>
+  <data name="SwitchingToSharedMode" xml:space="preserve">
+    <value>Lütfen çıkış modunu değiştirmeyi deneyin</value>
+  </data>
+  <data name="FileDoNotExist" xml:space="preserve">
+    <value>Dosya mevcut değil</value>
+  </data>
+  <data name="UpdatingLyricsFailed" xml:space="preserve">
+    <value>Şarkı sözleri güncellenemedi</value>
+  </data>
+  <data name="NoMusicInUSBDevice" xml:space="preserve">
+    <value>USB cihazında müzik dosyası yok</value>
+  </data>
+  <data name="FailedObtainCover" xml:space="preserve">
+    <value>Kapak alınamadı</value>
+  </data>
+  <data name="FailedObtainLyrics" xml:space="preserve">
+    <value>Şarkı sözleri alınamadı</value>
+  </data>
+  <data name="LyricsSaveToDataBase.Content" xml:space="preserve">
+    <value>Şarkı sözlerini veritabanına kaydet</value>
+  </data>
+  <data name="AppMainTitleIcon.ToolTipText" xml:space="preserve">
+    <value>Melody</value>
+  </data>
+  <data name="IconDisplay.Text" xml:space="preserve">
+    <value>Göster</value>
+  </data>
+  <data name="IconLastSong.Text" xml:space="preserve">
+    <value>Önceki şarkı</value>
+  </data>
+  <data name="IconNextSong.Text" xml:space="preserve">
+    <value>Sonraki şarkı</value>
+  </data>
+  <data name="IconPlayNPause.Text" xml:space="preserve">
+    <value>Oynat</value>
+  </data>
+  <data name="IconExit.Text" xml:space="preserve">
+    <value>Çıkış</value>
+  </data>
+  <data name="PleaseDragFolder" xml:space="preserve">
+    <value>Lütfen dosya yerine klasör sürükleyin</value>
+  </data>
+  <data name="Warning" xml:space="preserve">
+    <value>Uyarı</value>
+  </data>
+  <data name="IconListLoop" xml:space="preserve">
+    <value>Liste döngüsü</value>
+  </data>
+  <data name="IconRandomLoop" xml:space="preserve">
+    <value>Rastgele döngü</value>
+  </data>
+  <data name="IconSinglePlayback" xml:space="preserve">
+    <value>Tek parça çalma</value>
+  </data>
+  <data name="IconSingleTuneCirculation" xml:space="preserve">
+    <value>Tek parça döngüsü</value>
+  </data>
+  <data name="IconSinglePlaybackValue.Text" xml:space="preserve">
+    <value>Tek parça çalma</value>
+  </data>
+  <data name="IconRandomLoopValue.Text" xml:space="preserve">
+    <value>Rastgele döngü</value>
+  </data>
+  <data name="IconListLoopValue.Text" xml:space="preserve">
+    <value>Liste döngüsü</value>
+  </data>
+  <data name="IconSingleTuneCirculationValue.Text" xml:space="preserve">
+    <value>Tek parça döngüsü</value>
+  </data>
+  <data name="IconSettings.Text" xml:space="preserve">
+    <value>Ayarlar</value>
+  </data>
+  <data name="IconPlay" xml:space="preserve">
+    <value>Oynat</value>
+  </data>
+  <data name="IconPause" xml:space="preserve">
+    <value>Duraklat</value>
+  </data>
+  <data name="SettingDSDGain.Text" xml:space="preserve">
+    <value>DSD kazancı (+db)</value>
+  </data>
+  <data name="EqualizerDialogTitle.Text" xml:space="preserve">
+    <value>Ekolayzer (db)</value>
+  </data>
+  <data name="EqCustom.Content" xml:space="preserve">
+    <value>Özel</value>
+  </data>
+  <data name="EqFlat.Content" xml:space="preserve">
+    <value>Düz</value>
+  </data>
+  <data name="EqRock.Content" xml:space="preserve">
+    <value>Rock</value>
+  </data>
+  <data name="EqPop.Content" xml:space="preserve">
+    <value>Pop</value>
+  </data>
+  <data name="EqJazz.Content" xml:space="preserve">
+    <value>Caz</value>
+  </data>
+  <data name="EqClassical.Content" xml:space="preserve">
+    <value>Klasik</value>
+  </data>
+  <data name="EqElectronic.Content" xml:space="preserve">
+    <value>Elektronik</value>
+  </data>
+  <data name="EqVocal.Content" xml:space="preserve">
+    <value>Vokal</value>
+  </data>
+  <data name="EqSavePresetToolTip" xml:space="preserve">
+    <value>Değişiklikleri seçili özel hazır ayara kaydet</value>
+  </data>
+  <data name="EqDeletePresetToolTip" xml:space="preserve">
+    <value>Seçili özel hazır ayarı sil</value>
+  </data>
+  <data name="EqMoreOptionsToolTip" xml:space="preserve">
+    <value>İçe aktar / dışa aktar</value>
+  </data>
+  <data name="EqImportItem.Text" xml:space="preserve">
+    <value>Hazır ayarı içe aktar</value>
+  </data>
+  <data name="EqExportItem.Text" xml:space="preserve">
+    <value>Hazır ayarı dışa aktar</value>
+  </data>
+  <data name="EqPresetNameTitle" xml:space="preserve">
+    <value>Hazır ayar adını girin</value>
+  </data>
+  <data name="EqDeletePresetConfirm" xml:space="preserve">
+    <value>Seçili özel hazır ayar silinsin mi?</value>
+  </data>
+  <data name="EqImportFailed" xml:space="preserve">
+    <value>İçe aktarma başarısız: geçerli bir ekolayzer hazır ayar dosyası değil</value>
+  </data>
+  <data name="EqExportFailed" xml:space="preserve">
+    <value>Dışa aktarma başarısız</value>
+  </data>
+  <data name="EqAddPresetToolTip" xml:space="preserve">
+    <value>Hazır ayar ekle: geçerli ekolayzeri yeni bir özel hazır ayar olarak kaydet</value>
+  </data>
+  <data name="EqOverwritePreset" xml:space="preserve">
+    <value>Bu ada sahip bir hazır ayar zaten var. Üzerine yazılsın mı?</value>
+  </data>
+  <data name="EqPresetCustom" xml:space="preserve">
+    <value>Özel</value>
+  </data>
+  <data name="EqPresetFlat" xml:space="preserve">
+    <value>Düz</value>
+  </data>
+  <data name="EqPresetRock" xml:space="preserve">
+    <value>Rock</value>
+  </data>
+  <data name="EqPresetPop" xml:space="preserve">
+    <value>Pop</value>
+  </data>
+  <data name="EqPresetJazz" xml:space="preserve">
+    <value>Caz</value>
+  </data>
+  <data name="EqPresetClassical" xml:space="preserve">
+    <value>Klasik</value>
+  </data>
+  <data name="EqPresetElectronic" xml:space="preserve">
+    <value>Elektronik</value>
+  </data>
+  <data name="EqPresetVocal" xml:space="preserve">
+    <value>Vokal</value>
+  </data>
+  <data name="EqDeleteAction" xml:space="preserve">
+    <value>Sil</value>
+  </data>
+  <data name="CoverSize.Text" xml:space="preserve">
+    <value>Kapak küçük resmi boyutu</value>
+  </data>
+  <data name="CoverSizeToolTip" xml:space="preserve">
+    <value>0 özgün boyuttur, önerilen 150-200</value>
+  </data>
+  <data name="IconVolume.Text" xml:space="preserve">
+    <value>Ses düzeyi</value>
+  </data>
+  <data name="AnimationSettings.Header" xml:space="preserve">
+    <value>Animasyon ayarları</value>
+  </data>
+  <data name="EntranceAnimationTime.Header" xml:space="preserve">
+    <value>Giriş animasyonu süresi (ms)</value>
+  </data>
+  <data name="SlideAnimationTime.Header" xml:space="preserve">
+    <value>Kaydırma animasyonu süresi (ms)</value>
+  </data>
+  <data name="DrillInAnimationTime.Header" xml:space="preserve">
+    <value>Derinlemesine geçiş animasyonu süresi (ms)</value>
+  </data>
+  <data name="ProcessPriorityFunction.Header" xml:space="preserve">
+    <value>İşlem önceliği</value>
+  </data>
+  <data name="ProcessPriorityNormal.Content" xml:space="preserve">
+    <value>Normal</value>
+  </data>
+  <data name="ProcessPriorityAboveNormal.Content" xml:space="preserve">
+    <value>Yüksek</value>
+  </data>
+  <data name="InfoBarTitleConverter" xml:space="preserve">
+    <value>Ses dönüştürme</value>
+  </data>
+  <data name="InfoBarMessageConverter" xml:space="preserve">
+    <value>Hedef biçim, özgün biçimle aynı</value>
+  </data>
+  <data name="InfoBarMessageConverterFailed" xml:space="preserve">
+    <value>Ses dönüştürme başarısız oldu. Ayrıntılar için günlüğe bakın</value>
+  </data>
+  <data name="InfoBarMessageConverterFailedWithFile" xml:space="preserve">
+    <value>Dönüştürme başarısız oldu: {0}</value>
+  </data>
+  <data name="FlyoutConvertWav" xml:space="preserve">
+    <value>WAV</value>
+  </data>
+  <data name="FlyoutConvertMp3" xml:space="preserve">
+    <value>MP3</value>
+  </data>
+  <data name="FlyoutConvertFlac" xml:space="preserve">
+    <value>Flac</value>
+  </data>
+  <data name="FlyoutConvertOgg" xml:space="preserve">
+    <value>Ogg</value>
+  </data>
+  <data name="FlyoutConvertOpus" xml:space="preserve">
+    <value>Opus</value>
+  </data>
+  <data name="FlyoutConvertAac" xml:space="preserve">
+    <value>M4A (AAC)</value>
+  </data>
+  <data name="FlyoutConvertAlac" xml:space="preserve">
+    <value>M4A (ALAC)</value>
+  </data>
+  <data name="SendOriginalFormat" xml:space="preserve">
+    <value>Özgün biçimi gönder</value>
+  </data>
+  <data name="NumberOfSongs" xml:space="preserve">
+    <value>Şarkılar</value>
+  </data>
+  <data name="PlayAll.Text" xml:space="preserve">
+    <value>Tümünü oynat</value>
+  </data>
+  <data name="AddTo.Text" xml:space="preserve">
+    <value>Şuraya ekle</value>
+  </data>
+  <data name="Edit.Text" xml:space="preserve">
+    <value>Düzenle</value>
+  </data>
+  <data name="NumberOfAlbums" xml:space="preserve">
+    <value>albüm</value>
+  </data>
+  <data name="NumberOfArtists" xml:space="preserve">
+    <value>Sanatçılar</value>
+  </data>
+  <data name="Artist" xml:space="preserve">
+    <value>Sanatçı</value>
+  </data>
+  <data name="Folder" xml:space="preserve">
+    <value>Klasör</value>
+  </data>
+  <data name="Playlist" xml:space="preserve">
+    <value>Çalma listesi</value>
+  </data>
+  <data name="SaveLyricsTextBox.Content" xml:space="preserve">
+    <value>LRC şarkı sözlerini yerel olarak kaydet</value>
+  </data>
+  <data name="RemoveFolderTitle" xml:space="preserve">
+    <value>Klasörü kaldırmak istiyor musunuz</value>
+  </data>
+  <data name="PlaybackSpectrum" xml:space="preserve">
+    <value>Spektrum katmanı</value>
+  </data>
+  <data name="PlaybackSpectrumDescription" xml:space="preserve">
+    <value>Yalnızca gölgelendirici arka plan etkinleştirildiğinde çalışır.</value>
+  </data>
+  <data name="PlaybackSpectrumColor" xml:space="preserve">
+    <value>Renk</value>
+  </data>
+  <data name="PlaybackSpectrumAdaptiveColor" xml:space="preserve">
+    <value>Uyarlanabilir renk</value>
+  </data>
+  <data name="PlaybackSpectrumAdaptiveGray" xml:space="preserve">
+    <value>Uyarlanabilir gri tonlama</value>
+  </data>
+  <data name="PlaybackSpectrumCustom" xml:space="preserve">
+    <value>Özel</value>
+  </data>
+  <data name="PlaybackSpectrumOpacity" xml:space="preserve">
+    <value>Opaklık (%)</value>
+  </data>
+  <data name="PlaybackSpectrumPosition" xml:space="preserve">
+    <value>Konum</value>
+  </data>
+  <data name="PlaybackSpectrumTop" xml:space="preserve">
+    <value>Üst</value>
+  </data>
+  <data name="PlaybackSpectrumBottom" xml:space="preserve">
+    <value>Alt</value>
+  </data>
+  <data name="PlaybackSpectrumAroundArtwork" xml:space="preserve">
+    <value>Kapak çevresinde</value>
+  </data>
+  <data name="PlaybackSpectrumStyle" xml:space="preserve">
+    <value>Stil</value>
+  </data>
+  <data name="PlaybackSpectrumCurve" xml:space="preserve">
+    <value>Eğri</value>
+  </data>
+  <data name="PlaybackSpectrumBars" xml:space="preserve">
+    <value>Çubuklar</value>
+  </data>
+  <data name="PlaybackSpectrumCount" xml:space="preserve">
+    <value>Bant sayısı</value>
+  </data>
+  <data name="PlaybackSpectrumSensitivity" xml:space="preserve">
+    <value>Hassasiyet (%)</value>
+  </data>
+  <data name="PlaybackSpectrumDelay" xml:space="preserve">
+    <value>Gecikme (ms)</value>
+  </data>
+  <data name="PlaybackSpectrumBreathing" xml:space="preserve">
+    <value>Spektrum titreşimi (%)</value>
+  </data>
+  <data name="PlaybackSpectrumBreathingIntensity" xml:space="preserve">
+    <value>Titreşim yoğunluğu (%)</value>
+  </data>
+  <data name="PlaybackSpectrumGlow" xml:space="preserve">
+    <value>Parlama</value>
+  </data>
+  <data name="ShaderBackground.Text" xml:space="preserve">
+    <value>Gölgeleyici arka plan</value>
+  </data>
+  <data name="BackgroundShader.Text" xml:space="preserve">
+    <value>Arka plan gölgeleyicisi</value>
+  </data>
+  <data name="BackgroundShader_Fluid.Content" xml:space="preserve">
+    <value>Akışkan</value>
+  </data>
+  <data name="BackgroundShader_PS3XMB.Content" xml:space="preserve">
+    <value>PS3 XMB</value>
+  </data>
+  <data name="BackgroundShader_GradientFlow.Content" xml:space="preserve">
+    <value>Gradyan akışı</value>
+  </data>
+  <data name="BackgroundShader_WavyBackground.Content" xml:space="preserve">
+    <value>Dalgalı arka plan</value>
+  </data>
+  <data name="BackgroundShader_ChromaticResonance.Content" xml:space="preserve">
+    <value>Renk şeritleri</value>
+  </data>
+  <data name="BackgroundShader_LiquidFlow.Content" xml:space="preserve">
+    <value>Sıvı akışı</value>
+  </data>
+  <data name="BackgroundShader_RotatingMesh.Content" xml:space="preserve">
+    <value>Dönen örgü</value>
+  </data>
+  <data name="ReGetLyrics" xml:space="preserve">
+    <value>Şarkı sözlerini al</value>
+  </data>
+  <data name="SettingsAbout.Text" xml:space="preserve">
+    <value>Hakkında</value>
+  </data>
+  <data name="ThirdPartyComponents.Content" xml:space="preserve">
+    <value>Üçüncü taraf bileşenler</value>
+  </data>
+  <data name="ThirdPartyComponentsText" xml:space="preserve">
+    <value>Üçüncü taraf bileşenler</value>
+  </data>
+  <data name="FlyoutAddToCurrentPlayList" xml:space="preserve">
+    <value>Geçerli çalma listesine ekle</value>
+  </data>
+  <data name="CoverCacheDescription" xml:space="preserve">
+    <value>Albüm kapağı özgün görüntü önbelleği</value>
+  </data>
+  <data name="AppTitleHeader.Header" xml:space="preserve">
+    <value>Melody</value>
+  </data>
+  <data name="CoverLoadThreadCount.Header" xml:space="preserve">
+    <value>Kapak yükleme iş parçacığı sayısı</value>
+  </data>
+  <data name="CoverLoadThreadCountDescription" xml:space="preserve">
+    <value>Albüm sayfasında albüm kapağını yükleyen iş parçacığı sayısı. Uygulamayı yeniden başlatınca etkinleşir</value>
+  </data>
+  <data name="FolderWatchEnabled.Text" xml:space="preserve">
+    <value>Müzik kitaplığı klasör izleme</value>
+  </data>
+  <data name="DiskNumberBox.Text" xml:space="preserve">
+    <value>Disk numarası</value>
+  </data>
+  <data name="ReadLyricsFromFile.Content" xml:space="preserve">
+    <value>Meta verileri dosyadan al</value>
+  </data>
+  <data name="saveConfirm.Text" xml:space="preserve">
+    <value>Meta veriler müzik dosyasına yazılsın mı</value>
+  </data>
+  <data name="IsCustomAppSize.Text" xml:space="preserve">
+    <value>Özel pencere boyutu etkinleştirilsin mi</value>
+  </data>
+  <data name="AppHeight.Text" xml:space="preserve">
+    <value>Pencere yüksekliği</value>
+  </data>
+  <data name="AppWidth.Text" xml:space="preserve">
+    <value>Pencere genişliği</value>
+  </data>
+  <data name="CustomAppSizeDescription" xml:space="preserve">
+    <value>Genişlik ve yükseklik, ekranın DPI değerine göre uyarlanır</value>
+  </data>
+  <data name="CreateTime.Text" xml:space="preserve">
+    <value>Oluşturma zamanı</value>
+  </data>
+  <data name="SortOrderCreateTimeASC" xml:space="preserve">
+    <value>Oluşturma zamanı (artan)</value>
+  </data>
+  <data name="SortOrderCreateTimeDESC" xml:space="preserve">
+    <value>Oluşturma zamanı (azalan)</value>
+  </data>
+  <data name="SortOrderUpdateTimeASC" xml:space="preserve">
+    <value>Güncelleştirme zamanı (artan)</value>
+  </data>
+  <data name="SortOrderUpdateTimeDESC" xml:space="preserve">
+    <value>Güncelleştirme zamanı (azalan)</value>
+  </data>
+  <data name="SortOrderYearASC" xml:space="preserve">
+    <value>Yıl (artan)</value>
+  </data>
+  <data name="SortOrderYearDESC" xml:space="preserve">
+    <value>Yıl (azalan)</value>
+  </data>
+  <data name="UpdateTime.Text" xml:space="preserve">
+    <value>Güncelleştirme zamanı</value>
+  </data>
+  <data name="SaveToDataBase.Content" xml:space="preserve">
+    <value>Veritabanına kaydet</value>
+  </data>
+  <data name="ImportM3u8" xml:space="preserve">
+    <value>Çalma listesini m3u8'den içe aktar</value>
+  </data>
+  <data name="ExportM3u8.Content" xml:space="preserve">
+    <value>m3u8 olarak dışa aktar</value>
+  </data>
+  <data name="LogPath.Content" xml:space="preserve">
+    <value>Günlük dizinini aç</value>
+  </data>
+  <data name="LyricsFontFamily.Text" xml:space="preserve">
+    <value>Şarkı sözleri yazı tipi</value>
+  </data>
+  <data name="SettingIsGlobalFFmpegEnabled.Header" xml:space="preserve">
+    <value>Genel FFmpeg kod çözme</value>
+  </data>
+  <data name="TransparentTintStyle.Content" xml:space="preserve">
+    <value>Saydam</value>
+  </data>
+  <data name="CustomAcrylicStyle.Content" xml:space="preserve">
+    <value>Özel akrilik</value>
+  </data>
+  <data name="CustomOpacity.Text" xml:space="preserve">
+    <value>Opaklık</value>
+  </data>
+  <data name="IsUpdateBackDrop.Text" xml:space="preserve">
+    <value>Pencereler odak dışındayken arka plan güncelleştirmelerini durdur</value>
+  </data>
+  <data name="LyricsAlignment.Text" xml:space="preserve">
+    <value>Şarkı sözleri hizalaması</value>
+  </data>
+  <data name="PlayingDetailAlignment.Text" xml:space="preserve">
+    <value>Parça bilgileri hizalaması</value>
+  </data>
+  <data name="UseAlignmentInPortrait.Text" xml:space="preserve">
+    <value>Hizalamayı dikey modda uygula</value>
+  </data>
+  <data name="ForceLeftWhenOff" xml:space="preserve">
+    <value>Kapalıyken dikey mod sola hizalamayı zorlar</value>
+  </data>
+  <data name="MusicInfoVisible.Text" xml:space="preserve">
+    <value>Ses bilgileri görünür</value>
+  </data>
+  <data name="Left.Content" xml:space="preserve">
+    <value>Sol</value>
+  </data>
+  <data name="Center.Content" xml:space="preserve">
+    <value>Orta</value>
+  </data>
+  <data name="Right.Content" xml:space="preserve">
+    <value>Sağ</value>
+  </data>
+  <data name="LyricsMargin.Text" xml:space="preserve">
+    <value>Şarkı sözleri kenar boşluğu</value>
+  </data>
+  <data name="SpectrumVisualization.Header" xml:space="preserve">
+    <value>LightRhymes</value>
+  </data>
+  <data name="LyricsFontSize.Text" xml:space="preserve">
+    <value>Şarkı sözleri yazı tipi boyutu</value>
+  </data>
+  <data name="AreUSureDeleteFromDisk" xml:space="preserve">
+    <value>Müziği diskten silmek istediğinizden emin misiniz?</value>
+  </data>
+  <data name="AreUSureDeletePlayList" xml:space="preserve">
+    <value>Bu çalma listesi silinsin mi?</value>
+  </data>
+  <data name="SongListCoverEnable.Header" xml:space="preserve">
+    <value>Şarkı listesi kapağı</value>
+  </data>
+  <data name="ListCoverEnable.Header" xml:space="preserve">
+    <value>Liste kapağı</value>
+  </data>
+  <data name="ListCoverEnableTooltip" xml:space="preserve">
+    <value>Listede kapak görüntülemeyi etkinleştirir. Performans sorunları yaşarsanız duruma göre bu seçeneği kapatın</value>
+  </data>
+  <data name="SongCollectionListCoverEnable.Header" xml:space="preserve">
+    <value>Şarkı koleksiyonu listesi kapağı</value>
+  </data>
+  <data name="FavouriteListCoverEnabled.Header" xml:space="preserve">
+    <value>Favori listesi kapağı</value>
+  </data>
+  <data name="PlayListCoverEnabled.Header" xml:space="preserve">
+    <value>Çalma listesi kapağı</value>
+  </data>
+  <data name="ChangeMusicCoverCache.Content" xml:space="preserve">
+    <value>Konumu değiştir</value>
+  </data>
+  <data name="FolderNumberOfSongs.Text" xml:space="preserve">
+    <value>Şarkılar</value>
+  </data>
+  <data name="AddFolderPageTitle.Text" xml:space="preserve">
+    <value>Müzik klasörleri</value>
+  </data>
+  <data name="AddFolderPageWelcomeTitle.Text" xml:space="preserve">
+    <value>Melody'a hoş geldiniz</value>
+  </data>
+  <data name="AddFolderPageWelcomeSubtitle.Text" xml:space="preserve">
+    <value>Kitaplığınızı oluşturmaya başlamak için yerel müzik klasörlerini ekleyin. Yaygın ses biçimlerini destekler; şarkı sözleri ve kapak eşleştirmesi otomatik yapılır.</value>
+  </data>
+  <data name="AddFolderPageDragHint.Text" xml:space="preserve">
+    <value>veya klasörleri buraya sürükleyin</value>
+  </data>
+  <data name="AddFolderPageDropOverlayText.Text" xml:space="preserve">
+    <value>Klasörleri eklemek için bırakın</value>
+  </data>
+  <data name="AddFolderPageFolderCountSuffix.Text" xml:space="preserve">
+    <value>klasör</value>
+  </data>
+  <data name="OpenFolderToolTip.Content" xml:space="preserve">
+    <value>Klasörü aç</value>
+  </data>
+  <data name="RescanFolderToolTip.Content" xml:space="preserve">
+    <value>Yeniden tara</value>
+  </data>
+  <data name="RemoveFolderToolTip.Content" xml:space="preserve">
+    <value>Klasörü kaldır</value>
+  </data>
+  <data name="CoverDiskCache.Text" xml:space="preserve">
+    <value>Önbellek konumu</value>
+  </data>
+  <data name="OfficialWebSite.Content" xml:space="preserve">
+    <value>Resmi web sitesi</value>
+  </data>
+  <data name="AlbumSongs.Text" xml:space="preserve">
+    <value>Şarkılar</value>
+  </data>
+  <data name="ExportM3u8List.Text" xml:space="preserve">
+    <value>m3u8 olarak dışa aktar</value>
+  </data>
+  <data name="DSD2PCMFreq.Text" xml:space="preserve">
+    <value>DSDtoPCM örnekleme hızı</value>
+  </data>
+  <data name="DsdDopDescription" xml:space="preserve">
+    <value>Bu modda ekolayzer devre dışıdır; DoP için Wasapi özel mod, Native için ASIO gerekir. Yalnızca donanım ses düzeyi desteklenir.</value>
+  </data>
+  <data name="DefaultDevice" xml:space="preserve">
+    <value>Varsayılan cihaz</value>
+  </data>
+  <data name="FlyoutConvertOggItem.Text" xml:space="preserve">
+    <value>Ogg</value>
+  </data>
+  <data name="FlyoutConvertOpusItem.Text" xml:space="preserve">
+    <value>Opus</value>
+  </data>
+  <data name="WasapiExclusivePushText" xml:space="preserve">
+    <value>Wasapi özel mod (Push)</value>
+  </data>
+  <data name="WasapiExclusiveEventText" xml:space="preserve">
+    <value>Wasapi özel mod (Event)</value>
+  </data>
+  <data name="WasapiSharedText" xml:space="preserve">
+    <value>Wasapi paylaşılan mod</value>
+  </data>
+  <data name="MainGitHub.Content" xml:space="preserve">
+    <value>Ana program GitHub</value>
+  </data>
+  <data name="PlayerGitHub.Content" xml:space="preserve">
+    <value>Ses programı GitHub</value>
+  </data>
+  <data name="PlaybackTransitions" xml:space="preserve">
+    <value>Oynatma geçişleri</value>
+  </data>
+  <data name="PlaybackTransitionsDescription" xml:space="preserve">
+    <value>Geçişler uyumlu yerel PCM parçaları sona erdiğinde uygulanır. Sabit ve akıllı çapraz geçiş, oynatma sırasında “Sonraki şarkı” düğmesine bastığınızda da uygulanır.</value>
+  </data>
+  <data name="PlaybackTransitionMode" xml:space="preserve">
+    <value>Parçalar arası geçiş</value>
+  </data>
+  <data name="PlaybackTransitionNormal" xml:space="preserve">
+    <value>Normal</value>
+  </data>
+  <data name="PlaybackTransitionGapless" xml:space="preserve">
+    <value>Standart boşluksuz geçiş</value>
+  </data>
+  <data name="PlaybackTransitionCrossfade" xml:space="preserve">
+    <value>Sabit çapraz geçiş</value>
+  </data>
+  <data name="PlaybackTransitionSmart" xml:space="preserve">
+    <value>Akıllı</value>
+  </data>
+  <data name="PlaybackTransitionDuration" xml:space="preserve">
+    <value>Çapraz geçiş süresi (ms)</value>
+  </data>
+  <data name="PlaybackTransitionSmartDescription" xml:space="preserve">
+    <value>Albümdeki ardışık parçalar sonuna kadar çalındığında boşluksuz geçer. Örtüşme, seçilen süreyi aşmadan parça sürelerine ve sonraki parçanın girişindeki ses düzeyine göre ayarlanır.</value>
+  </data>
+  <data name="ManualPlaybackFades" xml:space="preserve">
+    <value>Elle oynatma denetimlerinde ses geçişi</value>
+  </data>
+  <data name="ManualPlaybackFadesDescription" xml:space="preserve">
+    <value>Başlatırken, duraklatırken ve çapraz geçiş olmadan elle parça değiştirirken sesi 300 ms içinde yumuşakça açar veya kısar.</value>
+  </data>
+  <data name="WFWLyricsEnabled.Header" xml:space="preserve">
+    <value>Sözcük sözcük şarkı sözleri efekti</value>
+  </data>
+  <data name="LyricsBlurAmount.Text" xml:space="preserve">
+    <value>Şarkı sözleri bulanıklık miktarı</value>
+  </data>
+  <data name="CharFloatAmount.Text" xml:space="preserve">
+    <value>Karakter yükselme miktarı</value>
+  </data>
+  <data name="CharScaleAmount.Text" xml:space="preserve">
+    <value>Karakter ölçekleme miktarı</value>
+  </data>
+  <data name="GlowAmount.Text" xml:space="preserve">
+    <value>Parıltı miktarı</value>
+  </data>
+  <data name="LongSyllableThreshold.Text" xml:space="preserve">
+    <value>Uzun hece eşiği (ms)</value>
+  </data>
+  <data name="UnplayedOpacity.Text" xml:space="preserve">
+    <value>Çalınmamış şarkı sözü opaklığı</value>
+  </data>
+  <data name="TranslatedOpacity.Text" xml:space="preserve">
+    <value>Çevrilmiş şarkı sözü opaklığı</value>
+  </data>
+  <data name="PlayingLineTopOffset.Text" xml:space="preserve">
+    <value>Çalan satır üst kaydırması</value>
+  </data>
+  <data name="TargetFrameRate.Text" xml:space="preserve">
+    <value>Şarkı sözleri kare hızı</value>
+  </data>
+  <data name="WFWLyricsDescription" xml:space="preserve">
+    <value>Efekt önizlemesi, gerçek sözcük sözcük şarkı sözleri değildir</value>
+  </data>
+  <data name="LrcTranslation.Text" xml:space="preserve">
+    <value>Lrc çevirisi</value>
+  </data>
+  <data name="UseImageDominantTheme.Text" xml:space="preserve">
+    <value>Albüm kapağı temasını kullan</value>
+  </data>
+  <data name="EnableLightWave.Text" xml:space="preserve">
+    <value>Arka plan ışık dalgasını etkinleştir</value>
+  </data>
+  <data name="PaletteAlgorithm.Text" xml:space="preserve">
+    <value>Palet algoritması</value>
+  </data>
+  <data name="RebootToApply" xml:space="preserve">
+    <value>Değişikliklerin etkili olması için uygulamayı yeniden başlatın.</value>
+  </data>
+  <data name="PlaybackTitleEffect.Text" xml:space="preserve">
+    <value>Başlık animasyonu</value>
+  </data>
+  <data name="TextDefaultEffect" xml:space="preserve">
+    <value>Varsayılan (düşük GPU yükü)</value>
+  </data>
+  <data name="TextFadeEffect" xml:space="preserve">
+    <value>Soldurma (düşük GPU yükü)</value>
+  </data>
+  <data name="TextWipeEffect" xml:space="preserve">
+    <value>Silme (düşük GPU yükü)</value>
+  </data>
+  <data name="TextBlurEffect" xml:space="preserve">
+    <value>Bulanıklaştırma (yüksek GPU yükü)</value>
+  </data>
+  <data name="TextElasticEffect" xml:space="preserve">
+    <value>Elastik (düşük GPU yükü)</value>
+  </data>
+  <data name="TextMotionBlurEffect" xml:space="preserve">
+    <value>Hareket bulanıklığı (yüksek GPU yükü)</value>
+  </data>
+  <data name="TextPivotEffect" xml:space="preserve">
+    <value>Pivot (yüksek GPU yükü)</value>
+  </data>
+  <data name="TextZoomEffect" xml:space="preserve">
+    <value>Yakınlaştırma (düşük GPU yükü)</value>
+  </data>
+  <data name="KrcTranslation.Text" xml:space="preserve">
+    <value>Krc çevirisi</value>
+  </data>
+  <data name="LyricsTimeOffset.Content" xml:space="preserve">
+    <value>Şarkı sözü zaman kaydırması</value>
+  </data>
+  <data name="LyricsTimeOffsetTag.Text" xml:space="preserve">
+    <value>Şarkı sözü zaman kaydırması</value>
+  </data>
+  <data name="WordLyricsEffects.Text" xml:space="preserve">
+    <value>Sözcük sözcük şarkı sözü efektleri</value>
+  </data>
+  <data name="EnableCustomLyricsColor.Text" xml:space="preserve">
+    <value>Özel şarkı sözü rengi</value>
+  </data>
+  <data name="SettingsContent.Content" xml:space="preserve">
+    <value>Ayarlar</value>
+  </data>
+  <data name="FogEffect.Text" xml:space="preserve">
+    <value>Sis efekti</value>
+  </data>
+  <data name="SnowEffect.Text" xml:space="preserve">
+    <value>Kar efekti</value>
+  </data>
+  <data name="RaindropEffect.Text" xml:space="preserve">
+    <value>Yağmur damlası efekti</value>
+  </data>
+  <data name="ShaderBackgroundExpander.Text" xml:space="preserve">
+    <value>Gölgeleyici arka plan</value>
+  </data>
+  <data name="ShortcutTextBoxPlaceholder" xml:space="preserve">
+    <value>Kısayolu kaydetmek için tıklayın</value>
+  </data>
+  <data name="ShortcutTextBoxClearToolTip.Content" xml:space="preserve">
+    <value>Kısayolu temizle</value>
+  </data>
+  <data name="ShortcutTextBoxCheckToolTip.Content" xml:space="preserve">
+    <value>Kısayol kaydını denetle</value>
+  </data>
+  <data name="SettingsPageShortcuts.Text" xml:space="preserve">
+    <value>Kısayollar</value>
+  </data>
+  <data name="SettingsPagePlayPauseShortcut.Text" xml:space="preserve">
+    <value>Oynat / Duraklat</value>
+  </data>
+  <data name="SettingsPageNextSongShortcut.Text" xml:space="preserve">
+    <value>Sonraki şarkı</value>
+  </data>
+  <data name="SettingsPagePreviousSongShortcut.Text" xml:space="preserve">
+    <value>Önceki şarkı</value>
+  </data>
+  <data name="ShortcutCheckTitle" xml:space="preserve">
+    <value>Denetle</value>
+  </data>
+  <data name="ShortcutCheckNoKey" xml:space="preserve">
+    <value>Kısayol ayarlanmadı.</value>
+  </data>
+  <data name="ShortcutCheckRegistered" xml:space="preserve">
+    <value>Kısayol şu anda kayıtlı.</value>
+  </data>
+  <data name="ShortcutCheckConflict" xml:space="preserve">
+    <value>Kısayol kaydı başka bir uygulamayla çakışabilir.</value>
+  </data>
+  <data name="SettingsPageVolumeUpShortcut.Text" xml:space="preserve">
+    <value>Ses düzeyini yükselt</value>
+  </data>
+  <data name="SettingsPageVolumeDownShortcut.Text" xml:space="preserve">
+    <value>Ses düzeyini düşür</value>
+  </data>
+  <data name="SettingsPageTogglePlayingDetailShortcut.Text" xml:space="preserve">
+    <value>Oynatma ayrıntısını aç/kapat</value>
+  </data>
+  <data name="SettingsPageBackShortcut.Text" xml:space="preserve">
+    <value>Geri</value>
+  </data>
+  <data name="SettingsPageShowWindowShortcut.Text" xml:space="preserve">
+    <value>Gizle / Göster</value>
+  </data>
+  <data name="SettingsPageToggleFullScreenShortcut.Text" xml:space="preserve">
+    <value>Tam ekranı aç/kapat</value>
+  </data>
+  <data name="SettingsPageToggleDesktopLyricsShortcut.Text" xml:space="preserve">
+    <value>Masaüstü şarkı sözlerini göster / gizle</value>
+  </data>
+  <data name="SettingsPageToggleDesktopLyricsLockShortcut.Text" xml:space="preserve">
+    <value>Masaüstü şarkı sözlerini kilitle / kilidini aç</value>
+  </data>
+  <data name="SettingsPageToggleDesktopLyricsKaraokeShortcut.Text" xml:space="preserve">
+    <value>Masaüstü karaoke şarkı sözlerini etkinleştir / devre dışı bırak</value>
+  </data>
+  <data name="SettingsPageResetDesktopLyricsShortcut.Text" xml:space="preserve">
+    <value>Masaüstü şarkı sözleri penceresini sıfırla</value>
+  </data>
+<data name="SettingsPageEnableGlobalHotKey.Text" xml:space="preserve">
+    <value>Genel kısayol tuşları</value>
+  </data>
+  <data name="SettingsPageEnableGlobalHotKeyDescription.Text" xml:space="preserve">
+    <value>Kayıtlı genel kısayol tuşları diğer programlarla çakışabilir.</value>
+  </data>
+  <data name="GlobalHotKeyConflictTitleFormat" xml:space="preserve">
+    <value>Genel kısayol tuşu kullanımda: {0}</value>
+  </data>
+  <data name="GlobalHotKeyConflictPlayPause" xml:space="preserve">
+    <value>Oynat / Duraklat</value>
+  </data>
+  <data name="GlobalHotKeyConflictNextSong" xml:space="preserve">
+    <value>Sonraki şarkı</value>
+  </data>
+  <data name="GlobalHotKeyConflictPreviousSong" xml:space="preserve">
+    <value>Önceki şarkı</value>
+  </data>
+  <data name="GlobalHotKeyConflictVolumeUp" xml:space="preserve">
+    <value>Ses düzeyini yükselt</value>
+  </data>
+  <data name="GlobalHotKeyConflictVolumeDown" xml:space="preserve">
+    <value>Ses düzeyini düşür</value>
+  </data>
+  <data name="GlobalHotKeyConflictTogglePlayingDetail" xml:space="preserve">
+    <value>Oynatma ayrıntısını aç/kapat</value>
+  </data>
+  <data name="GlobalHotKeyConflictBack" xml:space="preserve">
+    <value>Geri</value>
+  </data>
+  <data name="GlobalHotKeyConflictShowWindow" xml:space="preserve">
+    <value>Pencereyi göster / gizle</value>
+  </data>
+  <data name="GlobalHotKeyConflictToggleFullScreen" xml:space="preserve">
+    <value>Tam ekranı aç/kapat</value>
+  </data>
+  <data name="GlobalHotKeyConflictToggleDesktopLyrics" xml:space="preserve">
+    <value>Masaüstü şarkı sözlerini göster / gizle</value>
+  </data>
+  <data name="GlobalHotKeyConflictToggleDesktopLyricsLock" xml:space="preserve">
+    <value>Masaüstü şarkı sözlerini kilitle / kilidini aç</value>
+  </data>
+  <data name="GlobalHotKeyConflictToggleDesktopLyricsKaraoke" xml:space="preserve">
+    <value>Masaüstü karaoke şarkı sözlerini etkinleştir / devre dışı bırak</value>
+  </data>
+  <data name="GlobalHotKeyConflictResetDesktopLyrics" xml:space="preserve">
+    <value>Masaüstü şarkı sözleri penceresini sıfırla</value>
+  </data>
+  <data name="Advanced.Text" xml:space="preserve">
+    <value>Gelişmiş</value>
+  </data>
+  <data name="ArtistSplitSymbols.Text" xml:space="preserve">
+    <value>Sanatçı ayırıcıları</value>
+  </data>
+  <data name="ArtistSplitSymbolsDescription.Text" xml:space="preserve">
+    <value>Sanatçı alanında birden çok sanatçıyı ayırmak için kullanılan simgeler (virgülle ayrılır). Örn. ", ; / 、 &amp; feat. :". Anında geçerli olur.</value>
+  </data>
+  <data name="SelectArtist" xml:space="preserve">
+    <value>Sanatçı seç</value>
+  </data>
+  <data name="WindowBoundsDescription.Text" xml:space="preserve">
+    <value>Ana pencere konumu</value>
+  </data>
+  <data name="WindowBoundsHint.Text" xml:space="preserve">
+    <value>Pencere konumu ve boyutu, uygulama çıkarken otomatik kaydedilir ve sonraki açılışta geri yüklenir. Pencere ekran dışındaysa sıfırlama düğmesine tıklayın.</value>
+  </data>
+  <data name="ResetWindowBounds.Content" xml:space="preserve">
+    <value>Pencere konumunu sıfırla</value>
+  </data>
+  <data name="StarOnGitHub.Text" xml:space="preserve">
+    <value>Bu projeyi beğendiyseniz GitHub'da bize bir Star vermeyi unutmayın!</value>
+  </data>
+  <data name="UpdateGuide.Text" xml:space="preserve">
+    <value>Kullanıcı kılavuzu</value>
+  </data>
+  <data name="GuideLink.Content" xml:space="preserve">
+    <value>Kullanıcı kılavuzunu görüntüle</value>
+  </data>
+  <data name="UpdateFaq.Text" xml:space="preserve">
+    <value>SSS</value>
+  </data>
+  <data name="FaqLink.Content" xml:space="preserve">
+    <value>SSS'yi görüntüle</value>
+  </data>
+  <data name="ScrollEasingType.Text" xml:space="preserve">
+    <value>Kaydırma yumuşatma eğrisi</value>
+  </data>
+  <data name="EasingTypeDescription" xml:space="preserve">
+    <value>Şarkı sözleri satırları arasındaki kaydırma animasyonu eğrisinin biçimi</value>
+  </data>
+  <data name="ScrollEasingMode.Text" xml:space="preserve">
+    <value>Kaydırma yumuşatma yönü</value>
+  </data>
+  <data name="EaseModeDescription" xml:space="preserve">
+    <value>Yumuşatmanın başta, sonda mı yoksa her iki uçta mı uygulanacağı</value>
+  </data>
+  <data name="EasingTypeLinear.Content" xml:space="preserve">
+    <value>Doğrusal</value>
+  </data>
+  <data name="EasingTypeSmoothStep.Content" xml:space="preserve">
+    <value>SmoothStep</value>
+  </data>
+  <data name="EasingTypeSine.Content" xml:space="preserve">
+    <value>Sinüs</value>
+  </data>
+  <data name="EasingTypeQuad.Content" xml:space="preserve">
+    <value>Quad</value>
+  </data>
+  <data name="EasingTypeCubic.Content" xml:space="preserve">
+    <value>Cubic</value>
+  </data>
+  <data name="EasingTypeQuart.Content" xml:space="preserve">
+    <value>Quart</value>
+  </data>
+  <data name="EasingTypeQuint.Content" xml:space="preserve">
+    <value>Quint</value>
+  </data>
+  <data name="EasingTypeExpo.Content" xml:space="preserve">
+    <value>Expo</value>
+  </data>
+  <data name="EasingTypeCircle.Content" xml:space="preserve">
+    <value>Circle</value>
+  </data>
+  <data name="EasingTypeBack.Content" xml:space="preserve">
+    <value>Back</value>
+  </data>
+  <data name="EasingTypeElastic.Content" xml:space="preserve">
+    <value>Elastic</value>
+  </data>
+  <data name="EasingTypeBounce.Content" xml:space="preserve">
+    <value>Bounce</value>
+  </data>
+  <data name="EaseModeIn.Content" xml:space="preserve">
+    <value>Giriş</value>
+  </data>
+  <data name="EaseModeOut.Content" xml:space="preserve">
+    <value>Çıkış</value>
+  </data>
+  <data name="EaseModeInOut.Content" xml:space="preserve">
+    <value>Giriş-Çıkış</value>
+  </data>
+  <data name="EaseModeContinuous.Content" xml:space="preserve">
+    <value>Sürekli</value>
+  </data>
+  <data name="IconDesktopLyrics.Text" xml:space="preserve">
+    <value>Masaüstü şarkı sözleri</value>
+  </data>
+  <data name="DesktopLyricsModeMenu.Text" xml:space="preserve">
+    <value>Masaüstü şarkı sözü modu</value>
+  </data>
+  <data name="DesktopLyricsModeFloating" xml:space="preserve">
+    <value>Yüzen pencere</value>
+  </data>
+  <data name="DesktopLyricsModeTaskbar" xml:space="preserve">
+    <value>Görev çubuğu</value>
+  </data>
+  <data name="DesktopLyricsPreviousButtonTooltip" xml:space="preserve">
+    <value>Önceki parça</value>
+  </data>
+  <data name="DesktopLyricsPlayPauseButtonTooltip" xml:space="preserve">
+    <value>Oynat veya duraklat</value>
+  </data>
+  <data name="DesktopLyricsNextButtonTooltip" xml:space="preserve">
+    <value>Sonraki parça</value>
+  </data>
+  <data name="IconLockDesktopLyrics" xml:space="preserve">
+    <value>Masaüstü şarkı sözlerini kilitle</value>
+  </data>
+  <data name="IconUnlockDesktopLyrics" xml:space="preserve">
+    <value>Masaüstü şarkı sözlerinin kilidini aç</value>
+  </data>
+  <data name="IconShowDesktopLyrics" xml:space="preserve">
+    <value>Masaüstü şarkı sözlerini göster</value>
+  </data>
+  <data name="IconHideDesktopLyrics" xml:space="preserve">
+    <value>Masaüstü şarkı sözlerini gizle</value>
+  </data>
+  <data name="IconEnableDesktopLyricsKaraoke" xml:space="preserve">
+    <value>Masaüstü karaoke şarkı sözlerini etkinleştir</value>
+  </data>
+  <data name="IconDisableDesktopLyricsKaraoke" xml:space="preserve">
+    <value>Masaüstü karaoke şarkı sözlerini devre dışı bırak</value>
+  </data>
+  <data name="IconResetDesktopLyrics.Text" xml:space="preserve">
+    <value>Masaüstü şarkı sözleri penceresini sıfırla</value>
+  </data>
+  <data name="DesktopLyricsFontSize.Text" xml:space="preserve">
+    <value>Masaüstü şarkı sözleri yazı tipi boyutu</value>
+  </data>
+  <data name="DesktopLyricsTaskbarLyricsWidth.Header" xml:space="preserve">
+    <value>Görev çubuğu şarkı sözü genişliği</value>
+  </data>
+  <data name="DesktopLyricsTaskbarLyricsWidth.Description" xml:space="preserve">
+    <value>Medya denetimlerinin yanında şarkı sözleri için ayrılan genişlik (piksel).</value>
+  </data>
+  <data name="DesktopLyricsFontFamily.Text" xml:space="preserve">
+    <value>Masaüstü şarkı sözleri yazı tipi</value>
+  </data>
+  <data name="DesktopLyricsColor.Text" xml:space="preserve">
+    <value>Masaüstü şarkı sözleri rengi</value>
+  </data>
+  <data name="DesktopLyricsCustomColor.Text" xml:space="preserve">
+    <value>Özel renk geçersiz kılma</value>
+  </data>
+  <data name="DesktopLyricsTranslation.Text" xml:space="preserve">
+    <value>Masaüstü şarkı sözleri çevirisi</value>
+  </data>
+  <data name="DesktopLyricsPronunciation.Text" xml:space="preserve">
+    <value>Masaüstü sözlerinde telaffuzu göster</value>
+  </data>
+  <data name="DesktopLyricsKaraoke.Text" xml:space="preserve">
+    <value>Masaüstü şarkı sözleri karaoke efekti</value>
+  </data>
+  <data name="DesktopLyricsGlow.Text" xml:space="preserve">
+    <value>Masaüstü şarkı sözleri parıltısı</value>
+  </data>
+  <data name="DesktopLyricsCharFloat.Text" xml:space="preserve">
+    <value>Masaüstü şarkı sözleri karakter yükselmesi</value>
+  </data>
+  <data name="DesktopLyricsCharScale.Text" xml:space="preserve">
+    <value>Masaüstü şarkı sözleri karakter ölçeği</value>
+  </data>
+  <data name="DesktopLyricsLongSyllableThreshold.Text" xml:space="preserve">
+    <value>Masaüstü şarkı sözleri uzun hece eşiği (ms)</value>
+  </data>
+  <data name="DesktopLyricsGlowAmount.Text" xml:space="preserve">
+    <value>Masaüstü şarkı sözleri parıltı miktarı</value>
+  </data>
+  <data name="DesktopLyricsCharFloatAmount.Text" xml:space="preserve">
+    <value>Masaüstü şarkı sözleri karakter yükselme miktarı</value>
+  </data>
+  <data name="DesktopLyricsCharScaleAmount.Text" xml:space="preserve">
+    <value>Masaüstü şarkı sözleri karakter ölçek miktarı</value>
+  </data>
+  <data name="DesktopLyricsShadowAmount.Text" xml:space="preserve">
+    <value>Masaüstü şarkı sözleri gölge miktarı</value>
+  </data>
+  <data name="DesktopLyricsFontWeight.Text" xml:space="preserve">
+    <value>Masaüstü şarkı sözleri yazı tipi kalınlığı</value>
+  </data>
+  <data name="DesktopLyricsWeightNormal.Content" xml:space="preserve">
+    <value>Normal</value>
+  </data>
+  <data name="DesktopLyricsWeightMedium.Content" xml:space="preserve">
+    <value>Orta</value>
+  </data>
+  <data name="DesktopLyricsWeightSemiBold.Content" xml:space="preserve">
+    <value>Yarı kalın</value>
+  </data>
+  <data name="DesktopLyricsWeightBold.Content" xml:space="preserve">
+    <value>Kalın</value>
+  </data>
+  <data name="LyricsFontWeight.Text" xml:space="preserve">
+    <value>Şarkı sözleri yazı tipi kalınlığı</value>
+  </data>
+  <data name="RtssWarningTitle" xml:space="preserve">
+    <value>Enjeksiyon tabanlı yazılımlarla uyumsuz (FPS kaplamaları / sistem özelleştirme)</value>
+  </data>
+  <data name="RtssWarningBody" xml:space="preserve">
+    <value>"Masaüstü şarkı sözleri" ve gölgeleyici arka planı aynı anda etkinleştirildiğinde, RTSS / MSI Afterburner gibi FPS kaplamalarının DXGI kancaları uygulamayı çökertebilir; Windhawk / StartAllBack gibi enjeksiyon tabanlı sistem özelleştirme araçları da çökmelere yol açabilir. Bu programları kapatın veya bu oynatıcıyı dışlama listelerine ekleyin.</value>
+  </data>
+  <data name="SettingsSectionAudio.Text" xml:space="preserve">
+    <value>Ses</value>
+  </data>
+  <data name="SettingsSectionGeneral.Text" xml:space="preserve">
+    <value>Genel</value>
+  </data>
+  <data name="SettingsSectionShortcuts.Text" xml:space="preserve">
+    <value>Kısayollar</value>
+  </data>
+  <data name="SettingsSectionCoverBackground.Text" xml:space="preserve">
+    <value>Kapak ve arka plan</value>
+  </data>
+  <data name="SettingsSectionLyrics.Text" xml:space="preserve">
+    <value>Şarkı sözleri</value>
+  </data>
+  <data name="SettingsSectionAppearance.Text" xml:space="preserve">
+    <value>Görünüm</value>
+  </data>
+  <data name="SettingsSectionAbout.Text" xml:space="preserve">
+    <value>Hakkında</value>
+  </data>
+  <data name="AboutAppTitle.Text" xml:space="preserve">
+    <value>Melody</value>
+  </data>
+  <data name="AboutSlogan.Text" xml:space="preserve">
+    <value>Modern dinleme için tasarlanmış yerel bir müzik oynatıcı</value>
+  </data>
+  <data name="AboutSloganSub.Text" xml:space="preserve">
+    <value>Sürükleyici UI · Üstün ses kalitesi · Yüksek düzeyde özelleştirilebilir</value>
+  </data>
+  <data name="AboutCacheExpander.Header" xml:space="preserve">
+    <value>Önbellek</value>
+  </data>
+  <data name="AboutCacheExpander.Description" xml:space="preserve">
+    <value>Kapaklar ve WebDAV için paylaşılan önbellek konumu</value>
+  </data>
+  <data name="OpenCacheFolderButton.Content" xml:space="preserve">
+    <value>Önbellek klasörünü aç</value>
+  </data>
+  <data name="AboutLogCard.Header" xml:space="preserve">
+    <value>Günlükler</value>
+  </data>
+  <data name="AboutLogCard.Description" xml:space="preserve">
+    <value>Sorun giderme için uygulama günlüklerinin kaydedildiği konum</value>
+  </data>
+  <data name="OpenLogFolderButton.Content" xml:space="preserve">
+    <value>Günlükler klasörünü aç</value>
+  </data>
+  <data name="AboutSettingsCard.Header" xml:space="preserve">
+    <value>Ayar dosyaları</value>
+  </data>
+  <data name="AboutSettingsCard.Description" xml:space="preserve">
+    <value>Uygulama yapılandırmasını ve durum verilerini içeren klasör (Settings.json vb.)</value>
+  </data>
+  <data name="OpenSettingsFolderButton.Content" xml:space="preserve">
+    <value>Ayarlar klasörünü aç</value>
+  </data>
+  <data name="AboutDisclaimerHeader.Text" xml:space="preserve">
+    <value>Yasal uyarı</value>
+  </data>
+  <data name="ClearCoverCacheButton.Content" xml:space="preserve">
+    <value>Kapak önbelleğini temizle</value>
+  </data>
+  <data name="AreUSureClearCoverCache" xml:space="preserve">
+    <value>Kapak önbelleği temizlensin mi?</value>
+  </data>
+  <data name="EqQDescription" xml:space="preserve">
+    <value>Yüksek Q bandı daraltır; düşük Q genişletir. Aralık: 0,1–20. Varsayılan: 1.</value>
+  </data>
+  <data name="SettingsSectionDsp.Text" xml:space="preserve">
+    <value>Ses efektleri</value>
+  </data>
+  <data name="DspSection.Text" xml:space="preserve">
+    <value>Ses efektleri (DSP)</value>
+  </data>
+  <data name="DspIntro.Text" xml:space="preserve">
+    <value>Efektler yalnızca PCM için geçerlidir. DoP / Native DSD tüm efektleri atlar ve tercihlerinizi korur.</value>
+  </data>
+  <data name="DspEqualizer" xml:space="preserve">
+    <value>Ekolayzer</value>
+  </data>
+  <data name="DspEqualizerDescription" xml:space="preserve">
+    <value>10 bantlı EQ ve hazır ayarları ayarlayın.</value>
+  </data>
+  <data name="DspOpenEqualizer.Content" xml:space="preserve">
+    <value>Ekolayzeri aç</value>
+  </data>
+  <data name="DspNormalize" xml:space="preserve">
+    <value>Ses düzeyi normalizasyonu</value>
+  </data>
+  <data name="DspNormalizeDescription" xml:space="preserve">
+    <value>Geçerli parçayı arka planda analiz eder, ardından sabit kazancı yumuşak biçimde uygular ve sonucu önbelleğe alır.</value>
+  </data>
+  <data name="DspTarget" xml:space="preserve">
+    <value>Hedef ses düzeyi (LUFS)</value>
+  </data>
+  <data name="DspTargetDescription" xml:space="preserve">
+    <value>Varsayılan: −12. Dinamiği korumak için tepe payı yetersiz kaldığında yükseltme azaltılır.</value>
+  </data>
+  <data name="DspHeadroom" xml:space="preserve">
+    <value>Ön yükseltme kazancı (dB)</value>
+  </data>
+  <data name="DspHeadroomDescription" xml:space="preserve">
+    <value>EQ ve evrişim tarafından ortak kullanılır. Otomatik mod −1 dB yanıt tepesini hedefler ve en fazla +24 dB yükseltme uygular; bu, ses düzeyi normalizasyonu veya limitör değildir.</value>
+  </data>
+  <data name="DspChannels.Text" xml:space="preserve">
+    <value>Kanallar ve kulaklıklar</value>
+  </data>
+  <data name="DspBalance" xml:space="preserve">
+    <value>Sol/sağ dengesi</value>
+  </data>
+  <data name="DspBalanceDescription" xml:space="preserve">
+    <value>−100: sol; 0: orta; 100: sağ.</value>
+  </data>
+  <data name="DspSwap" xml:space="preserve">
+    <value>Sol ve sağı değiştir</value>
+  </data>
+  <data name="DspMono" xml:space="preserve">
+    <value>Mono olarak karıştır</value>
+  </data>
+  <data name="DspCrossfeed" xml:space="preserve">
+    <value>Kulaklık Crossfeed</value>
+  </data>
+  <data name="DspCrossfeedDescription" xml:space="preserve">
+    <value>Aşırı stereo ayrımını yumuşatmak için karşı kanala bir miktar düşük frekanslı ses karıştırır.</value>
+  </data>
+  <data name="DspCrossfeedOff.Content" xml:space="preserve">
+    <value>Kapalı</value>
+  </data>
+  <data name="DspCrossfeedLight.Content" xml:space="preserve">
+    <value>Hafif</value>
+  </data>
+  <data name="DspCrossfeedMedium.Content" xml:space="preserve">
+    <value>Orta</value>
+  </data>
+  <data name="DspWidth" xml:space="preserve">
+    <value>Stereo genişliği (%)</value>
+  </data>
+  <data name="DspWidthDescription" xml:space="preserve">
+    <value>100 orijinal genişliktir; 0 monodur. Genişletme, tepe payı için zayıflatma içerir.</value>
+  </data>
+  <data name="DspReset.Content" xml:space="preserve">
+    <value>Bu sayfadaki efektleri sıfırla</value>
+  </data>
+  <data name="DspBitstreamBypass" xml:space="preserve">
+    <value>DoP / Native DSD çalınırken tüm DSP atlanır. Tercihler korunur ve PCM ile devam eder.</value>
+  </data>
+  <data name="DspStateUnavailable" xml:space="preserve">
+    <value>Oynatma durumu bekleniyor. Efekt denetimleri geçici olarak kullanılamıyor.</value>
+  </data>
+  <data name="DspStereoOnly" xml:space="preserve">
+    <value>Bu düzende stereo efektler atlanır. Desteklenen çok kanallı evrişim ve ses yüksekliği analizi kullanılabilir.</value>
+  </data>
+  <data name="DspAnalyzing" xml:space="preserve">
+    <value>Bu parça analiz ediliyor; ölçülen kazanç yumuşak biçimde uygulanıp önbelleğe alınana kadar temkinli zayıflatmayla çalınıyor.</value>
+  </data>
+  <data name="DspApplied" xml:space="preserve">
+    <value>Entegre ses düzeyi {0:F1} LUFS · Sabit kazanç {1:+0.0;-0.0;0.0} dB</value>
+  </data>
+  <data name="DspPeakLimited" xml:space="preserve">
+    <value>Entegre {0:F1} LUFS · Sabit kazanç {1:+0.0;-0.0;0.0} dB; dinamiği korumak için yükseltme tepe payı veya kazanç sınırıyla kısıtlandı.</value>
+  </data>
+  <data name="DspAnalysisUnavailable" xml:space="preserve">
+    <value>Analiz kullanılamıyor (ör. çok kanallı içerik, sessizlik veya çok kısa klip); temkinli zayıflatma etkin kalır.</value>
+  </data>
+  <data name="DspAnalysisFailed" xml:space="preserve">
+    <value>Ses düzeyi analizi başarısız oldu; temkinli zayıflatma etkin kalır. Yeniden denemek için normalizasyonu kapatıp açın.</value>
+  </data>
+  <data name="DspAnalysisOff" xml:space="preserve">
+    <value>Normalizasyon kapalı veya açık bir PCM parçası yok.</value>
+  </data>
+  <data name="DspMaster" xml:space="preserve">
+    <value>DSP'yi etkinleştir</value>
+  </data>
+  <data name="DspMasterOn" xml:space="preserve">
+    <value>Açık</value>
+  </data>
+  <data name="DspMasterOff" xml:space="preserve">
+    <value>Kapalı</value>
+  </data>
+  <data name="DspMasterDescription" xml:space="preserve">
+    <value>Ayarları koruyarak hız, dinamik ve diğer PCM efektlerini atlar. Kesintisiz çalma ayrı olarak denetlenir.</value>
+  </data>
+  <data name="DspMasterBypass" xml:space="preserve">
+    <value>DSP kapalı: tüm efektler atlanır ve ayarları korunur. Ayarlar → Ses efektleri bölümünden etkinleştirin.</value>
+  </data>
+  <data name="DspConvolutionSection.Text" xml:space="preserve"><value>Evrişim düzeltmesi</value></data>
+  <data name="DspConvolution" xml:space="preserve"><value>Evrişim düzeltmesini etkinleştir</value></data>
+  <data name="DspConvolutionToggle.AutomationProperties.Name" xml:space="preserve"><value>Evrişim düzeltmesini etkinleştir</value></data>
+  <data name="DspIrDescription.Text" xml:space="preserve"><value>1–8 kanallı WAV IR. Mono tüm çıkışlara uygulanır; diğer kanal sayıları çıkışla eşleşmelidir. Yeniden örnekleme sonrası da en fazla 2 sn, kanal başına 262144 ve tüm çıkışlarda toplam 1048576 tap. DSD atlanır.</value></data>
+  <data name="DspIrFile" xml:space="preserve"><value>Darbe yanıtı dosyası</value></data>
+  <data name="DspIrImport.Content" xml:space="preserve"><value>WAV içe aktar…</value></data>
+  <data name="DspIrClear.Content" xml:space="preserve"><value>Kaldır</value></data>
+  <data name="DspIrEmpty" xml:space="preserve"><value>İçe aktarılmış IR yok</value></data>
+  <data name="DspIrTrim" xml:space="preserve"><value>Düzeltme kazancı (dB)</value></data>
+  <data name="DspIrTrimInput.AutomationProperties.Name" xml:space="preserve"><value>Desibel cinsinden evrişim düzeltme kazancı</value></data>
+  <data name="DspIrTrimDescription" xml:space="preserve"><value>Tepe payı ayırmak için varsayılan değer −6 dB'dir. Bozulma oluşursa kazancı daha da azaltın.</value></data>
+  <data name="DspIrBypass" xml:space="preserve"><value>Evrişim atlanıyor. İçe aktarılan dosya ve ayarlar korunur.</value></data>
+  <data name="DspIrLoading" xml:space="preserve"><value>Darbe yanıtı yükleniyor ve hazırlanıyor…</value></data>
+  <data name="DspIrActive" xml:space="preserve"><value>Evrişim düzeltmesi etkin.</value></data>
+  <data name="DspIrFailed" xml:space="preserve"><value>IR kullanılamıyor: dosya geçersiz, kanallar eşleşmiyor veya süre/tap sınırı aşıldı.</value></data>
+  <data name="DspIrUnsupported" xml:space="preserve"><value>Evrişim 1–8 PCM kanalını destekler. IR mono olmalı veya çıkış kanallarıyla tam eşleşmelidir.</value></data>
+  <data name="DspIrOff" xml:space="preserve"><value>Evrişim etkin değil. PCM çalma sırasında uygulamak için bir IR içe aktarın ve düzeltmeyi etkinleştirin.</value></data>
+  <data name="DspIrImportError" xml:space="preserve"><value>Kanal, süre ve tap sınırlarına uyan geçerli bir WAV IR seçin.</value></data>
+  <data name="ResponseTitle.Text" xml:space="preserve"><value>Birleşik frekans yanıtı</value></data>
+  <data name="ResponsePlotName" xml:space="preserve"><value>EQ ve evrişim frekans yanıtı. Frekans Hz, kazanç dB cinsindendir.</value></data>
+  <data name="ResponseLeft.Content" xml:space="preserve"><value>Sol</value></data>
+  <data name="ResponseRight.Content" xml:space="preserve"><value>Sağ</value></data>
+  <data name="ResponseCombinedLegend.Text" xml:space="preserve"><value>━ Birleşik</value></data>
+  <data name="ResponseEqLegend.Text" xml:space="preserve"><value>┄ EQ</value></data>
+  <data name="ResponseFirLegend.Text" xml:space="preserve"><value>┈ Evrişim</value></data>
+  <data name="ResponsePreparing" xml:space="preserve"><value>Filtre yanıtı hesaplanıyor…</value></data>
+  <data name="ResponseReady" xml:space="preserve"><value>Çıkış {0:0.##} kHz · Kazanç dengelemesi {1:+0.0;-0.0;0.0} dB · Kararlı durum yanıtı</value></data>
+  <data name="ResponseBypass" xml:space="preserve"><value>Atlanmış veya etkin değil; {0:0.##} kHz'de önizleme. Kazanç dengelemesi {1:+0.0;-0.0;0.0} dB.</value></data>
+  <data name="ResponseScope.Text" xml:space="preserve"><value>Birleşik = EQ + evrişim + ortak ön yükseltme. Otomatik dengeleme, bunların birleşik tepe değerini kullanır. Ses düzeyi normalizasyonu, kanal karıştırma ve ana ses düzeyi hariç tutulur. Kazanç ekseni yanıta göre ölçeklenir.</value></data>
+  <data name="ResponseFailed" xml:space="preserve"><value>Bu IR yanıtı hesaplanamıyor. Dosya kullanılamaz durumda olabilir veya yeniden örnekleme sonrasında uzunluk sınırını aşıyor olabilir. Eski yanıt gösterilmez.</value></data>
+  <data name="CurveEditorTitle" xml:space="preserve"><value>Düzeltme eğrisi çiz</value></data>
+  <data name="CurveIntro.Text" xml:space="preserve"><value>Değişiklikler otomatik olarak geçerli olur. Genel düzenlemeler otomatik kaydedilir; cihaz modunda düzeltmeyi kaydetmek için Bağla / Bağlamayı güncelleştir seçeneğini kullanın. Çıkışlar arasında geçiş yapıldığında kayıtlı bağlamalar geri yüklenir. WAV dosyası olmadan minimum fazlı bir FIR oluşturmak için frekans kazançlarını ayarlayın; bu, kulaklık veya oda ölçümü yapmaz.</value></data>
+  <data name="CurveNodeHint.Text" xml:space="preserve"><value>Düğümlü kesikli çizgi istenen eğridir; Evrişim, kazanç dahil gerçekleşen FIR yanıtını gösterir. Düğümleri sürükleyin veya aşağıdaki sayısal alanları kullanın.</value></data>
+  <data name="CurveNodePicker.Header" xml:space="preserve"><value>Denetim noktası</value></data>
+  <data name="CurveFrequency.Header" xml:space="preserve"><value>Frekans (Hz)</value></data>
+  <data name="CurveGain.Header" xml:space="preserve"><value>Kazanç (dB)</value></data>
+  <data name="CurveAdd.Content" xml:space="preserve"><value>Nokta ekle</value></data>
+  <data name="CurveRemove.Content" xml:space="preserve"><value>Noktayı kaldır</value></data>
+  <data name="CurveFlat.Content" xml:space="preserve"><value>Düzleştir</value></data>
+  <data name="CurveAutoHeadroom.Content" xml:space="preserve"><value>Otomatik kazanç/zayıflatma (EQ + evrişim, 1 dB pay)</value></data>
+  <data name="CurveTrim.Header" xml:space="preserve"><value>Paylaşılan ön yükseltme kazancı (dB)</value></data>
+  <data name="CurvePresetHeading.Text" xml:space="preserve"><value>Eğri hazır ayarları</value></data>
+  <data name="CurvePresets.AutomationProperties.Name" xml:space="preserve"><value>Eğri hazır ayarları</value></data>
+  <data name="CurveSavePreset.Content" xml:space="preserve"><value>Hazır ayarı kaydet…</value></data>
+  <data name="CurvePresetName.Header" xml:space="preserve"><value>Hazır ayar adı</value></data>
+  <data name="CurveSaveNewPreset.Content" xml:space="preserve"><value>Yeni hazır ayarı kaydet</value></data>
+  <data name="CurvePresetError" xml:space="preserve"><value>Eğri hazır ayarları okunamadı veya kaydedilemedi. Dosyayı ve yazma erişimini denetleyin.</value></data>
+  <data name="CurvePresetNameError" xml:space="preserve"><value>Boş olmayan, benzersiz bir ad kullanın. En fazla 100 hazır ayar kaydedilebilir.</value></data>
+  <data name="CurveSource" xml:space="preserve"><value>Düzeltme kaynağı</value></data>
+  <data name="CurveSourceDraw.Content" xml:space="preserve"><value>Eğri çiz</value></data>
+  <data name="CurveSourceWave.Content" xml:space="preserve"><value>WAV içe aktar</value></data>
+  <data name="CurveEditorDescription" xml:space="preserve"><value>IR dosyası gerekmez. Frekans ve kazancı düzenleyin, yanıtı EQ ile birlikte önizleyin.</value></data>
+  <data name="CurveEdit.Content" xml:space="preserve"><value>Eğriyi düzenle…</value></data>
+  <data name="ResponseCombinedToggle.Content" xml:space="preserve"><value>━ Birleşik</value></data>
+  <data name="ResponseEqToggle.Content" xml:space="preserve"><value>┄ EQ</value></data>
+  <data name="ResponseFirToggle.Content" xml:space="preserve"><value>┈ FIR</value></data>
+  <data name="CurveCustom" xml:space="preserve"><value>Özel eğri</value></data>
+  <data name="CurvePresetEmpty" xml:space="preserve"><value>Kaydedilmiş eğri yok</value></data>
+  <data name="DspAutoPreamp" xml:space="preserve"><value>Otomatik kazanç/zayıflatma</value></data>
+  <data name="EasingTypeFlowWave.Content" xml:space="preserve">
+    <value>Flow Wave (yay)</value>
+  </data>
+  <data name="EaseModeFlowWave.Content" xml:space="preserve">
+    <value>Flow Wave (kademeli satırlar)</value>
+  </data>
+  <data name="CurveUpdatePreset.Content" xml:space="preserve">
+    <value>Seçili hazır ayarı güncelleştir</value>
+  </data>
+  <data name="CurveDeletePreset.Content" xml:space="preserve">
+    <value>Hazır ayarı sil</value>
+  </data>
+  <data name="CurveDeletePresetConfirmation" xml:space="preserve">
+    <value>“{0}” hazır ayarı silinsin mi? Geçerli eğriniz korunur.</value>
+  </data>
+  <data name="ExperimentalSurround51Title" xml:space="preserve">
+    <value>5.1 çıkış</value>
+  </data>
+  <data name="ExperimentalSurround51Description" xml:space="preserve">
+    <value>Uyumlu 5.1 PCM parçalar otomatik olarak WASAPI özel moduna geçer; diğerleri çıkış ayarlarını korur. ASIO modu değişmez; ilk 6 çıkış: L, R, C, LFE, Ls, Rs. Hata durumunda stereo; Atmos nesne işleme yok.</value>
+  </data>
+  <data name="ExperimentalAtmosTitle" xml:space="preserve">
+    <value>Atmos HDMI passthrough tercih et</value>
+  </data>
+  <data name="ExperimentalAtmosDescription" xml:space="preserve">
+    <value>Uyumlu parçalar otomatik olarak WASAPI özel moduna geçer; diğerleri çıkışı korur. E-AC-3 / Atmos: 48 kHz, 6 kanal; TrueHD desteklenmez. Passthrough uygulama sesini ve efektleri atlar; ses alıcıdan ayarlanır.</value>
+  </data>
+  <data name="DspAtmosBitstreamBypass" xml:space="preserve">
+    <value>Deneysel E-AC-3 / Atmos HDMI bit akışı modu: uygulama ses düzeyi ve tüm etkiler atlanır. Ses düzeyini alıcınızda ayarlayın. Kaydedilen ayarlar PCM ile devam eder.</value>
+  </data>
+  <data name="ProcessingDataHint.Text" xml:space="preserve">
+    <value>Veriler işleniyor, lütfen bekleyin...</value>
+  </data>
+  <data name="MetadataWriteQueued" xml:space="preserve"><value>Düzenlemeler kaydedildi. Etiketler, dosya yazılabilir olduğunda yazılacak. Tamamlanmamış yazımlar sonraki başlatmada devam eder.</value></data>
+  <data name="DspDeviceMode" xml:space="preserve"><value>Düzeltmeyi çıkış cihazına göre uygula</value></data>
+  <data name="DspDeviceDescription" xml:space="preserve"><value>Cihaz modunda düzenlemeler ve hazır ayar değişiklikleri yalnızca geçerli çalmayı etkiler. Kaydetmek için Bağla / Bağlamayı güncelleştir, cihaz anlık görüntüsünü geri yüklemek için Kaydedilmiş düzeltmeyi yükle seçeneklerini kullanın. Bağlı olmayan cihazlar varsayılan olarak evrişimi atlar. Evrişimi etkinleştirme ve ön yükseltme genel kalır.</value></data>
+  <data name="DspDeviceTarget" xml:space="preserve"><value>Çıkış cihazına bağla</value></data>
+  <data name="DspDeviceCurrent" xml:space="preserve"><value>Geçerli gerçek çıkış (otomatik)</value></data>
+  <data name="DspDeviceActual" xml:space="preserve"><value>Gerçek çıkış: {0}</value></data>
+  <data name="DspDeviceNoOutput" xml:space="preserve"><value>Etkin çıkış yok. Çalmayı başlatın veya belirli bir cihaz seçin.</value></data>
+  <data name="DspDeviceUnbound" xml:space="preserve"><value>Bağlı değil; cihaz modunda evrişim atlanır.</value></data>
+  <data name="DspDeviceBound" xml:space="preserve"><value>Bağlı: {0} (düzenledikten sonra bağlamayı güncelleştirin)</value></data>
+  <data name="DspDeviceBind" xml:space="preserve"><value>Geçerli düzeltmeyi bağla</value></data>
+  <data name="DspDeviceUpdate" xml:space="preserve"><value>Bağlamayı güncelleştir</value></data>
+  <data name="DspDeviceLoad" xml:space="preserve"><value>Kaydedilmiş düzeltmeyi yükle</value></data>
+  <data name="DspDeviceRemove" xml:space="preserve"><value>Bağlamayı kaldır</value></data>
+  <data name="DspDeviceRefresh" xml:space="preserve"><value>Yenile</value></data>
+  <data name="DspDeviceError" xml:space="preserve"><value>Cihaz düzeltmeleri kaydedilemedi veya okunamadı. Lütfen yeniden deneyin.</value></data>
+  <data name="DspDeviceRetry" xml:space="preserve"><value>Kaydetmeyi / eşitlemeyi yeniden dene</value></data>
+  <data name="DspDeviceApplyError" xml:space="preserve"><value>Düzeltme eşitlemesi onaylanmadı. Yeniden deneyin.</value></data>
+  <data name="DspDeviceSaveError" xml:space="preserve"><value>Düzeltme kaydedilemedi. Mevcut bağlamalar değişmedi. Yeniden deneyin.</value></data>
+  <data name="CurveLiveSaveError" xml:space="preserve"><value>Düzeltme kaydedilemedi. Depolamayı denetleyin, ardından yeniden denemek için tekrar kapatın.</value></data>
+  <data name="CurveApplyPreset.Content" xml:space="preserve"><value>Hazır ayarı uygula</value></data>
+  <data name="LicenseRestrictedDsp" xml:space="preserve"><value>Tüm özellikler kullanılabilir.</value></data>
+  <data name="LicenseTrialRemaining" xml:space="preserve"><value>Tüm özellikler kullanılabilir.</value></data>
+  <data name="LicenseDsdLocked" xml:space="preserve"><value>Tüm özellikler kullanılabilir.</value></data>
+  <data name="LicensePurchase" xml:space="preserve"><value>Tüm özellikler kullanılabilir.</value></data>
+  <data name="LicenseSurround51Locked" xml:space="preserve"><value>Tüm özellikler kullanılabilir.</value></data>
+  <data name="LicenseAtmosLocked" xml:space="preserve"><value>Tüm özellikler kullanılabilir.</value></data>
+  <data name="LicenseRestrictedOutput" xml:space="preserve"><value>Tüm özellikler kullanılabilir.</value></data>
+  <data name="DesktopLyricsAutoHide.Header" xml:space="preserve">
+    <value>Çalma ayrıntıları sayfasındayken masaüstü şarkı sözlerini gizle</value>
+  </data>
+  <data name="DesktopLyricsAutoHide.Description" xml:space="preserve">
+    <value>Masaüstü şarkı sözleri etkin olduğunda uygulanır. Çalma ayrıntılarından ayrıldığınızda veya oynatıcıyı tepsiye kapattığınızda geri getirilir.</value>
+  </data>
+  <data name="DesktopLyricsAutoHideFloating.Header" xml:space="preserve">
+    <value>Çalma ayrıntılarında masaüstü sözlerini gizle (yüzen)</value>
+  </data>
+  <data name="DesktopLyricsAutoHideFloating.Description" xml:space="preserve">
+    <value>Yalnızca yüzen söz penceresini denetler.</value>
+  </data>
+  <data name="DesktopLyricsAutoHideTaskbar.Header" xml:space="preserve">
+    <value>Çalma ayrıntılarında masaüstü sözlerini gizle (görev çubuğu)</value>
+  </data>
+  <data name="DesktopLyricsAutoHideTaskbar.Description" xml:space="preserve">
+    <value>Yalnızca görev çubuğu söz penceresini denetler.</value>
+  </data>
+  <data name="DesktopLyricsAutoHideFloatingMode.Text" xml:space="preserve">
+    <value>Yüzen pencere</value>
+  </data>
+  <data name="DesktopLyricsAutoHideTaskbarMode.Text" xml:space="preserve">
+    <value>Görev çubuğu penceresi</value>
+  </data>
+  <data name="DesktopLyricsIconLabel.Text" xml:space="preserve">
+    <value>Ly</value>
+  </data>
+  <data name="LicenseRestrictedFeatures" xml:space="preserve"><value>Tüm özellikler kullanılabilir.</value></data>
+  <data name="LicenseConvolutionLocked" xml:space="preserve"><value>Tüm özellikler kullanılabilir.</value></data>
+  <data name="LicenseStatusHeader" xml:space="preserve"><value>Tüm özellikler kullanılabilir.</value></data>
+  <data name="LicenseFull" xml:space="preserve"><value>Tüm özellikler kullanılabilir.</value></data>
+  <data name="LicenseUnavailable" xml:space="preserve"><value>Tüm özellikler kullanılabilir.</value></data>
+  <data name="AgreementTitle" xml:space="preserve"><value>Başlamadan önce</value></data>
+  <data name="AgreementAccept" xml:space="preserve"><value>Kabul et ve devam et</value></data>
+  <data name="AgreementDecline" xml:space="preserve"><value>Reddet ve çık</value></data>
+  <data name="AgreementIntroduction" xml:space="preserve"><value>Lütfen bu belgeleri okuyun. Kabul et ve devam et; Kullanıcı Sözleşmesi'ni kabul ettiğiniz ve Gizlilik Politikası ile Feragatname'yi okuduğunuz anlamına gelir. Tam metin, Çince ve İngilizce olarak çevrimdışı kullanılabilir.</value></data>
+  <data name="AgreementDocument" xml:space="preserve"><value>Belge</value></data>
+  <data name="AgreementLanguage" xml:space="preserve"><value>Belge dili</value></data>
+  <data name="AgreementSaveFailed" xml:space="preserve"><value>Onayınız kaydedilemedi. Yerel depolama izinlerini denetleyip yeniden deneyin veya çıkın.</value></data>
+  <data name="AgreementImportant" xml:space="preserve"><value>Önemli koşullar</value></data>
+  <data name="LegalTerms" xml:space="preserve"><value>Kullanıcı Sözleşmesi</value></data>
+  <data name="LegalPrivacy" xml:space="preserve"><value>Gizlilik Politikası</value></data>
+  <data name="AgreementOnline" xml:space="preserve"><value>Çevrimiçi oku</value></data>
+  <data name="CurveOfflineEditing" xml:space="preserve">
+    <value>Henüz ses çıkışı yok. Özel eğriniz çalma başladığında uygulanır ve çıkış değişikliklerini izler. Otomatik cihaz bağlamalarını sürdürmek için bir hazır ayar seçin veya yeniden uygulayın. Kaydedilmemiş taslaklar uygulamadan çıkınca geçersiz olur.</value>
+  </data>
+  <data name="OneShotOpenFailedTitle" xml:space="preserve"><value>Dosya oynatılamıyor</value></data>
+  <data name="OneShotOpenFailedContent" xml:space="preserve"><value>Seçilen müzik dosyası ayrıştırılamadı veya açılamadı: {0}</value></data>
+  <data name="AtmosNotificationTitle" xml:space="preserve">
+    <value>Atmos HDMI passthrough</value>
+  </data>
+  <data name="AtmosWaiting" xml:space="preserve">
+    <value>Uyumlu parça bekleniyor; diğer parçalar her zamanki çıkışınızı kullanır.</value>
+  </data>
+  <data name="AtmosReady" xml:space="preserve">
+    <value>Passthrough denenmeye hazır; çalma sürdüğünde cihaz anlaşması başlar.</value>
+  </data>
+  <data name="AtmosActive" xml:space="preserve">
+    <value>E-AC-3 / Atmos bit akışı çıkışı kuruldu · WASAPI özel mod. Alıcı ses düzeyini ayarlayın; Atmos kod çözme durumu için alıcıyı denetleyin.</value>
+  </data>
+  <data name="AtmosFallback" xml:space="preserve">
+    <value>Atmos passthrough kullanılamıyor; normal PCM çalınıyor.</value>
+  </data>
+  <data name="AtmosStopped" xml:space="preserve">
+    <value>Atmos passthrough başarısız oldu ve çalma durduruldu. Çıkış cihazını denetleyin veya yeniden seçin.</value>
+  </data>
+  <data name="AtmosOff" xml:space="preserve">
+    <value>Otomatik Atmos passthrough kapalı.</value>
+  </data>
+  <data name="AtmosUnsupported" xml:space="preserve">
+    <value>Cihaz bu E-AC-3 / Atmos bit akışı biçimini kabul etmiyor.</value>
+  </data>
+  <data name="AtmosDeviceUnavailable" xml:space="preserve">
+    <value>Çıkış cihazının bağlantısı kesildi, değişti veya kullanılamıyor.</value>
+  </data>
+  <data name="AtmosDeviceBusy" xml:space="preserve">
+    <value>Çıkış cihazını başka bir uygulama kullanıyor.</value>
+  </data>
+  <data name="AtmosExclusiveDenied" xml:space="preserve">
+    <value>Windows veya sürücü bu cihazda özel moda izin vermiyor.</value>
+  </data>
+  <data name="AtmosOutputFailed" xml:space="preserve">
+    <value>Cihaz bit akışı çıkışını başlatamadı veya sürdüremedi.</value>
+  </data>
+  <data name="AtmosDecodeFailed" xml:space="preserve">
+    <value>Kaynak bit akışı okunamadı veya desteklenmeyen veri içeriyor.</value>
+  </data>
+  <data name="AtmosSelectDevice" xml:space="preserve">
+    <value>ASIO için aşağıdan bir Atmos HDMI çıkış cihazını açıkça seçin.</value>
+  </data>
+  <data name="AtmosCurrentDevice" xml:space="preserve">
+    <value>Geçerli çıkış cihazını kullan (ASIO hariç)</value>
+  </data>
+  <data name="AtmosSavedDeviceUnavailable" xml:space="preserve">
+    <value>Kaydedilmiş cihaz (şu anda bağlı değil)</value>
+  </data>
+  <data name="AtmosDeviceTitle" xml:space="preserve">
+    <value>Atmos çıkış cihazı</value>
+  </data>
+  <data name="AtmosDeviceDescription" xml:space="preserve">
+    <value>Yalnızca uyumlu parçalar ve bunların PCM geri dönüşü için kullanılır. Listelenen cihazlar Atmos için sertifikalı değildir; yetenek çalma sırasında denetlenir. Diğer cihazlar asla otomatik olarak seçilmez.</value>
+  </data>
+  <data name="SurroundNotificationTitle" xml:space="preserve">
+    <value>5.1 çıkış</value>
+  </data>
+  <data name="SurroundWaiting" xml:space="preserve">
+    <value>Uyumlu 5.1 PCM parçası bekleniyor; diğer parçalar her zamanki çıkışınızı kullanır.</value>
+  </data>
+  <data name="SurroundReady" xml:space="preserve">
+    <value>5.1 parçası hazır; sürdürüldüğünde özel mod veya ASIO çıkışı görüşülür.</value>
+  </data>
+  <data name="SurroundActive" xml:space="preserve">
+    <value>5.1 PCM çıkışı kuruldu; ses düzeyi ve uyumlu etkiler kullanılabilir kalır.</value>
+  </data>
+  <data name="SurroundFallback" xml:space="preserve">
+    <value>5.1 çıkış başarısız oldu; aynı cihazda normal PCM kullanılıyor.</value>
+  </data>
+  <data name="SurroundStopped" xml:space="preserve">
+    <value>5.1 çıkış başarısız oldu veya cihaz değişti. Çalma durduruldu; çıkış cihazını denetleyin.</value>
+  </data>
+  <data name="SurroundOff" xml:space="preserve">
+    <value>Otomatik 5.1 çıkış kapalı.</value>
+  </data>
+  <data name="ExternalImportsFolderName" xml:space="preserve">
+    <value>Harici içe aktarmalar</value>
+  </data>
+  <data name="RemoveExternalImportsTitle" xml:space="preserve">
+    <value>Harici içe aktarılan tüm şarkılar kaldırılsın mı</value>
+  </data>
+  <data name="WebDavAllSources" xml:space="preserve">
+    <value>Tüm kaynaklar</value>
+  </data>
+  <data name="WebDavLocalSources" xml:space="preserve">
+    <value>Yerel</value>
+  </data>
+  <data name="WebDavOpening" xml:space="preserve">
+    <value>Uzak parça açılıyor…</value>
+  </data>
+  <data name="WebDavBuffering" xml:space="preserve">
+    <value>Arabelleğe alınıyor…</value>
+  </data>
+  <data name="WebDavReady" xml:space="preserve">
+    <value>Hazır</value>
+  </data>
+  <data name="WebDavPlaying" xml:space="preserve">
+    <value>Akış</value>
+  </data>
+  <data name="WebDavPaused" xml:space="preserve">
+    <value>Duraklatıldı</value>
+  </data>
+  <data name="WebDavEnded" xml:space="preserve">
+    <value>Çalma bitti</value>
+  </data>
+  <data name="WebDavStopped" xml:space="preserve">
+    <value>Durduruldu</value>
+  </data>
+  <data name="WebDavFailed" xml:space="preserve">
+    <value>Bağlantı başarısız; yeniden denenebilir</value>
+  </data>
+  <data name="WebDavScanning" xml:space="preserve">
+    <value>Dizinler güncelleştiriliyor</value>
+  </data>
+  <data name="WebDavMetadata" xml:space="preserve">
+    <value>Parça bilgileri okunuyor</value>
+  </data>
+  <data name="WebDavCompleted" xml:space="preserve">
+    <value>Güncelleştirme tamamlandı</value>
+  </data>
+  <data name="WebDavCancelled" xml:space="preserve">
+    <value>Tarama duraklatıldı</value>
+  </data>
+  <data name="WebDavScanSummary" xml:space="preserve">
+    <value>{0} · {1} bulundu · {2} işlendi</value>
+  </data>
+  <data name="WebDavConnecting" xml:space="preserve">
+    <value>Bağlanılıyor…</value>
+  </data>
+  <data name="WebDavConnected" xml:space="preserve">
+    <value>Dizin erişimi doğrulandı. Müzik klasörlerini seçin.</value>
+  </data>
+  <data name="WebDavEntireRoot" xml:space="preserve">
+    <value>Tüm kök klasör</value>
+  </data>
+  <data name="WebDavTestFirst" xml:space="preserve">
+    <value>Önce bağlanıp geçerli adresi ve hesabı doğrulayın.</value>
+  </data>
+  <data name="WebDavChooseFolder" xml:space="preserve">
+    <value>En az bir klasör seçin.</value>
+  </data>
+  <data name="WebDavRemoveConfirm" xml:space="preserve">
+    <value>Bu kaynak ve kitaplık girdileri kaldırılsın mı? Uzak dosyalar korunur.</value>
+  </data>
+  <data name="WebDavReadOnly" xml:space="preserve">
+    <value>Uzak dosyalar salt okunurdur. Etiket yazma ve yerel dosya işlemleri kullanılamaz.</value>
+  </data>
+  <data name="WebDavBrowserHint" xml:space="preserve">
+    <value>Seçilen dizinlenmiş parçalar işaretlendikleri sırayla çalınır.</value>
+  </data>
+  <data name="WebDavBrowserTreeHelp.Text" xml:space="preserve">
+    <value>Klasörleri genişletin ve parçaları işaretleyin. Bir klasörü işaretlemek yalnızca şu anda görünen parçaları seçer.</value>
+  </data>
+  <data name="WebDavFolderTreeHelp.Text" xml:space="preserve">
+    <value>Klasörleri genişletin ve bir veya daha fazla müzik klasörü seçin. Bir üst klasörü seçmek alt klasörlerini de kapsar.</value>
+  </data>
+  <data name="WebDavPlaySelectedButton.Content" xml:space="preserve">
+    <value>Seçilenleri oynat</value>
+  </data>
+  <data name="WebDavSelectedCountLabel.Text" xml:space="preserve">
+    <value>Seçilen parçalar:</value>
+  </data>
+  <data name="WebDavIndexFirst" xml:space="preserve">
+    <value>Önce parçayı kitaplığınıza eklemek için bu kaynağı güncelleştirin.</value>
+  </data>
+  <data name="WebDavCacheUnavailable" xml:space="preserve">
+    <value>Önbellek konumu kullanılamıyor. Akış kullanılabilir kalır.</value>
+  </data>
+  <data name="WebDavErrorConnectionFailed" xml:space="preserve">
+    <value>Uzak kaynak okunamıyor. Bağlantıyı denetleyin ve yeniden deneyin.</value>
+  </data>
+  <data name="OpenLocationFileMissing" xml:space="preserve">
+    <value>Dosya mevcut değil veya taşınmış.</value>
+  </data>
+  <data name="WebDavAuthenticationError" xml:space="preserve">
+    <value>Kimlik bilgileri veya izinler geçersiz. Yeniden bağlanmak için kaynağı düzenleyin.</value>
+  </data>
+  <data name="WebDavAddressError" xml:space="preserve">
+    <value>Geçerli bir HTTP(S) sunucu adresi girin. Yönlendirmeler izin verilen sınırlar içinde kalmalıdır.</value>
+  </data>
+  <data name="WebDavNameError" xml:space="preserve">
+    <value>Benzersiz bir kaynak adı girin.</value>
+  </data>
+  <data name="WebDavMissingError" xml:space="preserve">
+    <value>Kaynak devre dışı veya parça kaldırılmış. Kaynağı güncelleştirin.</value>
+  </data>
+  <data name="WebDavChangedError" xml:space="preserve">
+    <value>Uzak dosya değişti. Kaynağı güncelleştirin ve yeniden çalın.</value>
+  </data>
+  <data name="WebDavRangeError" xml:space="preserve">
+    <value>Bu kaynak aralıkları desteklemiyor; konuma atlama veya etiket okuma kullanılamayabilir.</value>
+  </data>
+  <data name="WebDavConnectionDialog.PrimaryButtonText" xml:space="preserve">
+    <value>Kaydet ve tara</value>
+  </data>
+  <data name="WebDavConnectionDialog.CloseButtonText" xml:space="preserve">
+    <value>İptal</value>
+  </data>
+  <data name="WebDavConnectionHelp" xml:space="preserve">
+    <value>NAS ve OpenList/AList desteklenir. Salt okunur erişim; HTTP şifrelenmez. Anonim erişim için hesabı boş bırakın.</value>
+  </data>
+  <data name="WebDavName.Header" xml:space="preserve">
+    <value>Kaynak adı</value>
+  </data>
+  <data name="WebDavAddress" xml:space="preserve">
+    <value>WebDAV adresi</value>
+  </data>
+  <data name="WebDavUserName.Header" xml:space="preserve">
+    <value>Kullanıcı adı</value>
+  </data>
+  <data name="WebDavPassword.Header" xml:space="preserve">
+    <value>Parola (düzenlerken korumak için boş bırakın)</value>
+  </data>
+  <data name="WebDavConnectButton" xml:space="preserve">
+    <value>Bağlan ve klasör seç</value>
+  </data>
+  <data name="WebDavReadMetadata.Content" xml:space="preserve">
+    <value>Parça bilgilerini arka planda oku</value>
+  </data>
+  <data name="WebDavScanOnStartup" xml:space="preserve">
+    <value>Başlangıçtan sonra klasörleri güncelleştir</value>
+  </data>
+  <data name="WebDavSourceEnabled.Content" xml:space="preserve">
+    <value>Bu kaynağı etkinleştir</value>
+  </data>
+<data name="WebDavBrowseButton.Content" xml:space="preserve">
+    <value>Gözat</value>
+  </data>
+<data name="WebDavPauseButton.Content" xml:space="preserve">
+    <value>Taramayı duraklat</value>
+  </data>
+<data name="WebDavRemoveButton.Content" xml:space="preserve">
+    <value>Kaldır</value>
+  </data>
+  <data name="WebDavBrowserDialog.CloseButtonText" xml:space="preserve">
+    <value>Kapat</value>
+  </data>
+  <data name="WebDavUpButton.Content" xml:space="preserve">
+    <value>Üst klasör</value>
+  </data>
+<data name="WebDavCacheTitle.Text" xml:space="preserve">
+    <value>WebDAV çalma önbelleği</value>
+  </data>
+  <data name="WebDavCacheCard.Header" xml:space="preserve">
+    <value>Çalarken önbelleğe al</value>
+  </data>
+<data name="WebDavCacheHelp.Text" xml:space="preserve">
+    <value>Çalınan özgün sesi önbelleğe alır. Sınıra ulaşıldığında eski girdiler çıkarılır. Bunu kapatmak doldurmayı durdurur; tamamen önbelleğe alınmış parçalar çalınmaya devam eder.</value>
+  </data>
+  <data name="WebDavClearCacheButton.Content" xml:space="preserve">
+    <value>Oynatma önbelleğini temizle</value>
+  </data>
+  <data name="MusicSources.Text" xml:space="preserve"><value>Müzik kaynakları</value></data>
+  <data name="WebDavPauseMenu.Text" xml:space="preserve"><value>Taramayı duraklat</value></data>
+  <data name="WebDavEditMenu.Text" xml:space="preserve"><value>Düzenle</value></data>
+  <data name="WebDavRemoveMenu.Text" xml:space="preserve"><value>Kaldır</value></data>
+  <data name="MusicSourcesSubtitle.Text" xml:space="preserve">
+    <value>Yerel klasörler ekleyin veya uzaktaki bir müzik kaynağına bağlanın.</value>
+  </data>
+  <data name="MusicSourcesAdd" xml:space="preserve">
+    <value>Kaynak ekle</value>
+  </data>
+  <data name="MusicSourcesLocal" xml:space="preserve">
+    <value>Yerel klasörler</value>
+  </data>
+  <data name="MusicSourcesLocalEmpty.Text" xml:space="preserve">
+    <value>Yerel bir klasör ekleyin veya buraya sürükleyin.</value>
+  </data>
+  <data name="WebDavSourcesEmpty.Text" xml:space="preserve">
+    <value>Uzaktaki bir müzik kaynağı ekleyin.</value>
+  </data>
+  <data name="WebDavCacheExpander.Header" xml:space="preserve">
+    <value>WebDAV çalma önbelleği</value>
+  </data>
+  <data name="WebDavCacheExpander.Description" xml:space="preserve">
+    <value>Çalarken müziği kaydedin; indirmeleri ve depolamayı yönetin.</value>
+  </data>
+  <data name="WebDavCacheToggleLabel" xml:space="preserve">
+    <value>Çalma sırasında müziği önbelleğe al</value>
+  </data>
+  <data name="WebDavCacheLimitLabel" xml:space="preserve">
+    <value>Önbellek boyutu sınırı (GiB)</value>
+  </data>
+  <data name="WebDavCacheCleanupCard.Header" xml:space="preserve">
+    <value>İndirilen sesi temizle</value>
+  </data>
+  <data name="WebDavMoreAction" xml:space="preserve">
+    <value>Diğer eylemler</value>
+  </data>
+  <data name="WebDavScanAction" xml:space="preserve">
+    <value>Güncelleştir</value>
+  </data>
+  <data name="WebDavCacheLocationCard.Header" xml:space="preserve">
+    <value>Önbellek konumu</value>
+  </data>
+  <data name="WebDavCacheLocationCard.Description" xml:space="preserve">
+    <value>Yukarıdaki önbellek konumunun WebDav alt klasörünü kullanır.</value>
+  </data>
+  <data name="CacheRootDescription" xml:space="preserve">
+    <value>Kapaklar, WebDAV sesi, müzik özellikleri ve ses yüksekliği önbellekleri için ortak klasör. Yeni konum gerektiğinde doldurulur; eski konumdaki dosyalar korunur.</value>
+  </data>
+  <data name="WebDavTlsError" xml:space="preserve">
+    <value>Güvenli HTTPS bağlantısı kurulamıyor. NAS sertifikasını ve TLS ayarlarını denetleyin.</value>
+  </data>
+  <data name="WebDavCertificateUntrusted" xml:space="preserve">
+    <value>Sunucu sertifikası doğrulanamadı. Yalnızca bu kaynak için incelemek ve güvenmek üzere bağlantıyı düzenleyin.</value>
+  </data>
+  <data name="WebDavCertificateChanged" xml:space="preserve">
+    <value>Sunucu sertifikası kaydedilmiş sertifikadan farklı. Yeniden incelemek için bağlantıyı düzenleyin.</value>
+  </data>
+  <data name="WebDavCertificateTitle" xml:space="preserve">
+    <value>Sunucu sertifikasını incele</value>
+  </data>
+  <data name="WebDavCertificateHelp" xml:space="preserve">
+    <value>SHA-256 parmak izini NAS yönetim sayfanızla karşılaştırın. Onay yalnızca bu adres ve sertifika için geçerlidir; değiştirilen sertifika yeniden onay gerektirir. Sistem sertifika güveni değişmez.</value>
+  </data>
+  <data name="WebDavCertificateDetails" xml:space="preserve">
+    <value>Adres: {0}
+Konu: {1}
+Veren: {2}
+Geçerlilik: {3:g} — {4:g}
+SHA-256: {5}
+{6}</value>
+  </data>
+  <data name="WebDavCertificateNameMismatch" xml:space="preserve">
+    <value>Adres, sertifika adıyla eşleşmiyor.</value>
+  </data>
+  <data name="WebDavCertificateChainError" xml:space="preserve">
+    <value>Sertifika zinciri sistem doğrulamasından geçemedi.</value>
+  </data>
+  <data name="WebDavCertificateExpired" xml:space="preserve">
+    <value>Sertifikanın süresi dolmuş veya henüz geçerli değil. Önce NAS sertifikasını güncelleştirin.</value>
+  </data>
+  <data name="WebDavTrustCertificate" xml:space="preserve">
+    <value>Sertifikayı onayla ve yeniden bağlan</value>
+  </data>
+  <data name="WebDavCertificateRemembered" xml:space="preserve">
+    <value>Bu kaynak için bir sertifika onaylandı ve kaydettiğinizde anımsanacak. Değiştirilen sertifika yeniden onaylanana kadar bağlantıyı durdurur.</value>
+  </data>
+  <data name="WebDavForgetCertificate" xml:space="preserve">
+    <value>Onaylanmış sertifikayı unut</value>
+  </data>
+  <data name="WebDavCachedAudio" xml:space="preserve">
+    <value>Ses önbellekte</value>
+  </data>
+  <data name="DspPlaybackRate" xml:space="preserve">
+    <value>Çalma hızı</value>
+  </data>
+  <data name="DspPlaybackRateDescription" xml:space="preserve">
+    <value>Perdeyi koruyarak 0,25–5×. Değişiklikler mevcut konumdan yeniden arabelleğe alınır; 1× özgün örnekleri korur. Sarma desteklemeyen ağ akışları 1× hızında kalır.</value>
+  </data>
+  <data name="DspCompressor" xml:space="preserve">
+    <value>Kompresör / sınırlayıcı</value>
+  </data>
+  <data name="DspCompressorDescription" xml:space="preserve">
+    <value>Yüksek sesli bölümleri kısar ve telafi kazancıyla sessiz bölümleri yükseltir. Kanallar bağlantılıdır; örnek tepeleri aşağıdaki ortak sınırı kullanır.</value>
+  </data>
+  <data name="DspCompressorThreshold" xml:space="preserve">
+    <value>Eşik (dBFS)</value>
+  </data>
+  <data name="DspCompressorRatio" xml:space="preserve">
+    <value>Oran (:1)</value>
+  </data>
+  <data name="DspCompressorMakeup" xml:space="preserve">
+    <value>Telafi kazancı (dB)</value>
+  </data>
+  <data name="WindowBackgroundTitle" xml:space="preserve"><value>Ana pencere arka plan resmi</value></data>
+  <data name="WindowBackgroundImage" xml:space="preserve"><value>Arka plan resmi</value></data>
+  <data name="WindowBackgroundDescription" xml:space="preserve"><value>Ana pencere için yerel bir görsel seçin. Pencere malzemesini geri yüklemek için görseli kaldırın.</value></data>
+  <data name="WindowBackgroundChoose" xml:space="preserve"><value>Resim seç</value></data>
+  <data name="WindowBackgroundClear" xml:space="preserve"><value>Resmi temizle</value></data>
+  <data name="WindowBackgroundBlur" xml:space="preserve"><value>Bulanıklık</value></data>
+  <data name="WindowBackgroundLoadError" xml:space="preserve"><value>Arka plan resmi yüklenemiyor. Erişilebilir bir JPG, PNG, BMP veya WebP resmi seçin.</value></data>
+  <data name="CacheCleanupCard.Header" xml:space="preserve">
+    <value>Önbelleği temizle</value>
+  </data>
+  <data name="LyricsFilePriority.Header" xml:space="preserve">
+    <value>Şarkı sözü dosyası önceliği</value>
+  </data>
+  <data name="LyricsFilePriority.Description" xml:space="preserve">
+    <value>Sırayla ilk geçerli eşleşen dosyayı kullan. Çeviri için _Translated.lrc tercih edilir.</value>
+  </data>
+  <data name="LyricsOriginalTab.Text" xml:space="preserve">
+    <value>Şarkı sözleri</value>
+  </data>
+  <data name="LyricsTranslationTab.Text" xml:space="preserve">
+    <value>Çeviri</value>
+  </data>
+  <data name="LyricsRestoreLegacyLrc.Content" xml:space="preserve">
+    <value>Eski LRC dosyasını geri yükle</value>
+  </data>
+  <data name="LyricsRestoreLegacyKrc.Content" xml:space="preserve">
+    <value>Eski KRC dosyasını geri yükle</value>
+  </data>
+  <data name="LyricsEditConflict" xml:space="preserve">
+    <value>Şarkı sözleri başka bir işlemle değiştirildi. Taslağı koruyup kaydetmeden önce yeniden açın.</value>
+  </data>
+  <data name="LyricsInvalid" xml:space="preserve">
+    <value>Geçersiz şarkı sözü, zaman damgası veya dosya işlemi.</value>
+  </data>
+  <data name="LyricsMigrationDiagnostic" xml:space="preserve">
+    <value>Bazı eski şarkı sözleri dönüştürülemedi. Özgün içerik korunur ve geri yükleme düğmeleriyle açılabilir.</value>
+  </data>
+  <data name="LyricsFilePriorityLabel" xml:space="preserve">
+    <value>Şarkı sözü dosyası önceliği</value>
+  </data>
+  <data name="LyricsFilesSaved" xml:space="preserve">
+    <value>Şarkı sözü dosyaları kaydedildi:</value>
+  </data>
+  <data name="LyricsSourcePriority.Header" xml:space="preserve"><value>Şarkı sözü kaynağı önceliği</value></data>
+  <data name="LyricsSourceFile" xml:space="preserve"><value>Söz dosyaları</value></data>
+  <data name="LyricsSourceDatabase" xml:space="preserve"><value>Veritabanı</value></data>
+  <data name="LyricsSourceOnline" xml:space="preserve"><value>Çevrimiçi eşleştirme</value></data>
+  <data name="LyricsPriorityFirst" xml:space="preserve"><value>1. öncelik</value></data>
+  <data name="LyricsPrioritySecond" xml:space="preserve"><value>2. öncelik</value></data>
+  <data name="LyricsPriorityThird" xml:space="preserve"><value>3. öncelik</value></data>
+  <data name="LyricsPriorityFourth" xml:space="preserve"><value>4. öncelik</value></data>
+  <data name="PlayListEdit" xml:space="preserve">
+    <value>Düzenle</value>
+  </data>
+  <data name="PlayListEditDone" xml:space="preserve">
+    <value>Bitti</value>
+  </data>
+  <data name="PlayListSelectAll.Text" xml:space="preserve">
+    <value>Tümünü seç</value>
+  </data>
+  <data name="PlayListBatchDelete.Text" xml:space="preserve">
+    <value>Sil</value>
+  </data>
+  <data name="AreUSureDeletePlayLists" xml:space="preserve">
+    <value>Seçili çalma listelerini silmek istediğinizden emin misiniz?</value>
+  </data>
+
+  <data name="LlmTranslation.Header" xml:space="preserve"><value>Yapay zeka şarkı sözü çevirisi</value></data>
+  <data name="LlmTranslation.Description" xml:space="preserve"><value>Çalma başladığında OpenAI uyumlu veya Anthropic hizmetiyle eksik çevirileri çevirir.</value></data>
+  <data name="LlmBaseUrl.Header" xml:space="preserve"><value>API temel URLsi</value></data>
+  <data name="LlmModel.Header" xml:space="preserve"><value>Model</value></data>
+  <data name="LlmTargetLanguage.Header" xml:space="preserve"><value>Hedef dil</value></data>
+  <data name="LlmThinkingLevel.Header" xml:space="preserve"><value>Düşünme düzeyi</value></data>
+  <data name="LlmApiKey.Header" xml:space="preserve"><value>API anahtarı (Windows Kimlik Bilgisi Yöneticisinde saklanır)</value></data>
+  <data name="LlmSave.Content" xml:space="preserve"><value>Kaydet</value></data>
+  <data name="LlmClearApiKey.Content" xml:space="preserve"><value>Kayıtlı anahtarı temizle</value></data>
+  <data name="LlmSaved" xml:space="preserve"><value>Yapay zeka çeviri ayarları kaydedildi.</value></data>
+  <data name="LlmApiKeyCleared" xml:space="preserve"><value>Kayıtlı API anahtarı temizlendi.</value></data>
+
+  <data name="LlmApiKeyConfigured" xml:space="preserve"><value>Kayıtlı bir API anahtarı var.</value></data>
+  <data name="LlmApiKeyNotConfigured" xml:space="preserve"><value>Kayıtlı API anahtarı yok.</value></data>
+
+  <data name="LlmConfigure.Content" xml:space="preserve"><value>Yapay zekâ çevirisini yapılandır</value></data>
+  <data name="LlmClose.Content" xml:space="preserve"><value>Kapat</value></data>
+  <data name="LlmEnabled.Header" xml:space="preserve"><value>Çalma sırasında eksik çevirileri çevir</value></data>
+  <data name="LlmWorking" xml:space="preserve"><value>Çalışıyor…</value></data>
+  <data name="LlmTranslationInProgress" xml:space="preserve"><value>Yapay zekâ çevirisi devam ediyor ve biraz zaman alabilir. Lütfen bekleyin…</value></data>
+  <data name="LlmDialogSaveButton" xml:space="preserve"><value>Kaydet</value></data>
+  <data name="LlmDialogCloseButton" xml:space="preserve"><value>Kapat</value></data>
+  <data name="LlmBaseUrl.Description" xml:space="preserve"><value>Protokol adresden otomatik algılanır: /anthropic Anthropic, diğer uyumlu /v1 adresleri OpenAI kullanır.</value></data>
+
+  <data name="LlmTranslateButton.Content" xml:space="preserve"><value>Şarkı sözlerini yapay zekâyla çevir</value></data>
+  <data name="LlmManualTranslationFailed" xml:space="preserve"><value>Yapay zekâ ile şarkı sözü çevirisi başarısız. Yapılandırmayı ve günlükleri kontrol edin.</value></data>
+  <data name="LlmManualTranslationCompleted" xml:space="preserve"><value>Yapay zekâ çevirisi oluşturuldu. Dosyaya veya veritabanına yazmak için sözleri kaydedin.</value></data>
+  <data name="LyricsPronunciationTab.Text" xml:space="preserve"><value>Telaffuz</value></data>
+  <data name="LyricsShowTranslation.Header" xml:space="preserve"><value>Şarkı sözü çevirisini göster</value></data>
+  <data name="LyricsShowTranslation.Description" xml:space="preserve"><value>Çeviri varsa çeviri parçasını göster.</value></data>
+  <data name="LyricsShowPronunciation.Header" xml:space="preserve"><value>Şarkı sözü telaffuzunu göster</value></data>
+  <data name="LyricsShowPronunciation.Description" xml:space="preserve"><value>Telaffuz varsa telaffuz parçasını göster.</value></data>
+  <data name="LyricsPronunciationLanguages.Header" xml:space="preserve"><value>Telaffuz dilleri</value></data>
+  <data name="LyricsPronunciationLanguages.Description" xml:space="preserve"><value>Telaffuzu etiketlere veya yazı sistemine göre seçer; Kantonca için açık etiket gerekir.</value></data>
+  <data name="LyricsPronunciationMandarin.Header" xml:space="preserve"><value>Mandarin</value></data>
+  <data name="LyricsPronunciationMandarin.Description" xml:space="preserve"><value>Mandarin telaffuzunu göster.</value></data>
+  <data name="LyricsPronunciationCantonese.Header" xml:space="preserve"><value>Kantonca</value></data>
+  <data name="LyricsPronunciationCantonese.Description" xml:space="preserve"><value>Kantonca telaffuzunu göster.</value></data>
+  <data name="LyricsPronunciationJapanese.Header" xml:space="preserve"><value>Japonca</value></data>
+  <data name="LyricsPronunciationJapanese.Description" xml:space="preserve"><value>Japonca telaffuzunu göster.</value></data>
+  <data name="LyricsPronunciationKorean.Header" xml:space="preserve"><value>Korece</value></data>
+  <data name="LyricsPronunciationKorean.Description" xml:space="preserve"><value>Korece telaffuzunu göster.</value></data>
+  <data name="LyricsTranslationToggle" xml:space="preserve"><value>Şarkı sözü çevirisini değiştir</value></data>
+  <data name="LyricsPronunciationToggle" xml:space="preserve"><value>Şarkı sözü telaffuzunu değiştir</value></data>
+  <data name="LyricsTranslationIcon.Text" xml:space="preserve"><value>T</value></data>
+  <data name="LyricsPronunciationIcon.Text" xml:space="preserve"><value>A</value></data>
+  <data name="SpectralEnhancementTitle" xml:space="preserve"><value>Üst örnekleme</value></data>
+  <data name="SpectralEnhancementDescription" xml:space="preserve"><value>48 kHz ve altındaki mono/stereo PCM sesinin yüksek frekanslarını tamamlar.</value></data>
+  <data name="SpectralEnhancementOff" xml:space="preserve"><value>Kapalı</value></data>
+  <data name="SpectralEnhancementLossy" xml:space="preserve"><value>Yalnızca kayıplı parçalar</value></data>
+  <data name="SpectralEnhancementAll" xml:space="preserve"><value>Kayıplı + 48 kHz ve altı kayıpsız</value></data>
+  <data name="LastFmEnable" xml:space="preserve"><value>Last.fm’e gönder</value></data>
+  <data name="LastFmEnableDescription" xml:space="preserve"><value>Çalan parçayı, uygun dinlemeleri ve favori değişikliklerini bildir; yerel istatistikleri koru.</value></data>
+  <data name="LastFmCredentials" xml:space="preserve"><value>Uygulama kimlik bilgileri</value></data>
+  <data name="LastFmCredentialsHelp" xml:space="preserve"><value>Kendi API Key ve Shared Secret bilgilerinizi alın ve hesabı bağlamadan önce kaydedin. Değiştirmek hesabı ayırır ve bekleyen kayıtları temizler.</value></data>
+  <data name="LastFmSecretSaved" xml:space="preserve"><value>Güvenli biçimde kaydedildi; mevcut Secret için boş bırakın.</value></data>
+  <data name="LastFmSecretRequired" xml:space="preserve"><value>Uygulamanızın Shared Secret bilgisini girin.</value></data>
+  <data name="LastFmSaveCredentials" xml:space="preserve"><value>Bilgileri kaydet</value></data>
+  <data name="LastFmApplyCredentials" xml:space="preserve"><value>Bilgileri al</value></data>
+  <data name="LastFmAuthorize" xml:space="preserve"><value>Hesabı bağla</value></data>
+  <data name="LastFmCompleteAuthorization" xml:space="preserve"><value>Yetkilendirmeyi tamamla</value></data>
+  <data name="LastFmDisconnect" xml:space="preserve"><value>Bağlantıyı kes</value></data>
+  <data name="LastFmDisconnectHelp" xml:space="preserve"><value>Bağlantıyı kesmek gönderimi durdurur ve bekleyen kayıtları temizler. Erişimi iptal etmek için uygulamayı Last.fm ayarlarından da kaldırın.</value></data>
+  <data name="LastFmManageApplications" xml:space="preserve"><value>Last.fm uygulamalarını yönet</value></data>
+  <data name="LastFmWorking" xml:space="preserve"><value>İşleniyor…</value></data>
+  <data name="LastFmAuthorizationHelp" xml:space="preserve"><value>Tarayıcıda erişime izin verin, ardından buraya dönüp yetkilendirmeyi tamamlayın.</value></data>
+  <data name="LastFmUsageHelp" xml:space="preserve"><value>Yalnızca gerçek dinleme sayılır: 30 saniyeden uzun parçalar, yarısı veya 4 dakika dinlenince gönderilir. Sanatçı bilgisi olmayan parçalar atlanır.</value></data>
+  <data name="LastFmPendingCount" xml:space="preserve"><value>Bekleyen gönderim: {0}</value></data>
+  <data name="LastFmQueueHelp" xml:space="preserve"><value>Çevrimiçiyken kayıtlar sırayla otomatik gönderilir. Kapatmak kuyruğu duraklatır; açmak sürdürür. En fazla 10.000 kayıt saklanır.</value></data>
+  <data name="LastFmRetry" xml:space="preserve"><value>Şimdi yeniden dene</value></data>
+  <data name="LastFmBrowserError" xml:space="preserve"><value>Tarayıcı açılamadı. Hesabı bağlamayı tekrar deneyin.</value></data>
+  <data name="LastFmConnected" xml:space="preserve"><value>Bağlandı: {0}</value></data>
+  <data name="LastFmNotConnected" xml:space="preserve"><value>Last.fm hesabı bağlı değil</value></data>
+  <data name="LastFmErrorNetwork" xml:space="preserve"><value>Last.fm geçici olarak kullanılamıyor. Kayıtlar yerelde saklanır ve otomatik yeniden denenir.</value></data>
+  <data name="LastFmErrorCredentials" xml:space="preserve"><value>API Key ve Shared Secret bilgilerini kontrol edip tekrar kaydedin.</value></data>
+  <data name="LastFmErrorAuthorizationPending" xml:space="preserve"><value>Erişim henüz onaylanmadı. Tarayıcıda izin verip yetkilendirmeyi tamamlayın.</value></data>
+  <data name="LastFmErrorAuthorizationExpired" xml:space="preserve"><value>Yetkilendirme isteğinin süresi doldu. Hesabı yeniden bağlayın.</value></data>
+  <data name="LastFmErrorSessionExpired" xml:space="preserve"><value>Hesap yetkisi geçersiz. Hesabı yeniden bağlayın; bekleyen kayıtlar korunur.</value></data>
+  <data name="LastFmErrorRejected" xml:space="preserve"><value>Last.fm geçersiz parça bilgisi veya eski zaman damgası nedeniyle bir kaydı reddetti. Kayıt atlandı.</value></data>
+  <data name="LastFmErrorStorage" xml:space="preserve"><value>Ayarlar veya kuyruk okunamadı ya da kaydedilemedi. Dosya erişimini kontrol edip yeniden deneyin. Mevcut dosyalar korunur.</value></data>
+  <data name="LastFmErrorQueueFull" xml:space="preserve"><value>Kuyruk dolu. Kaydedilen kayıtları göndermek için internete bağlanın; mevcut kayıtlar korunur.</value></data>
+  <data name="LastFmAccountActions" xml:space="preserve"><value>Hesap yetkilendirmesi</value></data>
+  <data name="LastFmHistoryTitle" xml:space="preserve"><value>Yerel dinleme geçmişi</value></data>
+  <data name="LastFmHistoryHelp" xml:space="preserve"><value>Varsayılan olarak son 14 günün kayıtlarını özgün zamanlarıyla gönderir. Daha eski kayıtları eklemek için yukarıdaki seçeneği açın. Göndermeden önce mevcut kayıtlar çevrimiçi denetlenir.</value></data>
+  <data name="LastFmImportHistory" xml:space="preserve"><value>Yerel geçmişi gönder</value></data>
+  <data name="LastFmCancelHistory" xml:space="preserve"><value>İçe aktarmayı iptal et</value></data>
+  <data name="LastFmHistoryResult" xml:space="preserve"><value>Kuyruğa alınan: {0}; içe aktarma gününe atanan: {5}; zaten mevcut: {1}; 14 günden eski ve hariç tutulan: {2}; uygun olmayan veya eksik: {3}; ertelenen: {4} (eski sürümdeki eşleştirmesi belirsiz ve doğrulama gereken {6} kayıt dahil).</value></data>
+  <data name="LastFmIncludeOlderHistory" xml:space="preserve"><value>Eski geçmişi içe aktarma tarihiyle gönder</value></data>
+  <data name="LastFmIncludeOlderHistoryHelp" xml:space="preserve"><value>Varsayılan olarak kapalıdır. Eski dinlemeler Last.fm istatistiklerinde içe aktarma gününe sayılır; özgün yerel zamanlar korunur. Yalnızca elle geçmiş aktarımı için geçerlidir.</value></data>
+  <data name="ApplicationLanguage" xml:space="preserve">
+    <value>Uygulama dili</value>
+  </data>
+  <data name="ApplicationLanguageRestart" xml:space="preserve">
+    <value>Dil değişikliğini uygulamak için uygulamayı yeniden başlatın.</value>
+  </data>
+  <data name="SystemLanguage" xml:space="preserve">
+    <value>Sistem dili</value>
+  </data>
+  <data name="ApplicationFont" xml:space="preserve">
+    <value>Uygulama yazı tipi</value>
+  </data>
+  <data name="UseIndependentLyricsFont" xml:space="preserve">
+    <value>Şarkı sözleri için ayrı yazı tipi kullan</value>
+  </data>
+  <data name="IndependentLyricsFontDescription" xml:space="preserve">
+    <value>Kapalıyken şarkı sözleri uygulama yazı tipini kullanır. Ayrı yazı tipi seçiminiz korunur.</value>
+  </data>
+  <data name="UseIndependentDesktopLyricsFont" xml:space="preserve">
+    <value>Masaüstü şarkı sözleri için ayrı yazı tipi kullan</value>
+  </data>
+  <data name="IndependentDesktopLyricsFontDescription" xml:space="preserve">
+    <value>Kapalıyken masaüstü şarkı sözleri uygulama yazı tipini kullanır. Ayrı yazı tipi seçiminiz korunur.</value>
+  </data>
+  <data name="LastFmFavoritesTitle" xml:space="preserve"><value>Favorileri bildir</value></data>
+  <data name="LastFmFavoritesHelp" xml:space="preserve"><value>Yerel favoriler ve kaldırmalar yalnızca Last.fm hesabına bildirilir; uzak favoriler indirilmez ve yerel liste veya sıralama değişmez. Çevrimdışıyken veya bildirim duraklatıldığında son değişiklik saklanır. Hesap bağlantısı kesilince veya hesap değiştirilince bekleyen değişiklikler silinir. Mevcut favoriler elle bildirilir.</value></data>
+  <data name="LastFmFavoritePendingCount" xml:space="preserve"><value>Bekleyen favori değişikliği: {0}</value></data>
+  <data name="LastFmImportFavorites" xml:space="preserve"><value>Mevcut favorileri bildir</value></data>
+  <data name="LastFmFavoriteResult" xml:space="preserve"><value>{0} parça sıraya alındı; {1} parçada ad veya sanatçı eksik.</value></data>
+  <data name="LastFmCancelFavoriteImport" xml:space="preserve"><value>İçe aktarmayı iptal et</value></data>
+  <data name="LastFmFavoriteImportCanceled" xml:space="preserve"><value>İçe aktarma iptal edildi; sıraya alınmış favoriler bildirilmeye devam edecek.</value></data>
+  <data name="DspPcmResample" xml:space="preserve"><value>PCM yeniden örnekleme</value></data>
+  <data name="DspPcmResampleHelp" xml:space="preserve"><value>Geçerli konumdan yeniden arabelleğe alır. DSD akışları atlanır; mevcut aygıt yedekleme davranışı korunur.</value></data>
+  <data name="DspPcmSourceRate" xml:space="preserve"><value>Kaynak örnekleme hızı</value></data>
+  <data name="DspPcmFixedRate" xml:space="preserve"><value>Sabit örnekleme hızı</value></data>
+  <data name="DspPcmIntegerRate" xml:space="preserve"><value>Kaynağın tam katı</value></data>
+  <data name="DspPcmTargetRate" xml:space="preserve"><value>Hedef örnekleme hızı</value></data>
+  <data name="DspTruePeakLimiter" xml:space="preserve"><value>True Peak koruması</value></data>
+  <data name="DspTruePeakHelp" xml:space="preserve"><value>Son PCM için 4× enterpolasyon ve 5 ms öngörü; sistem karıştırıcısı ve aygıt işlemesi kapsam dışıdır.</value></data>
+  <data name="DspTruePeakCeiling" xml:space="preserve"><value>Ortak tepe sınırı (dB)</value></data>
+  <data name="DspPcmDither" xml:space="preserve"><value>Tamsayı çıkışı TPDF dither</value></data>
+  <data name="DspPcmDitherHelp" xml:space="preserve"><value>Varsayılan kapalıdır. DSP sonrası bit derinliğini azaltmak için; bit saydam çalma için kapatın.</value></data>
+  <data name="DspCrossfeedCutoff" xml:space="preserve"><value>Crossfeed kesim frekansı (Hz)</value></data>
+  <data name="DspCrossfeedAmount" xml:space="preserve"><value>Crossfeed yoğunluğu (%)</value></data>
+  <data name="SortOrderAlbumArtist" xml:space="preserve">
+    <value>Albüm sanatçısı</value>
+  </data>
+  <data name="SortOrderGenre" xml:space="preserve">
+    <value>Tür</value>
+  </data>
+  <data name="MusicTagAlbumArtist.Text" xml:space="preserve">
+    <value>Albüm sanatçısı</value>
+  </data>
+  <data name="MusicTagAlbumArtistInput.PlaceholderText" xml:space="preserve">
+    <value>Belirtilmemiş (isteğe bağlı)</value>
+  </data>
+  <data name="MusicTagGenre.Text" xml:space="preserve">
+    <value>Tür</value>
+  </data>
+  <data name="MusicTagGenreInput.PlaceholderText" xml:space="preserve">
+    <value>Belirtilmemiş (isteğe bağlı)</value>
+  </data>
+  <data name="MusicTagComposer.Text" xml:space="preserve">
+    <value>Besteci</value>
+  </data>
+  <data name="MusicTagComposerInput.PlaceholderText" xml:space="preserve">
+    <value>Belirtilmemiş (isteğe bağlı)</value>
+  </data>
+  <data name="MusicTagLyricist.Text" xml:space="preserve">
+    <value>Söz yazarı</value>
+  </data>
+  <data name="MusicTagLyricistInput.PlaceholderText" xml:space="preserve">
+    <value>Belirtilmemiş (isteğe bağlı)</value>
+  </data>
+  <data name="MusicTagConductor.Text" xml:space="preserve">
+    <value>Orkestra şefi</value>
+  </data>
+  <data name="MusicTagConductorInput.PlaceholderText" xml:space="preserve">
+    <value>Belirtilmemiş (isteğe bağlı)</value>
+  </data>
+  <data name="MusicTagCatalogNumber.Text" xml:space="preserve">
+    <value>Katalog numarası</value>
+  </data>
+  <data name="MusicTagCatalogNumberInput.PlaceholderText" xml:space="preserve">
+    <value>Belirtilmemiş (isteğe bağlı)</value>
+  </data>
+  <data name="DspPcmIntegerLimit" xml:space="preserve"><value>Tam sayı katı hız sınırı</value></data>
+  <data name="DspPeakCeilingHelp" xml:space="preserve"><value>Bu ortak sınır; normalleştirmede tahmini kaynak tepe noktalarını, kompresörde ses düzeyinden önce örnek tepelerini ve True Peak ile son PCM gerçek tepe tahminlerini sınırlar.</value></data>
+  <data name="DspCrossfeedCustom" xml:space="preserve"><value>Özel</value></data>
+  <data name="HomeNav.Text" xml:space="preserve"><value>Ana sayfa</value></data>
+  <data name="HomeTitle.Text" xml:space="preserve"><value>Ana sayfa</value></data>
+  <data name="HomeCombox.Content" xml:space="preserve"><value>Ana sayfa</value></data>
+  <data name="HomeRefresh.Content" xml:space="preserve"><value>Seçimi yenile</value></data>
+  <data name="HomeFeatured.Text" xml:space="preserve"><value>MÜZİĞİNİZDEN</value></data>
+  <data name="HomePlay.Text" xml:space="preserve"><value>Dinlemeye başla</value></data>
+  <data name="HomePlayTheme.AutomationProperties.Name" xml:space="preserve"><value>Öne çıkan seçimi çal</value></data>
+  <data name="HomePlaySong.AutomationProperties.Name" xml:space="preserve"><value>Bu şarkıyı çal</value></data>
+  <data name="HomeFavorite.AutomationProperties.Name" xml:space="preserve"><value>Favoriyi değiştir</value></data>
+  <data name="HomeAddToQueue.AutomationProperties.Name" xml:space="preserve"><value>Geçerli çalma kuyruğuna ekle</value></data>
+  <data name="HomePrevious.AutomationProperties.Name" xml:space="preserve"><value>Önceki seçim</value></data>
+  <data name="HomeNext.AutomationProperties.Name" xml:space="preserve"><value>Sonraki seçim</value></data>
+  <data name="HomeFamiliarTitle.Text" xml:space="preserve"><value>Son zamanlarda sık dinlenenler</value></data>
+  <data name="HomeSoundalikesTitle.Text" xml:space="preserve"><value>Benzer tınılar</value></data>
+  <data name="HomeRediscoverTitle.Text" xml:space="preserve"><value>Uzun zamandır dinlemediklerin</value></data>
+  <data name="HomeReasonRediscover" xml:space="preserve"><value>Daha önce çalındı, ancak son 30 günde geçerli bir dinleme kaydı yok</value></data>
+  <data name="HomeDiscoveryTitle.Text" xml:space="preserve"><value>Farklı türleri keşfet</value></data>
+  <data name="HomeLoading.Text" xml:space="preserve"><value>Müziğiniz hazırlanıyor</value></data>
+  <data name="HomeEmptyTitle.Text" xml:space="preserve"><value>Müziğinizle başlayın</value></data>
+  <data name="HomeEmptySubtitle.Text" xml:space="preserve"><value>Bir müzik klasörü ekleyin. Dinledikleriniz ve favorileriniz önerilerinizi şekillendirsin.</value></data>
+  <data name="HomeAddFolder.Content" xml:space="preserve"><value>Müzik klasörü ekle</value></data>
+  <data name="HomeUnavailable" xml:space="preserve"><value>Müzik kaynaklarına erişilemiyor. Bağlantıyı kontrol edin veya kaynaklarınızı yönetin.</value></data>
+  <data name="HomeRetry.Content" xml:space="preserve"><value>Yeniden dene</value></data>
+  <data name="HomeExplore" xml:space="preserve"><value>Kitaplığınızı keşfedin</value></data>
+  <data name="HomeForYou" xml:space="preserve"><value>Sizin için</value></data>
+  <data name="HomeFamiliar" xml:space="preserve"><value>Son zamanlarda sık dinlenenler</value></data>
+  <data name="HomeDiscovery" xml:space="preserve"><value>Farklı türleri keşfet</value></data>
+  <data name="HomeFeaturedDescription" xml:space="preserve"><value>Tanıdık melodiler ve yeni keşifler, hepsi kitaplığınızdan.</value></data>
+  <data name="HomeFamiliarDescription" xml:space="preserve"><value>Son zamanlarda keyifle dinlediğiniz müziğe dönün.</value></data>
+  <data name="HomeDiscoveryDescription" xml:space="preserve"><value>Farklı türlerle gününüze çeşitlilik katın.</value></data>
+  <data name="HomeReasonArtist" xml:space="preserve"><value>{0} dinlediğiniz için</value></data>
+  <data name="HomeReasonGenre" xml:space="preserve"><value>Sevdiğiniz türden: {0}</value></data>
+  <data name="HomeReasonFavorite" xml:space="preserve"><value>Favorilerinizden</value></data>
+  <data name="HomeReasonFamiliar" xml:space="preserve"><value>Son zamanlarda sık dinlediğiniz</value></data>
+  <data name="HomeReasonExplore" xml:space="preserve"><value>Kitaplığınızın farklı bir yönünü keşfedin</value></data>
+  <data name="HomeError" xml:space="preserve"><value>Öneriler güncellenemedi. Yeniden deneyin.</value></data>
+  <data name="HomePlaybackError" xml:space="preserve"><value>Müzik çalınamadı. Yeniden deneyin.</value></data>
+  <data name="HomeFollowing.AutomationProperties.Name" xml:space="preserve"><value>Başka bir seçime geç</value></data>
+  <data name="HomeFavorite.ToolTipService.ToolTip" xml:space="preserve"><value>Favoriyi değiştir</value></data>
+  <data name="HomePlaySong.ToolTipService.ToolTip" xml:space="preserve"><value>Bu şarkıyı çal</value></data>
+  <data name="HomePrevious.ToolTipService.ToolTip" xml:space="preserve"><value>Önceki seçim</value></data>
+  <data name="HomeNext.ToolTipService.ToolTip" xml:space="preserve"><value>Sonraki seçim</value></data>
+  <data name="HomeAddToQueue.ToolTipService.ToolTip" xml:space="preserve"><value>Geçerli çalma kuyruğuna ekle</value></data>
+  <data name="HomeShelfPrevious.AutomationProperties.Name" xml:space="preserve"><value>Önceki şarkılar</value></data>
+  <data name="HomeShelfPrevious.ToolTipService.ToolTip" xml:space="preserve"><value>Önceki şarkılar</value></data>
+  <data name="HomeShelfNext.AutomationProperties.Name" xml:space="preserve"><value>Sonraki şarkılar</value></data>
+  <data name="HomeShelfNext.ToolTipService.ToolTip" xml:space="preserve"><value>Sonraki şarkılar</value></data>
+  <data name="HomeNoPlaylists" xml:space="preserve"><value>Henüz çalma listesi yok</value></data>
+  <data name="HomePlaylistAddFailed" xml:space="preserve"><value>Şarkı çalma listesine eklenemedi. Lütfen tekrar deneyin.</value></data>
+  <data name="HomeSongTags.Text" xml:space="preserve"><value>Şarkı bilgileri</value></data>
+  <data name="HomeSongAudio.Text" xml:space="preserve"><value>Ses özellikleri</value></data>
+  <data name="HomeSongChannels.Text" xml:space="preserve"><value>Kanallar</value></data>
+  <data name="HomeSongFormat.Text" xml:space="preserve"><value>Biçim</value></data>
+  <data name="HomeSongOpen.AutomationProperties.HelpText" xml:space="preserve"><value>Şarkı özelliklerini aç</value></data>
+  <data name="HomeDetailsOpenLocation.AutomationProperties.Name" xml:space="preserve"><value>Dosya konumunu aç</value></data>
+  <data name="HomeDetailsOpenLocation.ToolTipService.ToolTip" xml:space="preserve"><value>Dosya konumunu aç</value></data>
+  <data name="HomeDetailsReadEmbedded.AutomationProperties.Name" xml:space="preserve"><value>Meta verileri dosyadan al</value></data>
+  <data name="HomeDetailsReadEmbedded.ToolTipService.ToolTip" xml:space="preserve"><value>Meta verileri dosyadan al</value></data>
+  <data name="HomeDetailsExportLyrics.AutomationProperties.Name" xml:space="preserve"><value>LRC şarkı sözlerini yerel olarak kaydet</value></data>
+  <data name="HomeDetailsExportLyrics.ToolTipService.ToolTip" xml:space="preserve"><value>LRC şarkı sözlerini yerel olarak kaydet</value></data>
+  <data name="HomeDetailsRefreshLyrics.AutomationProperties.Name" xml:space="preserve"><value>Şarkı sözlerini çevrimiçi eşleştir</value></data>
+  <data name="HomeDetailsRefreshLyrics.ToolTipService.ToolTip" xml:space="preserve"><value>Şarkı sözlerini çevrimiçi eşleştir</value></data>
+  <data name="HomeDetailsFindCover.AutomationProperties.Name" xml:space="preserve"><value>Kapağı çevrimiçi eşleştir</value></data>
+  <data name="HomeDetailsFindCover.ToolTipService.ToolTip" xml:space="preserve"><value>Kapağı çevrimiçi eşleştir</value></data>
+  <data name="HomeDetailsExportCover.AutomationProperties.Name" xml:space="preserve"><value>Yerel diske kaydet</value></data>
+  <data name="HomeDetailsExportCover.ToolTipService.ToolTip" xml:space="preserve"><value>Yerel diske kaydet</value></data>
+  <data name="HomeDetailsChooseCover.AutomationProperties.Name" xml:space="preserve"><value>Kapağı düzenle</value></data>
+  <data name="HomeDetailsChooseCover.ToolTipService.ToolTip" xml:space="preserve"><value>Kapağı düzenle</value></data>
+  <data name="HomeDetailsFiles.Text" xml:space="preserve"><value>Dosya bilgileri</value></data>
+  <data name="HomeDetailsCredits.Header" xml:space="preserve"><value>Katkıda bulunanlar ve yayın</value></data>
+  <data name="HomeDetailsArtworkMenu.AutomationProperties.Name" xml:space="preserve"><value>Kapak seçenekleri</value></data>
+  <data name="HomeDetailsArtworkMenu.ToolTipService.ToolTip" xml:space="preserve"><value>Kapak seçenekleri</value></data>
+  <data name="HomeDetailsLyricsTools.AutomationProperties.Name" xml:space="preserve"><value>Şarkı sözü işlemleri</value></data>
+  <data name="HomeDetailsLyricsTools.ToolTipService.ToolTip" xml:space="preserve"><value>Şarkı sözü işlemleri</value></data>
+  <data name="HomeDetailsLyricsTab.Text" xml:space="preserve"><value>Şarkı sözleri</value></data>
+  <data name="HomeDetailsRestoreLrc.Text" xml:space="preserve"><value>Eski LRC dosyasını geri yükle</value></data>
+  <data name="HomeDetailsRestoreKrc.Text" xml:space="preserve"><value>Eski KRC dosyasını geri yükle</value></data>
+  <data name="HomeDetailsOpenLocation.Content" xml:space="preserve"><value>Dosya konumunu aç</value></data>
+  <data name="HomeDetailsFindCover.Text" xml:space="preserve"><value>Kapağı çevrimiçi eşleştir</value></data>
+  <data name="HomeDetailsChooseCover.Text" xml:space="preserve"><value>Kapağı düzenle</value></data>
+  <data name="HomeDetailsExportCover.Text" xml:space="preserve"><value>Yerel diske kaydet</value></data>
+  <data name="HomeDetailsReadEmbedded.Text" xml:space="preserve"><value>Meta verileri dosyadan al</value></data>
+  <data name="HomeDetailsRefreshLyrics.Text" xml:space="preserve"><value>Şarkı sözlerini çevrimiçi eşleştir</value></data>
+  <data name="HomeDetailsExportLyrics.Text" xml:space="preserve"><value>LRC şarkı sözlerini yerel olarak kaydet</value></data>
+  <data name="LocateCurrentTrackButton.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>Çalan parçayı bul</value></data>
+  <data name="LocateCurrentTrackButton.[using:Microsoft.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve"><value>Çalan parçayı bul</value></data>
+  <data name="AnalysisTitle" xml:space="preserve"><value>Arka planda müzik analizi</value></data>
+  <data name="AnalysisDescription" xml:space="preserve"><value>Benzer tarzdaki şarkıları keşfetmek ve ana sayfa önerilerini iyileştirmek için tını, ritim ve diğer müzik özelliklerini analiz eder.</value></data>
+  <data name="AnalysisProgress" xml:space="preserve"><value>Tamamlanan {0} / bulunan {1} · sırada {2} · başarısız {3}</value></data>
+  <data name="AnalysisIdle" xml:space="preserve"><value>Yeni müzik bekleniyor</value></data>
+  <data name="AnalysisDisabled" xml:space="preserve"><value>Analiz kapalı</value></data>
+  <data name="AnalysisScanning" xml:space="preserve"><value>Uygun dosyalar denetleniyor</value></data>
+  <data name="AnalysisRunning" xml:space="preserve"><value>Analiz ediliyor</value></data>
+  <data name="AnalysisError" xml:space="preserve"><value>Analiz kesildi; yeniden denenecek</value></data>
+  <data name="HomeReasonAudio" xml:space="preserve"><value>Benzer müzik tarzı</value></data>
+  <data name="HomeReasonCommunity" xml:space="preserve"><value>Last.fm benzer önerileri</value></data>
+  <data name="AnalysisScope" xml:space="preserve"><value>Yalnızca yerel dosyalar ve tamamen önbelleğe alınmış WebDAV parçaları analiz edilir; ses indirilmez. Bir CPU çekirdeğinde %10 çalışma oranı hedeflenir ve analiz işlemi boşta kaldığında kapanır.</value></data>
+  <data name="AlbumDetailsInfoTab.Text" xml:space="preserve"><value>Albüm bilgileri</value></data>
+  <data name="AlbumDetailsTracksTab.Text" xml:space="preserve"><value>Parçalar</value></data>
+  <data name="AlbumDetailsWriteFailed" xml:space="preserve"><value>{0} dosya yazılamadı: {1}</value></data>
+  <data name="SpectrumTab.Text" xml:space="preserve"><value>Spektrum</value></data>
+  <data name="SpectrumReset.ToolTipService.ToolTip" xml:space="preserve"><value>Görünümü sıfırla</value></data>
+  <data name="SpectrumOptions.ToolTipService.ToolTip" xml:space="preserve"><value>Spektrum seçenekleri</value></data>
+  <data name="SpectrumChannel.Header" xml:space="preserve"><value>Kanal</value></data>
+  <data name="SpectrumCombined.Content" xml:space="preserve"><value>Birleşik</value></data>
+  <data name="SpectrumLeft.Content" xml:space="preserve"><value>Sol</value></data>
+  <data name="SpectrumRight.Content" xml:space="preserve"><value>Sağ</value></data>
+  <data name="SpectrumResolution.Header" xml:space="preserve"><value>Frekans çözünürlüğü (FFT)</value></data>
+  <data name="SpectrumMinimum.Header" xml:space="preserve"><value>En düşük düzey (dBFS)</value></data>
+  <data name="SpectrumMaximum.Header" xml:space="preserve"><value>En yüksek düzey (dBFS)</value></data>
+  <data name="SpectrumAnalyzing" xml:space="preserve"><value>Ses analiz ediliyor…</value></data>
+  <data name="SpectrumNeedsCache" xml:space="preserve"><value>Spektrumu görmek için ses dosyasının tamamı önbelleğe alınmalıdır.</value></data>
+  <data name="SpectrumFailed" xml:space="preserve"><value>Bu parça analiz edilemedi. Yeniden deneyin.</value></data>
+  <data name="SpectrumDownmix" xml:space="preserve"><value>Stereo karışım</value></data>
+  <data name="SpectrumChart.AutomationProperties.Name" xml:space="preserve"><value>Ses spektrogramı</value></data>
+  <data name="SpectrumChart.AutomationProperties.HelpText" xml:space="preserve"><value>Tekerlek zamanı, Shift+tekerlek frekansı yakınlaştırır. Sürükleme kaydırır; Sol/Sağ zamanı kaydırır, Yukarı/Aşağı frekansı yakınlaştırır, Home sıfırlar. Çalan parçada aramak için çift tıklayın.</value></data>
+  <data name="SpectrumReset.AutomationProperties.Name" xml:space="preserve"><value>Görünümü sıfırla</value></data>
+  <data name="SpectrumOptions.AutomationProperties.Name" xml:space="preserve"><value>Spektrum seçenekleri</value></data>
+  <data name="SpectrumTransparency.ToolTipService.ToolTip" xml:space="preserve"><value>Opak mod (seçili değilken düşük düzeyler saydam)</value></data>
+  <data name="SpectrumTransparency.AutomationProperties.Name" xml:space="preserve"><value>Opak mod</value></data>
+  <data name="SpectrumInteractionHint.Text" xml:space="preserve"><value>Tekerlek: zamanı yakınlaştır · Shift+tekerlek: frekansı yakınlaştır · Sürükleme: kaydır</value></data>
+  <data name="HomeNoNewRecommendations" xml:space="preserve"><value>Henüz yeni öneri yok. Favorilerde veya çalma listelerinde aynı adı taşıyan şarkılar hariç tutulur. Daha fazla müzik ekleyip yeniden deneyin.</value></data>
+  <data name="FolderBrowserTitle" xml:space="preserve">
+    <value>Klasörler</value>
+  </data>
+  <data name="FolderBrowserEmpty" xml:space="preserve">
+    <value>Bu klasörde şarkı yok</value>
+  </data>
+  <data name="FolderBrowserEmptyHint" xml:space="preserve">
+    <value>Soldaki ağaçtan bir klasör seçin veya bir müzik klasörü ekleyin.</value>
+  </data>
+  <data name="FolderBrowserLoadError" xml:space="preserve">
+    <value>Klasörler yüklenemedi. Lütfen yeniden deneyin.</value>
+  </data>
+  <data name="FolderBrowserSummary" xml:space="preserve">
+    <value>{0} şarkı</value>
+  </data>
+  <data name="FolderBrowserRetry" xml:space="preserve">
+    <value>Yeniden dene</value>
+  </data>
+  <data name="FolderBrowserResizePanes" xml:space="preserve">
+    <value>Klasör ve şarkı bölmelerinin genişliğini ayarla</value>
+  </data>
+  <data name="SongVersions" xml:space="preserve"><value>Sürümler</value></data>
+  <data name="SongVersionsAuto" xml:space="preserve"><value>Otomatik çalma önce kullanılabilir yerel dosyaları, ardından tam önbelleğe alınmış sürümleri ve son olarak çevrimiçi sürümleri seçer. Karşılaştırılabilir sürümlerde daha yüksek ses kalitesi tercih edilir.</value></data>
+  <data name="SongVersionsRemoveMissing" xml:space="preserve"><value>Eksik sürümü kaldır</value></data>
+  <data name="SongVersionsManual" xml:space="preserve"><value>Tercih edilen sürüm sabit; kullanılamazsa normal çalma diğerine geçebilir.</value></data>
+  <data name="SongVersionsPreferred" xml:space="preserve"><value>Tercih edilen</value></data>
+  <data name="SongVersionsPlaying" xml:space="preserve"><value>Çalıyor</value></data>
+  <data name="SongVersionsOwnLyrics" xml:space="preserve"><value>Ayrı şarkı sözü</value></data>
+  <data name="SongVersionsMissing" xml:space="preserve"><value>Dosya eksik</value></data>
+  <data name="SongVersionsOffline" xml:space="preserve"><value>Çevrimdışı</value></data>
+  <data name="SongVersionsAvailable" xml:space="preserve"><value>Kullanılabilir</value></data>
+  <data name="SongVersionsPlay" xml:space="preserve"><value>Bu sürümü çal</value></data>
+  <data name="SongVersionsSetPreferred" xml:space="preserve"><value>Tercih edilen yap</value></data>
+  <data name="SongVersionsUseAuto" xml:space="preserve"><value>Otomatik seç</value></data>
+  <data name="SongVersionsLink" xml:space="preserve"><value>Mevcut sürümü bağla</value></data>
+  <data name="SongVersionsSplit" xml:space="preserve"><value>Ayrı şarkıya ayır</value></data>
+  <data name="SongVersionsUndo" xml:space="preserve"><value>Son gruplamayı geri al</value></data>
+  <data name="SongVersionsUseSharedLyrics" xml:space="preserve"><value>Ortak sözleri kullan</value></data>
+  <data name="SongVersionsNoCandidates" xml:space="preserve"><value>Aynı başlık, sanatçı ve albüme sahip başka şarkı yok.</value></data>
+  <data name="SongVersionsLinkDescription" xml:space="preserve"><value>Eşleşen dosyayı seçin. Etiket ve kapaklar ayrı kalır. Remaster ve farklı icraları ayırın.</value></data>
+  <data name="SongVersionsMergeTitle" xml:space="preserve"><value>Şarkı grubunu onayla</value></data>
+  <data name="SongVersionsMergeDescription" xml:space="preserve"><value>Dosyalar değişmez. Favoriler birleşir. Liste konumları korunur ve sürüm tercihini izler. Ortak sözleri seçin; farklı sözler ayrı ve kurtarma için saklanır. Çalma sürer.</value></data>
+  <data name="SongVersionsSharedLyricsChoice" xml:space="preserve"><value>Varsayılan ortak sözler</value></data>
+  <data name="SongVersionsLyricsTarget" xml:space="preserve"><value>Geçerli şarkının sözleri</value></data>
+  <data name="SongVersionsLyricsOther" xml:space="preserve"><value>Bağlanan şarkının sözleri</value></data>
+  <data name="SongVersionsCollapseDuplicates" xml:space="preserve"><value>Tekrarlanan liste konumlarını birleştir (varsayılan korunur)</value></data>
+  <data name="SongVersionsConfirm" xml:space="preserve"><value>Onayla</value></data>
+  <data name="SongVersionsCancel" xml:space="preserve"><value>İptal</value></data>
+  <data name="SongVersionsConflict" xml:space="preserve"><value>Şarkı verileri değişti veya sürümler eşleşmiyor. Yenileyip inceleyin.</value></data>
+  <data name="SongVersionsRecoveryConflict" xml:space="preserve"><value>Sonraki değişiklikler güvenli geri almayı engelliyor. Verileri koruyup sürümleri ayırın.</value></data>
+  <data name="SongVersionsNoOperation" xml:space="preserve"><value>Geri alınacak gruplama yok.</value></data>
+  <data name="SongVersionsSaved" xml:space="preserve"><value>Kaydedildi.</value></data>
+  <data name="SongVersionsUnavailable" xml:space="preserve"><value>Bu sürüm veya kapsamdaki tüm sürümler kullanılamıyor.</value></data>
+  <data name="SongVersionsFileChanged" xml:space="preserve"><value>Dosya kimliği değişti. Bekleyen yazma korundu; hedefi inceleyin.</value></data>
+  <data name="MusicMetadataConflict" xml:space="preserve"><value>Bu sürümün etiketleri başka işlemle değişti. Taslağı koruyup inceleyin.</value></data>
+  <data name="SongVersionsDraftHint" xml:space="preserve"><value>İlişkilendirme, ayırma veya geri alma öncesinde sürüm taslaklarını kaydedin.</value></data>
+  <data name="SongVersionsMergeStats" xml:space="preserve"><value>{0} sürüm; {1} favori grup; {2} çalma listesi girdisi, {3} isteğe bağlı yinelenen girdi.</value></data>
+  <data name="MusicDetailsDatabaseSaveFailed" xml:space="preserve"><value>Şarkı değişiklikleri kaydedilemedi. Şarkı ayrıntılarını yeniden açıp tekrar deneyin.</value></data>
+  <data name="UsbExportFailed" xml:space="preserve"><value>{0} cihazına aktarımda hata oluştu: {1}. Kopyalanan dosyalar korunur. Ayrıntılar için günlüğe bakın.</value></data>
+  <data name="UsbExportIncomplete" xml:space="preserve"><value>Aktarım tamamlanamadı</value></data>
+  <data name="UsbExportSummary" xml:space="preserve"><value>{0}: gönderilen ses {1}/{2}, gönderilmeyen {3}, tamamlanamayan şarkı sözü {4}.</value></data>
+  <data name="UsbExportFailureExamples" xml:space="preserve"><value>Hata örnekleri:
+{0}
+Tüm ayrıntılar için günlüğe bakın.</value></data>
+  <data name="UsbExportStatusFailed" xml:space="preserve"><value>Kopyalanan dosyalar korunur ancak aktarım kayıtları tam olarak güncellenemedi.</value></data>
+  <data name="UsbExportPathConflict" xml:space="preserve"><value>Hedef yol çakışıyor veya dosyanın kaynağı doğrulanamadı. Üzerine yazılmaması için atlandı: {0}</value></data>
+  <data name="PlaybackHdr" xml:space="preserve"><value>Oynatma sayfasında HDR</value></data>
+  <data name="PlaybackHdrDescription" xml:space="preserve"><value>Windows'ta HDR'nin açık olması ve gölgelendirici arka plan veya özel arka plan resmi kullanılması gerekir.</value></data>
+  <data name="PlaybackHdrWhite" xml:space="preserve"><value>Referans beyaz parlaklığı</value></data>
+  <data name="PlaybackHdrPeak" xml:space="preserve"><value>Vurguların tepe parlaklığı</value></data>
+  <data name="PlaybackHdrGlowAmountDescription" xml:space="preserve"><value>HDR oynatma sayfasında şarkı sözü parlamasının parlaklık sınırı, 0 düzeyinde referans beyazdan 10 düzeyinde ayarlanan tepe parlaklığına kadar doğrusal artar ve ekranın tepe parlaklığıyla sınırlıdır.</value></data>
+  <data name="CueSharedSource" xml:space="preserve"><value>Bu ses dosyasını birden fazla CUE parçası kullanıyor. Değişiklikleri kitaplığa kaydedin.</value></data>
+  <data name="LyricsWordAnimation.Header" xml:space="preserve">
+    <value>Kelime kelime animasyon</value>
+  </data>
+  <data name="LyricsWordAnimationAuto.Content" xml:space="preserve">
+    <value>Otomatik</value>
+  </data>
+  <data name="LyricsWordAnimationNever.Content" xml:space="preserve">
+    <value>Hiçbir zaman</value>
+  </data>
+  <data name="LyricsWordAnimationAlways.Content" xml:space="preserve">
+    <value>Her zaman</value>
+  </data>
+  <data name="LyricsEdgeFeathering.Header" xml:space="preserve">
+    <value>Şarkı sözlerini kenarlarda soldur</value>
+  </data>
+  <data name="LyricsFan.Header" xml:space="preserve">
+    <value>Yelpaze biçimli şarkı sözleri</value>
+  </data>
+  <data name="LyricsFanAngle.Header" xml:space="preserve">
+    <value>Yelpaze açısı (°)</value>
+  </data>
+  <data name="LyricsParallaxTilt.Header" xml:space="preserve">
+    <value>Paralaks eğimi</value>
+  </data>
+  <data name="LyricsTiltAuto.Header" xml:space="preserve">
+    <value>İşaretçiyi izle</value>
+  </data>
+  <data name="LyricsTiltXAngle.Header" xml:space="preserve">
+    <value>X ekseninde dönüş (°)</value>
+  </data>
+  <data name="LyricsTiltYAngle.Header" xml:space="preserve">
+    <value>Y ekseninde dönüş (°)</value>
+  </data>
+  <data name="LyricsTiltZAngle.Header" xml:space="preserve">
+    <value>Z ekseninde dönüş (°)</value>
+  </data>
+  <data name="LyricsTiltDepth.Header" xml:space="preserve">
+    <value>Perspektif derinliği</value>
+  </data>
+  <data name="PlaybackLyricsWordAnimation.Text" xml:space="preserve">
+    <value>Kelime kelime animasyon</value>
+  </data>
+  <data name="PlaybackLyricsEdgeFeathering.Text" xml:space="preserve">
+    <value>Şarkı sözlerini kenarlarda soldur</value>
+  </data>
+  <data name="PlaybackLyricsFan.Text" xml:space="preserve">
+    <value>Yelpaze biçimli şarkı sözleri</value>
+  </data>
+  <data name="PlaybackLyricsFanAngle.Text" xml:space="preserve">
+    <value>Yelpaze açısı (°)</value>
+  </data>
+  <data name="PlaybackLyricsParallaxTilt.Text" xml:space="preserve">
+    <value>Paralaks eğimi</value>
+  </data>
+  <data name="PlaybackLyricsTiltAuto.Text" xml:space="preserve">
+    <value>İşaretçiyi izle</value>
+  </data>
+  <data name="PlaybackLyricsTiltXAngle.Text" xml:space="preserve">
+    <value>X ekseninde dönüş (°)</value>
+  </data>
+  <data name="PlaybackLyricsTiltYAngle.Text" xml:space="preserve">
+    <value>Y ekseninde dönüş (°)</value>
+  </data>
+  <data name="PlaybackLyricsTiltZAngle.Text" xml:space="preserve">
+    <value>Z ekseninde dönüş (°)</value>
+  </data>
+  <data name="PlaybackLyricsTiltDepth.Text" xml:space="preserve">
+    <value>Perspektif derinliği</value>
+  </data>
+  <data name="PlaybackSettingsSectionSpatial.Text" xml:space="preserve">
+    <value>Uzamsal efektler</value>
+  </data>
+  <data name="SongListPreparing.Text" xml:space="preserve">
+    <value>Şarkılar hazırlanıyor…</value>
+  </data>
+  <data name="DspQuickPresetTitle" xml:space="preserve">
+    <value>Hızlı ses ön ayarları</value>
+  </data>
+  <data name="DspQuickPresetDescription" xml:space="preserve">
+    <value>Sahneler stereo genişliğini, çapraz beslemeyi, sıkıştırmayı, yankıyı ve ekolayzırı ayarlar. Ekolayzırlı sahneler geçici olarak kendi ses eğrilerini kullanır.</value>
+  </data>
+  <data name="DspQuickPresetOriginal" xml:space="preserve">
+    <value>Orijinal</value>
+  </data>
+  <data name="DspQuickPresetWide" xml:space="preserve">
+    <value>Geniş stereo</value>
+  </data>
+  <data name="DspQuickPresetConcertHall" xml:space="preserve">
+    <value>Konser salonu</value>
+  </data>
+  <data name="DspQuickPresetClearVocals" xml:space="preserve">
+    <value>Net vokaller</value>
+  </data>
+  <data name="DspQuickPresetWarmBass" xml:space="preserve">
+    <value>Sıcak bas</value>
+  </data>
+  <data name="DspQuickPresetRadio" xml:space="preserve">
+    <value>Retro radyo</value>
+  </data>
+  <data name="DspQuickPresetClub" xml:space="preserve">
+    <value>Kulüp</value>
+  </data>
+  <data name="DspQuickPresetBright" xml:space="preserve">
+    <value>Parlak ve berrak</value>
+  </data>
+  <data name="DspSceneEqualizerMessage" xml:space="preserve">
+    <value>Seçili ekolayzır eğrisi: {0}. Kişisel ayarlarınız saklanır.</value>
+  </data>
+  <data name="DspSceneUsePersonalEqualizer" xml:space="preserve">
+    <value>Kendi ekolayzırımı kullan</value>
+  </data>
+  <data name="DspQuickPresetCustom" xml:space="preserve">
+    <value>Özel</value>
+  </data>
+  <data name="MusicSourcesRemote" xml:space="preserve">
+    <value>Uzak kaynaklar</value>
+  </data>
+  <data name="MusicSourcesServerHelp" xml:space="preserve">
+    <value>Sunucu adresini ve hesap bilgilerini girin. Uygulama, bu hesabın erişebildiği müzikleri içe aktarır.</value>
+  </data>
+  <data name="MusicSourcesFeiNiu" xml:space="preserve">
+    <value>FeiNiu Music</value>
+  </data>
+  <data name="MusicSourcesFeiNiuHelp" xml:space="preserve">
+    <value>FNOS NAS adresinizi ve hesap bilgilerinizi girin. Sunucunun temel adresini veya http://nas.local:5666/music/ gibi bir müzik hizmeti adresini kullanın.</value>
+  </data>
+  <data name="MusicSourcesServerAddress" xml:space="preserve">
+    <value>Sunucu adresi</value>
+  </data>
+  <data name="MusicSourcesTestConnection" xml:space="preserve">
+    <value>Bağlantıyı sına</value>
+  </data>
+  <data name="MusicSourcesSyncOnStartup" xml:space="preserve">
+    <value>Başlangıçtan sonra kitaplığı eşitle</value>
+  </data>
+  <data name="MusicSourcesTestSucceeded" xml:space="preserve">
+    <value>Bağlantı doğrulandı. Kaynağı kaydedip kitaplığı tarayabilirsiniz.</value>
+  </data>
+  <data name="MusicSourcesScanning" xml:space="preserve">
+    <value>Kitaplık eşitleniyor</value>
+  </data>
+  <data name="MusicSourcesRemoteAudio" xml:space="preserve">
+    <value>Uzak ses</value>
+  </data>
+  <data name="MusicSourcesSaving" xml:space="preserve">
+    <value>Uzak kaynak kaydediliyor…</value>
+  </data>
+  <data name="MusicSourcesSaveFailed" xml:space="preserve">
+    <value>“{0}” kaydedilemedi. Yeniden denemek için kaynağı tekrar ekleyin veya düzenleyin.</value>
+  </data>
+  <data name="MusicSourcesNameRequired" xml:space="preserve">
+    <value>Bir kaynak adı girin.</value>
+  </data>
+  <data name="ListeningReportEntry.Description" xml:space="preserve">
+    <value>Aylık ve yıllık dinleme geçmişinizi inceleyin</value>
+  </data>
+  <data name="ListeningReportTitle" xml:space="preserve">
+    <value>Dinleme raporları</value>
+  </data>
+  <data name="ListeningReportAnnual.Content" xml:space="preserve">
+    <value>Yıllık</value>
+  </data>
+  <data name="ListeningReportMonthly.Content" xml:space="preserve">
+    <value>Aylık</value>
+  </data>
+  <data name="ListeningReportYear.Header" xml:space="preserve">
+    <value>Yıl</value>
+  </data>
+  <data name="ListeningReportMonth.Header" xml:space="preserve">
+    <value>Ay</value>
+  </data>
+  <data name="ListeningReportRefresh.Content" xml:space="preserve">
+    <value>Yenile</value>
+  </data>
+  <data name="ListeningReportExport.Content" xml:space="preserve">
+    <value>Özet görselini dışa aktar</value>
+  </data>
+  <data name="ListeningReportGoRecent.Content" xml:space="preserve">
+    <value>Kayıt bulunan son dönemi göster</value>
+  </data>
+  <data name="ListeningReportDuration.Text" xml:space="preserve">
+    <value>Geçerli dinleme süresi</value>
+  </data>
+  <data name="ListeningReportPlays.Text" xml:space="preserve">
+    <value>Geçerli oynatmalar</value>
+  </data>
+  <data name="ListeningReportDays.Text" xml:space="preserve">
+    <value>Etkin günler</value>
+  </data>
+  <data name="ListeningReportTopSongs.Text" xml:space="preserve">
+    <value>En çok dinlenen şarkılar</value>
+  </data>
+  <data name="ListeningReportTopArtists.Text" xml:space="preserve">
+    <value>En çok dinlenen sanatçılar</value>
+  </data>
+  <data name="ListeningReportTopArtist.Text" xml:space="preserve">
+    <value>En çok dinlenen sanatçı</value>
+  </data>
+  <data name="ListeningReportHabits.Text" xml:space="preserve">
+    <value>Dinleme alışkanlıkları</value>
+  </data>
+  <data name="ListeningReportHabitBasis.Text" xml:space="preserve">
+    <value>Dinlemeler yerel saate göre sayılır. Tekrarlar, bu dönemde her parçanın ikinci dinlenişinden itibaren sayılır.</value>
+  </data>
+  <data name="ListeningReportDistinctSongs" xml:space="preserve">
+    <value>Farklı parçalar</value>
+  </data>
+  <data name="ListeningReportReplayShare" xml:space="preserve">
+    <value>Tekrar dinleme oranı</value>
+  </data>
+  <data name="ListeningReportLongestStreak" xml:space="preserve">
+    <value>En uzun seri (gün)</value>
+  </data>
+  <data name="ListeningReportPeakWeekday" xml:space="preserve">
+    <value>En çok dinlediğin gün</value>
+  </data>
+  <data name="ListeningReportPeakHour" xml:space="preserve">
+    <value>En çok dinlediğin saat</value>
+  </data>
+  <data name="ListeningReportTopSongHistory" xml:space="preserve">
+    <value>Bu dönemde en çok dinlediğin parçayı ilk kez {0} tarihinde ve toplam {1:N0} gün dinledin.</value>
+  </data>
+  <data name="ListeningReportTopAlbums.Text" xml:space="preserve">
+    <value>En çok dinlenen albümler</value>
+  </data>
+  <data name="ListeningReportMonthlyArtists.Text" xml:space="preserve">
+    <value>Dinleme süresine göre ayın sanatçıları</value>
+  </data>
+  <data name="ListeningReportRules.Text" xml:space="preserve">
+    <value>Güncel kurallar: Parçanın en az %50’si oynatıldığında oturum bittikten sonra kaydedilir. Süre oynatma konumuna göre hesaplanır ve ileri sarmayı içerebilir. Oynatmalar başladıkları güne yazılır.</value>
+  </data>
+  <data name="ListeningReportPreviewDialog.Title" xml:space="preserve">
+    <value>Özet görseli önizlemesi</value>
+  </data>
+  <data name="ListeningReportPreviewDialog.PrimaryButtonText" xml:space="preserve">
+    <value>PNG’yi kaydet</value>
+  </data>
+  <data name="ListeningReportMonthTitle" xml:space="preserve">
+    <value>Dinleme raporu · {0}</value>
+  </data>
+  <data name="ListeningReportYearTitle" xml:space="preserve">
+    <value>{0} yıllık dinleme raporu</value>
+  </data>
+  <data name="ListeningReportInProgress" xml:space="preserve">
+    <value>Devam ediyor · {0} – {1}</value>
+  </data>
+  <data name="ListeningReportFirstRecord" xml:space="preserve">
+    <value>Yalnızca bu cihazda kayıtlı geçerli oynatmalar. En eski kayıt: {0}.</value>
+  </data>
+  <data name="ListeningReportHistoryOnly" xml:space="preserve">
+    <value>Yalnızca bu cihazda kayıtlı geçerli oynatmalar</value>
+  </data>
+  <data name="ListeningReportSeconds" xml:space="preserve">
+    <value>{0:N0} sn</value>
+  </data>
+  <data name="ListeningReportMinutes" xml:space="preserve">
+    <value>{0:N0} dk</value>
+  </data>
+  <data name="ListeningReportHoursMinutes" xml:space="preserve">
+    <value>{0:N0} sa. {1} dk</value>
+  </data>
+  <data name="ListeningReportDaily" xml:space="preserve">
+    <value>Günlük oynatmalar</value>
+  </data>
+  <data name="ListeningReportMonthlyTrend" xml:space="preserve">
+    <value>Aylık oynatmalar</value>
+  </data>
+  <data name="ListeningReportPeakDay" xml:space="preserve">
+    <value>En yoğun gün: {0} · {1:N0} geçerli oynatma</value>
+  </data>
+  <data name="ListeningReportPeakMonth" xml:space="preserve">
+    <value>En yoğun ay: {0} · {1:N0} geçerli oynatma</value>
+  </data>
+  <data name="ListeningReportFuture" xml:space="preserve">
+    <value>{0} · Henüz gelmedi</value>
+  </data>
+  <data name="ListeningReportNoRecords" xml:space="preserve">
+    <value>{0} · Saklanan kayıt yok</value>
+  </data>
+  <data name="ListeningReportTileCount" xml:space="preserve">
+    <value>{0} · {1:N0} geçerli oynatma</value>
+  </data>
+  <data name="ListeningReportPlayOccurrences" xml:space="preserve">
+    <value>{0:N0} geçerli oynatma</value>
+  </data>
+  <data name="ListeningReportUnknownSong" xml:space="preserve">
+    <value>Bilinmeyen parça</value>
+  </data>
+  <data name="ListeningReportEmpty" xml:space="preserve">
+    <value>Bu dönem için kayıtlı geçerli oynatma yok. Oynatmalar, dinleme eşiğini karşılayıp sona erdiğinde raporda görünür.</value>
+  </data>
+  <data name="ListeningReportLoadFailed" xml:space="preserve">
+    <value>Dinleme raporu yüklenemedi. Yenileyip tekrar deneyin.</value>
+  </data>
+  <data name="ListeningReportSaved" xml:space="preserve">
+    <value>Görsel şuraya kaydedildi: {0}</value>
+  </data>
+  <data name="ListeningReportSaveFailed" xml:space="preserve">
+    <value>Görsel kaydedilemedi. Tekrar deneyin veya başka bir konum seçin.</value>
+  </data>
+  <data name="ListeningReportShader.Header" xml:space="preserve">
+    <value>Arka plan gölgeleyicisi</value>
+  </data>
+  <data name="PlaybackMoreActions" xml:space="preserve">
+    <value>Diğer oynatma seçenekleri</value>
+  </data>
+  <data name="DspEditCorrectionCurve" xml:space="preserve">
+    <value>Düzeltme eğrisini düzenle</value>
+  </data>
+  <data name="PlaylistOriginLabelLocal" xml:space="preserve">
+    <value>Yerel</value>
+  </data>
+  <data name="PlaylistOriginLabelRemote" xml:space="preserve">
+    <value>Uzak</value>
+  </data>
+  <data name="PlaylistOriginLocal" xml:space="preserve">
+    <value>Yerel olarak oluşturuldu</value>
+  </data>
+  <data name="PlaylistOriginJellyfin" xml:space="preserve">
+    <value>Jellyfin çalma listesi</value>
+  </data>
+  <data name="PlaylistOriginNavidrome" xml:space="preserve">
+    <value>Navidrome çalma listesi</value>
+  </data>
+  <data name="PlaylistOriginFeiNiu" xml:space="preserve">
+    <value>FeiNiu Music’te oluşturuldu</value>
+  </data>
+  <data name="PlaylistAccessibleName" xml:space="preserve">
+    <value>{0} ({1})</value>
+  </data>
+  <data name="RemoteSyncSource" xml:space="preserve">
+    <value>Medya sunucusu bağlantısı</value>
+  </data>
+  <data name="RemoteSyncEnabled" xml:space="preserve">
+    <value>Eşitlemeyi etkinleştir</value>
+  </data>
+  <data name="RemoteSyncEnabledHelp" xml:space="preserve">
+    <value>Bu bağlantının favori şarkılarını ve çalma listelerini eşitle, dinlemeleri bildir.</value>
+  </data>
+  <data name="RemoteSyncPartialHelp" xml:space="preserve">
+    <value>Şu anda etkin: {0}. Üç özelliği de etkinleştirmek için eşitlemeyi kapatıp yeniden açın.</value>
+  </data>
+  <data name="RemoteSyncFavorites" xml:space="preserve">
+    <value>Favori şarkıları eşitle</value>
+  </data>
+  <data name="RemoteSyncPlaylists" xml:space="preserve">
+    <value>Çalma listelerini eşitle</value>
+  </data>
+  <data name="RemoteSyncPlayback" xml:space="preserve">
+    <value>Dinlemeleri bildir</value>
+  </data>
+  <data name="RemoteSyncNow" xml:space="preserve">
+    <value>Şimdi eşitle</value>
+  </data>
+  <data name="RemoteSyncLoading" xml:space="preserve">
+    <value>Ayarlar yükleniyor…</value>
+  </data>
+  <data name="RemoteSyncNoSources" xml:space="preserve">
+    <value>Eşitlemeyi ayarlamak için Müzik Kaynakları’nda bir FeiNiu Music, Jellyfin veya Navidrome bağlantısı ekleyin.</value>
+  </data>
+  <data name="RemoteSyncOff" xml:space="preserve">
+    <value>Eşitleme kapalı.</value>
+  </data>
+  <data name="RemoteSyncBusy" xml:space="preserve">
+    <value>İşleniyor…</value>
+  </data>
+  <data name="RemoteSyncReady" xml:space="preserve">
+    <value>Eşitleme açık.</value>
+  </data>
+  <data name="RemoteSyncLastSuccess" xml:space="preserve">
+    <value>Son başarılı eşitleme {0}</value>
+  </data>
+  <data name="RemoteSyncAuthentication" xml:space="preserve">
+    <value>Bu medya sunucusu için kayıtlı oturum açma bilgilerini kontrol edin.</value>
+  </data>
+  <data name="RemoteSyncForbidden" xml:space="preserve">
+    <value>Geçerli hesap bu işlemi tamamlayamaz.</value>
+  </data>
+  <data name="RemoteSyncAccountChanged" xml:space="preserve">
+    <value>Bu bağlantı artık başka bir hesaba ait.</value>
+  </data>
+  <data name="RemoteSyncConnection" xml:space="preserve">
+    <value>Medya sunucusuna ulaşılamıyor. Yerel değişiklikler kaydedildi.</value>
+  </data>
+  <data name="RemoteSyncUnknown" xml:space="preserve">
+    <value>Sunucu isteği almış olabilir. İnceleme bekleyen öğeleri kontrol edin.</value>
+  </data>
+  <data name="RemoteSyncInvalidResponse" xml:space="preserve">
+    <value>Sunucu eksik veya beklenmeyen bir yanıt gönderdi.</value>
+  </data>
+  <data name="RemoteSyncRejected" xml:space="preserve">
+    <value>Sunucu isteği reddetti.</value>
+  </data>
+  <data name="RemoteSyncError" xml:space="preserve">
+    <value>Eşitleme işlemi tamamlanamadı.</value>
+  </data>
+  <data name="RemoteSyncLocalPlaylist" xml:space="preserve">
+    <value>Bu cihazdaki çalma listesi</value>
+  </data>
+  <data name="RemoteSyncRemotePlaylist" xml:space="preserve">
+    <value>Sunucudaki çalma listesi</value>
+  </data>
+  <data name="RemoteSyncBoundPlaylistName" xml:space="preserve">
+    <value>{0} (eşleştirilmiş)</value>
+  </data>
+  <data name="RemoteSyncReadOnlyPlaylistName" xml:space="preserve">
+    <value>{0} (salt okunur)</value>
+  </data>
+  <data name="RemoteSyncRemotePlaylistPermissionPending" xml:space="preserve">
+    <value>{0} (düzenleme izni doğrulanmadı)</value>
+  </data>
+  <data name="RemoteSyncPublishPlaylist" xml:space="preserve">
+    <value>Sunucuda yayımla</value>
+  </data>
+  <data name="RemoteSyncImportPlaylist" xml:space="preserve">
+    <value>Bu cihaza aktar</value>
+  </data>
+  <data name="RemoteSyncPreviewBinding" xml:space="preserve">
+    <value>Eşleştirmeyi önizle</value>
+  </data>
+  <data name="RemoteSyncBindingPreview" xml:space="preserve">
+    <value>Bu cihazda — {0}&#10;{1}&#10;&#10;Sunucuda — {2}&#10;{3}</value>
+  </data>
+  <data name="RemoteSyncPreviewPermissionPending" xml:space="preserve">
+    <value>Sunucu düzenleme iznini henüz doğrulamadı. Eşleştirmeyi onayladığınızda uygulama uygun parçaları eklemeyi deneyebilir.</value>
+  </data>
+  <data name="RemoteSyncNoTracks" xml:space="preserve">
+    <value>Şarkı yok</value>
+  </data>
+  <data name="RemoteSyncUseCloudName" xml:space="preserve">
+    <value>Sunucudaki “{0}” liste adını kullan</value>
+  </data>
+  <data name="RemoteSyncBindPlaylist" xml:space="preserve">
+    <value>Bu listeleri eşleştir</value>
+  </data>
+  <data name="RemoteSyncDetachPlaylist" xml:space="preserve">
+    <value>Bağlantıyı kaldır ve ikisini sakla</value>
+  </data>
+  <data name="RemoteSyncDeleteBoth" xml:space="preserve">
+    <value>İki listeyi de sil</value>
+  </data>
+  <data name="RemoteSyncDeleteBothConfirm" xml:space="preserve">
+    <value>Her iki çalma listesi de kalıcı olarak silinsin mi?
+
+Yerel: {0}
+Sunucu: {1}</value>
+  </data>
+  <data name="RemoteSyncIssues" xml:space="preserve">
+    <value>Eşitleme sorunları</value>
+  </data>
+  <data name="RemoteSyncIssueTrack" xml:space="preserve">
+    <value>Bu sunucu hesabından bir parça sürümü seçin.</value>
+  </data>
+  <data name="RemoteSyncIssuePlaylist" xml:space="preserve">
+    <value>Bu liste iki tarafta da değişti. Saklanacak değişikliği seçin.</value>
+  </data>
+  <data name="RemoteSyncIssueMissing" xml:space="preserve">
+    <value>Bu çalma listesi artık sunucuda görünmüyor. Yerel kopya hâlâ kullanılabilir.</value>
+  </data>
+  <data name="RemoteSyncIssueUnknownCreate" xml:space="preserve">
+    <value>Sunucu çalma listesini oluşturmuş olabilir. Yeniden denemeden önce listeleri kontrol edin.</value>
+  </data>
+  <data name="RemoteSyncIssueUnknownPlayback" xml:space="preserve">
+    <value>Sunucu bu dinleme bildirimini almış olabilir. Bildirim otomatik olarak yeniden gönderilmeyecek.</value>
+  </data>
+  <data name="RemoteSyncIssueGeneric" xml:space="preserve">
+    <value>Devam etmeden önce bu işlemi inceleyin.</value>
+  </data>
+  <data name="RemoteSyncKeepLocal" xml:space="preserve">
+    <value>Yereli sakla</value>
+  </data>
+  <data name="RemoteSyncUseRemote" xml:space="preserve">
+    <value>Sunucudaki sürümü kullan</value>
+  </data>
+  <data name="RemoteSyncRetryIssue" xml:space="preserve">
+    <value>İşlemi yeniden dene</value>
+  </data>
+  <data name="RemoteSyncTrackChoice" xml:space="preserve">
+    <value>Sunucudaki parça sürümü</value>
+  </data>
+  <data name="RemoteSyncChooseTrack" xml:space="preserve">
+    <value>Bu sürümü kullan</value>
+  </data>
+  <data name="RemoteSyncUnavailableTrack" xml:space="preserve">
+    <value>Bu parça yerel kitaplıkta kullanılamıyor.</value>
+  </data>
+  <data name="RemoteSyncPlaybackCounts" xml:space="preserve">
+    <value>Dinlemeler — {0} bekliyor · {1} doğrulanmadı · {2} gönderilmedi</value>
+  </data>
+  <data name="RemoteSyncPendingPlaylistName" xml:space="preserve">
+    <value>{0} (oluşturma beklemede)</value>
+  </data>
+  <data name="RemoteSyncSameName" xml:space="preserve">
+    <value>Aynı adlı çalma listeleri</value>
+  </data>
+  <data name="RemoteSyncSameNameAction" xml:space="preserve">
+    <value>Aynı adlı listeleri eşitle</value>
+  </data>
+  <data name="RemoteSyncSameNameHelp" xml:space="preserve">
+    <value>Her iki tarafta da aynı ada sahip tek bir çalma listesi varsa listeleri eşleştirir ve parçalarını doğrulanmış izinlere göre eşitler.</value>
+  </data>
+  <data name="RemoteSyncSameNameResult" xml:space="preserve">
+    <value>Yeni eşleşme {0}, mevcut eşleşme {1}, seçim bekleyen {2}, atlanan {3}.</value>
+  </data>
+  <data name="RemoteSyncSameNameEmpty" xml:space="preserve">
+    <value>Eşleştirilebilecek aynı adlı çalma listesi yok.</value>
+  </data>
+  <data name="RemoteSyncOtherPlaylists" xml:space="preserve">
+    <value>Çalma listelerini yönet</value>
+  </data>
+  <data name="RemoteSyncOtherPlaylistsHelp" xml:space="preserve">
+    <value>Eşleştirilen listeleri görün, listeleri yükleyin, içe aktarın veya elle eşleştirin.</value>
+  </data>
+  <data name="RemoteSyncIssueSameName" xml:space="preserve">
+    <value>Birden fazla liste aynı adı taşıyor. Eşleştirmek için iki liste seç.</value>
+  </data>
+  <data name="RemoteSyncIssuesEmpty" xml:space="preserve">
+    <value>İşlem bekleyen öğe yok.</value>
+  </data>
+  <data name="RemoteSyncIssuesCount" xml:space="preserve">
+    <value>İşlem bekleyen öğeler ({0})</value>
+  </data>
+  <data name="RemoteSyncChoosePlaylists" xml:space="preserve">
+    <value>Çalma listelerini seç</value>
+  </data>
+  <data name="RemoteSyncReviewIssue" xml:space="preserve">
+    <value>Çakışmayı incele</value>
+  </data>
+  <data name="RemoteSyncNoTrackChoices" xml:space="preserve">
+    <value>Sunucuda bu parçanın kullanılabilir bir sürümü yok.</value>
+  </data>
+  <data name="RemoteSyncStatusHeading" xml:space="preserve">
+    <value>Eşitleme durumu</value>
+  </data>
+  <data name="RemoteSyncSetFailed" xml:space="preserve">
+    <value>Eşitleme ayarları kaydedilemedi.</value>
+  </data>
+  <data name="RemoteSyncIssueDelete" xml:space="preserve">
+    <value>Sunucu çalma listesinin silinip silinmediğini henüz doğrulamadı.</value>
+  </data>
+  <data name="RemoteSyncIssueFavorite" xml:space="preserve">
+    <value>Sunucu bu favori değişikliğini henüz doğrulamadı.</value>
+  </data>
+  <data name="RemoteSyncPendingCount" xml:space="preserve">
+    <value>Gönderilmeyi bekleyen ({0})</value>
+  </data>
+  <data name="RemoteSyncChooseTrackAction" xml:space="preserve">
+    <value>Sunucudan bir sürüm seç</value>
+  </data>
+  <data name="RemoteSyncSameNameAwaitingPermission" xml:space="preserve">
+    <value>Bunların {0} tanesi düzenleme izninin doğrulanmasını bekliyor.</value>
+  </data>
+  <data name="RemoteSyncIssueVerification" xml:space="preserve">
+    <value>Sunucu tam düzenleme iznini henüz doğrulamadı. Doğrulanmış değişiklikler eşitlenmeye devam edebilir.</value>
+  </data>
+  <data name="SettingsSectionSync.Text" xml:space="preserve">
+    <value>Eşitleme</value>
+  </data>
+  <data name="RemoteSyncNoLocalPlaylists" xml:space="preserve">
+    <value>Seçilebilecek yerel çalma listesi yok</value>
+  </data>
+  <data name="RemoteSyncNoRemotePlaylists" xml:space="preserve">
+    <value>Sunucuda seçilebilecek çalma listesi yok</value>
+  </data>
+  <data name="RemoteSyncHeading" xml:space="preserve">
+    <value>Medya hizmeti eşitleme</value>
+  </data>
+  <data name="RemoteSyncConnectionLabel" xml:space="preserve">
+    <value>{0} · {1}</value>
+  </data>
+  <data name="RemoteSyncDisabledConnectionLabel" xml:space="preserve">
+    <value>{0} · {1} (devre dışı)</value>
+  </data>
+  <data name="RemoteSyncConnectionDisabled" xml:space="preserve">
+    <value>Bu bağlantı Müzik Kaynakları’nda devre dışı.</value>
+  </data>
+  <data name="RemoteSyncConflictCount" xml:space="preserve">
+    <value>Çakışmalar ({0})</value>
+  </data>
+  <data name="RemoteSyncLastFmNotice" xml:space="preserve">
+    <value>Navidrome sunucunuz da dinlemeleri Last.fm’e bildiriyorsa aynı dinleme iki kez kaydedilebilir.</value>
+  </data>
+  <data name="RemoteSyncSharedPlaylistName" xml:space="preserve">
+    <value>{0} (paylaşılan, düzenlenebilir)</value>
+  </data>
+  <data name="RemoteSyncPairedPlaylists" xml:space="preserve">
+    <value>Eşleştirilenler</value>
+  </data>
+  <data name="RemoteSyncPullPlaylists" xml:space="preserve">
+    <value>Sunucudan çalma listelerini al</value>
+  </data>
+  <data name="RemoteSyncPullSelected" xml:space="preserve">
+    <value>Seçili listeyi al</value>
+  </data>
+  <data name="RemoteSyncPullAll" xml:space="preserve">
+    <value>Tümünü al</value>
+  </data>
+  <data name="RemoteSyncNoPullPlaylists" xml:space="preserve">
+    <value>Sunucudan alınabilecek çalma listesi yok.</value>
+  </data>
+  <data name="RemoteSyncPulledPlaylists" xml:space="preserve">
+    <value>Alınan çalma listesi: {0}</value>
+  </data>
+  <data name="RemoteSyncAddPlaylists" xml:space="preserve">
+    <value>Liste ekle</value>
+  </data>
+  <data name="RemoteSyncPairPlaylists" xml:space="preserve">
+    <value>Elle eşleştir</value>
+  </data>
+  <data name="RemoteSyncNoPairedPlaylists" xml:space="preserve">
+    <value>Bu bağlantıda eşleştirilmiş liste yok.</value>
+  </data>
+  <data name="RemoteSyncPairLocalName" xml:space="preserve">
+    <value>Yerel: {0}</value>
+  </data>
+  <data name="RemoteSyncPairRemoteName" xml:space="preserve">
+    <value>Sunucu: {0}</value>
+  </data>
+  <data name="RemoteSyncPairedUnavailable" xml:space="preserve">
+    <value>Çalma listesi kullanılamıyor</value>
+  </data>
+  <data name="RemoteSyncCheckPlaylistCoverage" xml:space="preserve">
+    <value>Parça eşleşmelerini kontrol et</value>
+  </data>
+  <data name="RemoteSyncPlaylistCoverage" xml:space="preserve">
+    <value>Yereldeki {0} girdinin {1} tanesi eşleşiyor, {2} tanesi için eşleşme yok. Sunucudaki liste, eşleşen {4} farklı parçanın {3} tanesini içeriyor.</value>
+  </data>
+  <data name="RemoteSyncPairedHelp" xml:space="preserve">
+    <value>Eşleştirmeyi kaldırınca iki liste de kalır ve aralarındaki eşitleme durur.</value>
+  </data>
+  <data name="RemoteSyncPairDeleteRestricted" xml:space="preserve">
+    <value>Sunucudaki liste kullanılamıyor veya hesabınızın silme izni yok.</value>
+  </data>
+  <data name="RemoteSyncPairPlaylistsHelp" xml:space="preserve">
+    <value>Her iki taraftan birer liste seçin ve eşleştirmeden önce parçalarını önizleyin.</value>
+  </data>
+  <data name="RemoteSyncPendingPublishHelp" xml:space="preserve">
+    <value>Bekleyen yüklemeyi eşitleme sorunlarından kontrol edin veya sunucuda bulunan bir listeyle eşleştirin.</value>
+  </data>
+  <data name="OutputDeviceLabel" xml:space="preserve">
+    <value>Çıkış aygıtı</value>
+  </data>
+  <data name="OutputActualStatus" xml:space="preserve">
+    <value>Gerçek çıkış: {0}</value>
+  </data>
+  <data name="OutputWaiting" xml:space="preserve">
+    <value>Oynatma bekleniyor</value>
+  </data>
+  <data name="OutputDeviceNameUnavailable" xml:space="preserve">
+    <value>Aygıt adı bilinmiyor</value>
+  </data>
+  <data name="OutputFormatUnavailable" xml:space="preserve">
+    <value>Biçim bilinmiyor</value>
+  </data>
+  <data name="OutputWasapiExclusive" xml:space="preserve">
+    <value>WASAPI özel</value>
+  </data>
+  <data name="OutputMixFormat" xml:space="preserve">
+    <value>Karışım {0}</value>
+  </data>
+  <data name="OutputSubmittedFormat" xml:space="preserve">
+    <value>Gönderilen akış {0}</value>
+  </data>
+  <data name="OutputCarrier" xml:space="preserve">
+    <value>Taşıyıcı {0}</value>
+  </data>
+  <data name="OutputBitDepth" xml:space="preserve">
+    <value>{0} bit</value>
+  </data>
+  <data name="OutputFloatBitDepth" xml:space="preserve">
+    <value>{0} bit kayan nokta</value>
+  </data>
+  <data name="OutputContainerBitDepth" xml:space="preserve">
+    <value>{0} ({1} bit kapsayıcı)</value>
+  </data>
+  <data name="OutputChannels" xml:space="preserve">
+    <value>{0} kanal</value>
+  </data>
+  <data name="ShowAudioQualityBadges" xml:space="preserve">
+    <value>Ses kalitesi rozetleri</value>
+  </data>
+  <data name="AudioQualityBadgeCd" xml:space="preserve">
+    <value>CD kalitesi</value>
+  </data>
+  <data name="AudioQualityBadgeHr" xml:space="preserve">
+    <value>Yüksek çözünürlüklü ses</value>
+  </data>
+  <data name="AudioQualityBadgeDsd" xml:space="preserve">
+    <value>DSD ses</value>
+  </data>
+  <data name="AudioQualityBadgeSq" xml:space="preserve">
+    <value>Standart kalitede kayıpsız ses</value>
+  </data>
+  <data name="OutputDisconnectedDevice" xml:space="preserve">
+    <value>{0} (bağlı değil)</value>
+  </data>
+  <data name="TaskbarShowMainWindow" xml:space="preserve">
+    <value>Ana pencereyi göster</value>
+  </data>
+  <data name="TaskbarPlaybackControls" xml:space="preserve">
+    <value>Oynatma denetimleri</value>
+  </data>
+</root>

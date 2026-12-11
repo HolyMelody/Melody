@@ -1,0 +1,3535 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AppTitle.Text" xml:space="preserve">
+    <value>Melody</value>
+  </data>
+  <data name="ProgressConnecting" xml:space="preserve">
+    <value>オーディオエンジンに接続中</value>
+  </data>
+  <data name="ProgressLoadingLibrary" xml:space="preserve">
+    <value>音楽ライブラリを読み込み中</value>
+  </data>
+  <data name="ProgressScanning" xml:space="preserve">
+    <value>ライブラリをスキャン中</value>
+  </data>
+  <data name="ProgressRescanning" xml:space="preserve">
+    <value>ライブラリを再スキャン中</value>
+  </data>
+  <data name="ProgressTransmitting" xml:space="preserve">
+    <value>USBデバイスに送信中</value>
+  </data>
+  <data name="SongTab.Text" xml:space="preserve">
+    <value>曲</value>
+  </data>
+  <data name="AlbumTab.Text" xml:space="preserve">
+    <value>アルバム</value>
+  </data>
+  <data name="AddFolder.Text" xml:space="preserve">
+    <value>フォルダを追加</value>
+  </data>
+  <data name="MusicBrowse.Text" xml:space="preserve">
+    <value>ミュージックライブラリ</value>
+  </data>
+  <data name="PlayLists.Text" xml:space="preserve">
+    <value>再生リスト</value>
+  </data>
+  <data name="Stats.Text" xml:space="preserve">
+    <value>統計</value>
+  </data>
+  <data name="StatsTitle" xml:space="preserve">
+    <value>統計</value>
+  </data>
+  <data name="StatsPageTimeRange.Text" xml:space="preserve">
+    <value>時間範囲</value>
+  </data>
+  <data name="StatsRangePastWeek.Content" xml:space="preserve">
+    <value>過去1週間</value>
+  </data>
+  <data name="StatsRangePastMonth.Content" xml:space="preserve">
+    <value>過去1か月</value>
+  </data>
+  <data name="StatsRangePastQuarter.Content" xml:space="preserve">
+    <value>過去3か月</value>
+  </data>
+  <data name="StatsRangePastYear.Content" xml:space="preserve">
+    <value>過去1年</value>
+  </data>
+  <data name="StatsRangeAllTime.Content" xml:space="preserve">
+    <value>全期間</value>
+  </data>
+  <data name="StatsRangeCustom.Content" xml:space="preserve">
+    <value>カスタム</value>
+  </data>
+  <data name="StatsCustomStart.Header" xml:space="preserve">
+    <value>開始</value>
+  </data>
+  <data name="StatsCustomEnd.Header" xml:space="preserve">
+    <value>終了</value>
+  </data>
+  <data name="StatsTotalDuration.Text" xml:space="preserve">
+    <value>合計視聴時間</value>
+  </data>
+  <data name="StatsTracksPlayed.Text" xml:space="preserve">
+    <value>再生した曲</value>
+  </data>
+  <data name="StatsTopAlbums.Text" xml:space="preserve">
+    <value>トップ5アルバム</value>
+  </data>
+  <data name="StatsActiveDays.Text" xml:space="preserve">
+    <value>アクティブ日数</value>
+  </data>
+  <data name="StatsHeatmap.Text" xml:space="preserve">
+    <value>ヒートマップ</value>
+  </data>
+  <data name="StatsHeatmapEmpty.Text" xml:space="preserve">
+    <value>過去1年間の再生履歴はありません。</value>
+  </data>
+  <data name="StatsActivityByHour.Text" xml:space="preserve">
+    <value>時間帯別アクティビティ</value>
+  </data>
+  <data name="StatsMostActive.Text" xml:space="preserve">
+    <value>最も活発な時間帯</value>
+  </data>
+  <data name="StatsLeastActive.Text" xml:space="preserve">
+    <value>最も不活発な時間帯</value>
+  </data>
+  <data name="StatsTopArtists.Text" xml:space="preserve">
+    <value>トップ5アーティスト</value>
+  </data>
+  <data name="StatsTopSongs.Text" xml:space="preserve">
+    <value>トップ10曲</value>
+  </data>
+  <data name="StatsTopSongsNext.Text" xml:space="preserve">
+    <value>トップ6-10</value>
+  </data>
+  <data name="StatsTimes.Text" xml:space="preserve">
+    <value>回</value>
+  </data>
+  <data name="AppMainTitle" xml:space="preserve">
+    <value>Melody</value>
+  </data>
+  <data name="AppPackageTitle" xml:space="preserve">
+    <value>Melody — Hi‑Fi Music Player</value>
+  </data>
+  <data name="ArtistTab.Text" xml:space="preserve">
+    <value>アーティスト</value>
+  </data>
+  <data name="FolderTab.Text" xml:space="preserve">
+    <value>フォルダ</value>
+  </data>
+  <data name="FavouriteTab.Text" xml:space="preserve">
+    <value>お気に入り</value>
+  </data>
+  <data name="FavouritePlayListPageEmptyTitle.Text" xml:space="preserve">
+    <value>お気に入りはまだありません</value>
+  </data>
+  <data name="FavouritePlayListPageEmptySubtitle.Text" xml:space="preserve">
+    <value>再生中や一覧で曲の横にあるハートアイコンをタップすると、ここに表示されます。</value>
+  </data>
+  <data name="PlaylistTab.Text" xml:space="preserve">
+    <value>再生リスト</value>
+  </data>
+  <data name="PlaylistTitle.Text" xml:space="preserve">
+    <value>再生リスト</value>
+  </data>
+  <data name="PlayListPageCountSuffix.Text" xml:space="preserve">
+    <value>個の再生リスト</value>
+  </data>
+  <data name="PlayListPageEmptyTitle.Text" xml:space="preserve">
+    <value>再生リストがまだありません</value>
+  </data>
+  <data name="PlayListPageEmptySubtitle.Text" xml:space="preserve">
+    <value>最初の再生リストを作成して、自分の好みに合わせて音楽を整理しましょう。</value>
+  </data>
+  <data name="AddPlayList.Text" xml:space="preserve">
+    <value>新規プレイリスト</value>
+  </data>
+  <data name="USBDevice.PlaceholderText" xml:space="preserve">
+    <value>USBデバイス</value>
+  </data>
+  <data name="SortOrder.Text" xml:space="preserve">
+    <value>並べ替え方法</value>
+  </data>
+  <data name="SortOrderDefault" xml:space="preserve">
+    <value>デフォルトの並び</value>
+  </data>
+  <data name="SortOrderA_Z" xml:space="preserve">
+    <value>A-Z</value>
+  </data>
+  <data name="SortOrderArtist" xml:space="preserve">
+    <value>アーティスト</value>
+  </data>
+  <data name="SortOrderAlbum" xml:space="preserve">
+    <value>アルバム</value>
+  </data>
+  <data name="SearchMusic.PlaceholderText" xml:space="preserve">
+    <value>音楽を検索</value>
+  </data>
+  <data name="Settings.Text" xml:space="preserve">
+    <value>設定</value>
+  </data>
+  <data name="SettingAudio.Text" xml:space="preserve">
+    <value>オーディオ</value>
+  </data>
+  <data name="SettingOutput.Text" xml:space="preserve">
+    <value>出力設定</value>
+  </data>
+  <data name="SettingOutputMode.Header" xml:space="preserve">
+    <value>出力モード</value>
+  </data>
+  <data name="WasapiExclusivePush.Content" xml:space="preserve">
+    <value>Wasapi独占(プッシュ)</value>
+  </data>
+  <data name="WasapiExclusiveEvent.Content" xml:space="preserve">
+    <value>Wasapi独占(イベント)</value>
+  </data>
+  <data name="WasapiShared.Content" xml:space="preserve">
+    <value>Wasapi共有</value>
+  </data>
+  <data name="WaveOut.Content" xml:space="preserve">
+    <value>WaveOut</value>
+  </data>
+  <data name="DirectSound.Content" xml:space="preserve">
+    <value>DirectSound</value>
+  </data>
+  <data name="SettingOutputDevice.Text" xml:space="preserve">
+    <value>出力デバイス</value>
+  </data>
+  <data name="SettingBufferSize.Text" xml:space="preserve">
+    <value>バッファサイズ (ミリ秒)</value>
+  </data>
+  <data name="SettingFunction.Text" xml:space="preserve">
+    <value>機能</value>
+  </data>
+  <data name="DefaultEntryInterface.Text" xml:space="preserve">
+    <value>初期表示画面</value>
+  </data>
+  <data name="AddFolderCombox.Content" xml:space="preserve">
+    <value>フォルダを追加</value>
+  </data>
+  <data name="MusicBrowseCombox.Content" xml:space="preserve">
+    <value>ミュージックライブラリ</value>
+  </data>
+  <data name="MusicBrowsePageTitle.Text" xml:space="preserve">
+    <value>音楽</value>
+  </data>
+  <data name="MusicBrowseEmptyTitle.Text" xml:space="preserve">
+    <value>ライブラリはまだ空です</value>
+  </data>
+  <data name="MusicBrowseEmptySubtitle.Text" xml:space="preserve">
+    <value>ローカルの音楽フォルダーを追加して、ライブラリを構築しましょう。</value>
+  </data>
+  <data name="PlayListsCombox.Content" xml:space="preserve">
+    <value>再生リスト</value>
+  </data>
+  <data name="AlbumCombox.Content" xml:space="preserve">
+    <value>アルバム</value>
+  </data>
+  <data name="FavouriteCombox.Content" xml:space="preserve">
+    <value>お気に入り</value>
+  </data>
+  <data name="FolderCombox.Content" xml:space="preserve">
+    <value>フォルダ</value>
+  </data>
+  <data name="PlaylistCombox.Content" xml:space="preserve">
+    <value>再生リスト</value>
+  </data>
+  <data name="SongCombox.Content" xml:space="preserve">
+    <value>曲</value>
+  </data>
+  <data name="ArtistCombox.Content" xml:space="preserve">
+    <value>アーティスト</value>
+  </data>
+  <data name="DefaultMusicEntryInterface.Text" xml:space="preserve">
+    <value>初期音楽表示画面</value>
+  </data>
+  <data name="SettingInterface.Text" xml:space="preserve">
+    <value>インターフェイス設定</value>
+  </data>
+  <data name="SettingCover.Text" xml:space="preserve">
+    <value>ジャケット設定</value>
+  </data>
+  <data name="SettingCoverLyrics.Header" xml:space="preserve">
+    <value>ジャケット・歌詞設定</value>
+  </data>
+  <data name="SettingLyrics.Text" xml:space="preserve">
+    <value>歌詞設定</value>
+  </data>
+  <data name="CoverServiceLrcAPISource.Header" xml:space="preserve">
+    <value>ジャケットサービスLrcAPIソース</value>
+  </data>
+  <data name="CoverServiceLrcAPISourceDoc" xml:space="preserve">
+    <value>ドキュメント説明：https://docs.lrc.cx/docs/QuickStart/</value>
+  </data>
+  <data name="CoverServiceLrcAPISourceAuthCode.Header" xml:space="preserve">
+    <value>ジャケットサービスLrcAPIソース認証コード</value>
+  </data>
+
+  <data name="MaximumNumberOfPreLoadedCovers.Text" xml:space="preserve">
+    <value>最大ジャケットプリロード数</value>
+  </data>
+  <data name="AutoCoverMatching.Text" xml:space="preserve">
+    <value>自動ジャケットマッチング</value>
+  </data>
+  <data name="AutoLyricMatching.Text" xml:space="preserve">
+    <value>自動歌詞マッチング</value>
+  </data>
+  <data name="NeedConfigureLrcAPIService" xml:space="preserve">
+    <value>LrcAPIサービスを設定が必要です</value>
+  </data>
+  <data name="CloseButtonFunction.Text" xml:space="preserve">
+    <value>閉じるボタンの機能</value>
+  </data>
+  <data name="CloseApp.Content" xml:space="preserve">
+    <value>アプリを終了</value>
+  </data>
+  <data name="Backgrounder.Content" xml:space="preserve">
+    <value>バックグラウンド実行</value>
+  </data>
+  <data name="Appearance.Text" xml:space="preserve">
+    <value>外観</value>
+  </data>
+  <data name="AppStyle.Text" xml:space="preserve">
+    <value>アプリのスタイル</value>
+  </data>
+  <data name="MicaStyle.Content" xml:space="preserve">
+    <value>マイカ</value>
+  </data>
+  <data name="AcrylicStyle.Content" xml:space="preserve">
+    <value>アクリル</value>
+  </data>
+  <data name="TransparentAcrylicStyle.Content" xml:space="preserve">
+    <value>透明アクリル</value>
+  </data>
+  <data name="ThemeStyle.Text" xml:space="preserve">
+    <value>アプリのテーマ</value>
+  </data>
+  <data name="SystemDefaultTheme.Content" xml:space="preserve">
+    <value>システムデフォルト</value>
+  </data>
+  <data name="Dark.Content" xml:space="preserve">
+    <value>ダーク</value>
+  </data>
+  <data name="Light.Content" xml:space="preserve">
+    <value>ライト</value>
+  </data>
+  <data name="FlyoutPlayItem" xml:space="preserve">
+    <value>再生</value>
+  </data>
+  <data name="FlyoutFavoriteItem" xml:space="preserve">
+    <value>お気に入りに追加/削除</value>
+  </data>
+  <data name="FlyoutAddToPlaylistItem" xml:space="preserve">
+    <value>再生リストに追加</value>
+  </data>
+  <data name="FlyoutConvertItem" xml:space="preserve">
+    <value>変換為</value>
+  </data>
+  <data name="FlyoutConvertWavItem.Text" xml:space="preserve">
+    <value>WAV</value>
+  </data>
+  <data name="FlyoutConvertMp3Item.Text" xml:space="preserve">
+    <value>MP3</value>
+  </data>
+  <data name="FlyoutConvertFlacItem.Text" xml:space="preserve">
+    <value>Flac</value>
+  </data>
+  <data name="FlyoutOpenLocationItem" xml:space="preserve">
+    <value>ファイルの場所を開く</value>
+  </data>
+  <data name="FlyoutPropertiesItem" xml:space="preserve">
+    <value>プロパティ</value>
+  </data>
+  <data name="FlyoutDeleteItem" xml:space="preserve">
+    <value>ディスクから削除</value>
+  </data>
+  <data name="PlayListDeleteMenu.Text" xml:space="preserve">
+    <value>プレイリストを削除</value>
+  </data>
+  <data name="FlyoutRemoveFromPlaylistItem" xml:space="preserve">
+    <value>再生リストから削除</value>
+  </data>
+  <data name="CancelFavoriteMenuItem.Text" xml:space="preserve">
+    <value>お気に入りを取り消す</value>
+  </data>
+  <data name="SendToUsbDevice" xml:space="preserve">
+    <value>USBデバイスに送信</value>
+  </data>
+  <data name="Path" xml:space="preserve">
+    <value>パス</value>
+  </data>
+  <data name="FreeSpace" xml:space="preserve">
+    <value>空き容量</value>
+  </data>
+  <data name="Rescan" xml:space="preserve">
+    <value>再スキャン</value>
+  </data>
+  <data name="FlyoutProperties" xml:space="preserve">
+    <value>プロパティ</value>
+  </data>
+  <data name="FlyoutAddToPlaylist" xml:space="preserve">
+    <value>再生リストに追加</value>
+  </data>
+  <data name="FlyoutPlay" xml:space="preserve">
+    <value>再生</value>
+  </data>
+  <data name="FlyoutFavorite" xml:space="preserve">
+    <value>お気に入りに追加</value>
+  </data>
+  <data name="AddToFavourite" xml:space="preserve">
+    <value>お気に入りに追加</value>
+  </data>
+  <data name="EnterPlaylistName" xml:space="preserve">
+    <value>再生リストの名前を入力してください</value>
+  </data>
+  <data name="PrimaryButton" xml:space="preserve">
+    <value>確認</value>
+  </data>
+  <data name="CloseButton" xml:space="preserve">
+    <value>キャンセル</value>
+  </data>
+  <data name="DialogClose" xml:space="preserve">
+    <value>閉じる</value>
+  </data>
+  <data name="ModifyPlaylist" xml:space="preserve">
+    <value>再生リストを編集</value>
+  </data>
+  <data name="Converting" xml:space="preserve">
+    <value>変換中</value>
+  </data>
+  <data name="Processing" xml:space="preserve">
+    <value>処理中...</value>
+  </data>
+  <data name="AlbumDetailTitleBar.Text" xml:space="preserve">
+    <value>アルバムの詳細</value>
+  </data>
+  <data name="ConfirmFlyout.Text" xml:space="preserve">
+    <value>アルバム内の全ての音楽にメタ情報を保存しますか？</value>
+  </data>
+  <data name="ConfirmButton.Content" xml:space="preserve">
+    <value>確認</value>
+  </data>
+  <data name="CancelButton.Content" xml:space="preserve">
+    <value>キャンセル</value>
+  </data>
+  <data name="SaveButton.Content" xml:space="preserve">
+    <value>ファイルに書き込む</value>
+  </data>
+  <data name="MusicDetailTitleBar.Text" xml:space="preserve">
+    <value>音楽の詳細</value>
+  </data>
+  <data name="LoadingGrid.Text" xml:space="preserve">
+    <value>保存処理を行っています、しばらくお待ちください...</value>
+  </data>
+  <data name="TitleTextBlock.Text" xml:space="preserve">
+    <value>タイトル</value>
+  </data>
+  <data name="AuthorTextBlock.Text" xml:space="preserve">
+    <value>アーティスト</value>
+  </data>
+  <data name="AlbumTextBlock.Text" xml:space="preserve">
+    <value>アルバム</value>
+  </data>
+  <data name="YearTextBlock.Text" xml:space="preserve">
+    <value>年</value>
+  </data>
+  <data name="TrackNumberBox.Text" xml:space="preserve">
+    <value>トラック番号</value>
+  </data>
+  <data name="LyricsTextBox.Content" xml:space="preserve">
+    <value>オンラインで歌詞を照合</value>
+  </data>
+  <data name="DurationTextBlock.Text" xml:space="preserve">
+    <value>再生時間</value>
+  </data>
+  <data name="BitDepthTextBlock.Text" xml:space="preserve">
+    <value>ビット深度</value>
+  </data>
+  <data name="BitRateTextBlock.Text" xml:space="preserve">
+    <value>ビットレート</value>
+  </data>
+  <data name="SampleRateTextBlock.Text" xml:space="preserve">
+    <value>サンプルレート</value>
+  </data>
+  <data name="LastFolderNameTextBlock.Text" xml:space="preserve">
+    <value>最後のディレクトリ</value>
+  </data>
+  <data name="PathTextBlock.Text" xml:space="preserve">
+    <value>パス</value>
+  </data>
+  <data name="Lyrics.Text" xml:space="preserve">
+    <value>歌詞：</value>
+  </data>
+  <data name="MusicDetailTitle" xml:space="preserve">
+    <value>音楽の詳細</value>
+  </data>
+  <data name="AlbumDetailTitle" xml:space="preserve">
+    <value>アルバムの詳細</value>
+  </data>
+  <data name="LyricsGetFailed" xml:space="preserve">
+    <value>歌詞が見つかりません、音楽をお楽しみください</value>
+  </data>
+  <data name="NoRecognizableLyrics" xml:space="preserve">
+    <value>認識できる歌詞がありません</value>
+  </data>
+  <data name="Display" xml:space="preserve">
+    <value>表示</value>
+  </data>
+  <data name="LastSong" xml:space="preserve">
+    <value>前の曲</value>
+  </data>
+  <data name="NextSong" xml:space="preserve">
+    <value>次の曲</value>
+  </data>
+  <data name="PlayNPause" xml:space="preserve">
+    <value>再生/一時停止</value>
+  </data>
+  <data name="Exit" xml:space="preserve">
+    <value>終了</value>
+  </data>
+  <data name="TrayIconInitialized" xml:space="preserve">
+    <value>トレイアイコンを初期化しました</value>
+  </data>
+  <data name="UnknownAlbum" xml:space="preserve">
+    <value>不明なアルバム</value>
+  </data>
+  <data name="UnknownArtist" xml:space="preserve">
+    <value>不明なアーティスト</value>
+  </data>
+  <data name="Error" xml:space="preserve">
+    <value>エラー</value>
+  </data>
+  <data name="DSDPlaybackFailed" xml:space="preserve">
+    <value>DSD再生に失敗しました</value>
+  </data>
+  <data name="SwitchingToSharedMode" xml:space="preserve">
+    <value>出力モードを切り替えてみてください</value>
+  </data>
+  <data name="FileDoNotExist" xml:space="preserve">
+    <value>ファイルが存在しません</value>
+  </data>
+  <data name="UpdatingLyricsFailed" xml:space="preserve">
+    <value>歌詞の更新に失敗しました</value>
+  </data>
+  <data name="NoMusicInUSBDevice" xml:space="preserve">
+    <value>USBデバイスに音楽ファイルがありません</value>
+  </data>
+  <data name="FailedObtainCover" xml:space="preserve">
+    <value>ジャケットの取得に失敗しました</value>
+  </data>
+  <data name="FailedObtainLyrics" xml:space="preserve">
+    <value>歌詞の取得に失敗しました</value>
+  </data>
+  <data name="LyricsSaveToDataBase.Content" xml:space="preserve">
+    <value>歌詞をデータベースに保存</value>
+  </data>
+  <data name="AppMainTitleIcon.ToolTipText" xml:space="preserve">
+    <value>Melody</value>
+  </data>
+  <data name="IconDisplay.Text" xml:space="preserve">
+    <value>表示</value>
+  </data>
+  <data name="IconLastSong.Text" xml:space="preserve">
+    <value>前の曲</value>
+  </data>
+  <data name="IconNextSong.Text" xml:space="preserve">
+    <value>次の曲</value>
+  </data>
+  <data name="IconPlayNPause.Text" xml:space="preserve">
+    <value>再生</value>
+  </data>
+  <data name="IconExit.Text" xml:space="preserve">
+    <value>終了</value>
+  </data>
+  <data name="PleaseDragFolder" xml:space="preserve">
+    <value>ファイルではなくフォルダをドラッグしてください</value>
+  </data>
+  <data name="Warning" xml:space="preserve">
+    <value>警告</value>
+  </data>
+  <data name="IconListLoop" xml:space="preserve">
+    <value>リストループ</value>
+  </data>
+  <data name="IconRandomLoop" xml:space="preserve">
+    <value>ランダムループ</value>
+  </data>
+  <data name="IconSinglePlayback" xml:space="preserve">
+    <value>シングル再生</value>
+  </data>
+  <data name="IconSingleTuneCirculation" xml:space="preserve">
+    <value>シングルサイクル</value>
+  </data>
+  <data name="IconSinglePlaybackValue.Text" xml:space="preserve">
+    <value>シングル再生</value>
+  </data>
+  <data name="IconRandomLoopValue.Text" xml:space="preserve">
+    <value>ランダムループ</value>
+  </data>
+  <data name="IconListLoopValue.Text" xml:space="preserve">
+    <value>リストループ</value>
+  </data>
+  <data name="IconSingleTuneCirculationValue.Text" xml:space="preserve">
+    <value>シングルサイクル</value>
+  </data>
+  <data name="IconSettings.Text" xml:space="preserve">
+    <value>設定</value>
+  </data>
+  <data name="IconPlay" xml:space="preserve">
+    <value>再生</value>
+  </data>
+  <data name="IconPause" xml:space="preserve">
+    <value>パウズ</value>
+  </data>
+  <data name="SettingDSDGain.Text" xml:space="preserve">
+    <value>DSDゲイン(+db)</value>
+  </data>
+  <data name="EqualizerDialogTitle.Text" xml:space="preserve">
+    <value>イコライザ (db)</value>
+  </data>
+  <data name="EqCustom.Content" xml:space="preserve">
+    <value>カスタム</value>
+  </data>
+  <data name="EqFlat.Content" xml:space="preserve">
+    <value>フラット</value>
+  </data>
+  <data name="EqRock.Content" xml:space="preserve">
+    <value>ロック</value>
+  </data>
+  <data name="EqPop.Content" xml:space="preserve">
+    <value>ポップ</value>
+  </data>
+  <data name="EqJazz.Content" xml:space="preserve">
+    <value>ジャズ</value>
+  </data>
+  <data name="EqClassical.Content" xml:space="preserve">
+    <value>クラシック</value>
+  </data>
+  <data name="EqElectronic.Content" xml:space="preserve">
+    <value>エレクトロニック</value>
+  </data>
+  <data name="EqVocal.Content" xml:space="preserve">
+    <value>ボーカル</value>
+  </data>
+  <data name="EqSavePresetToolTip" xml:space="preserve">
+    <value>選択したカスタムプリセットに変更を保存</value>
+  </data>
+  <data name="EqDeletePresetToolTip" xml:space="preserve">
+    <value>選択したカスタムプリセットを削除</value>
+  </data>
+  <data name="EqMoreOptionsToolTip" xml:space="preserve">
+    <value>インポート / エクスポート</value>
+  </data>
+  <data name="EqImportItem.Text" xml:space="preserve">
+    <value>プリセットをインポート</value>
+  </data>
+  <data name="EqExportItem.Text" xml:space="preserve">
+    <value>プリセットをエクスポート</value>
+  </data>
+  <data name="EqPresetNameTitle" xml:space="preserve">
+    <value>プリセット名を入力</value>
+  </data>
+  <data name="EqDeletePresetConfirm" xml:space="preserve">
+    <value>選択したカスタムプリセットを削除しますか？</value>
+  </data>
+  <data name="EqImportFailed" xml:space="preserve">
+    <value>インポート失敗：有効なイコライザープリセットファイルではありません</value>
+  </data>
+  <data name="EqExportFailed" xml:space="preserve">
+    <value>エクスポート失敗</value>
+  </data>
+  <data name="EqAddPresetToolTip" xml:space="preserve">
+    <value>プリセットを追加：現在のイコライザーを新しいカスタムプリセットとして保存</value>
+  </data>
+  <data name="EqOverwritePreset" xml:space="preserve">
+    <value>同名のプリセットが既に存在します。上書きしますか？</value>
+  </data>
+  <data name="EqPresetCustom" xml:space="preserve">
+    <value>カスタム</value>
+  </data>
+  <data name="EqPresetFlat" xml:space="preserve">
+    <value>フラット</value>
+  </data>
+  <data name="EqPresetRock" xml:space="preserve">
+    <value>ロック</value>
+  </data>
+  <data name="EqPresetPop" xml:space="preserve">
+    <value>ポップ</value>
+  </data>
+  <data name="EqPresetJazz" xml:space="preserve">
+    <value>ジャズ</value>
+  </data>
+  <data name="EqPresetClassical" xml:space="preserve">
+    <value>クラシック</value>
+  </data>
+  <data name="EqPresetElectronic" xml:space="preserve">
+    <value>エレクトロニック</value>
+  </data>
+  <data name="EqPresetVocal" xml:space="preserve">
+    <value>ボーカル</value>
+  </data>
+  <data name="EqDeleteAction" xml:space="preserve">
+    <value>削除</value>
+  </data>
+  <data name="CoverSize.Text" xml:space="preserve">
+    <value>表紙サムネイルサイズ</value>
+  </data>
+  <data name="CoverSizeToolTip" xml:space="preserve">
+    <value>0は元の寸法，推奨150～200</value>
+  </data>
+  <data name="IconVolume.Text" xml:space="preserve">
+    <value>音量</value>
+  </data>
+  <data name="AnimationSettings.Header" xml:space="preserve">
+    <value>アニメーション設定</value>
+  </data>
+  <data name="EntranceAnimationTime.Header" xml:space="preserve">
+    <value>アニメーション時間(ms)</value>
+  </data>
+  <data name="SlideAnimationTime.Header" xml:space="preserve">
+    <value>スライドアニメーション時間(ms)</value>
+  </data>
+  <data name="DrillInAnimationTime.Header" xml:space="preserve">
+    <value>アニメーション時間のドリル(ms)</value>
+  </data>
+  <data name="ProcessPriorityFunction.Header" xml:space="preserve">
+    <value>プロセス優先順位</value>
+  </data>
+  <data name="ProcessPriorityNormal.Content" xml:space="preserve">
+    <value>通常</value>
+  </data>
+  <data name="ProcessPriorityAboveNormal.Content" xml:space="preserve">
+    <value>ハイ</value>
+  </data>
+  <data name="InfoBarTitleConverter" xml:space="preserve">
+    <value>オーディオ変換</value>
+  </data>
+  <data name="InfoBarMessageConverter" xml:space="preserve">
+    <value>ターゲットフォーマットは元のフォーマットと同じです</value>
+  </data>
+  <data name="InfoBarMessageConverterFailed" xml:space="preserve">
+    <value>オーディオ変換に失敗しました。詳細はログを確認してください</value>
+  </data>
+  <data name="InfoBarMessageConverterFailedWithFile" xml:space="preserve">
+    <value>変換に失敗しました：{0}</value>
+  </data>
+  <data name="FlyoutConvertWav" xml:space="preserve">
+    <value>WAV</value>
+  </data>
+  <data name="FlyoutConvertMp3" xml:space="preserve">
+    <value>MP3</value>
+  </data>
+  <data name="FlyoutConvertFlac" xml:space="preserve">
+    <value>Flac</value>
+  </data>
+  <data name="FlyoutConvertOgg" xml:space="preserve">
+    <value>Ogg</value>
+  </data>
+  <data name="FlyoutConvertOpus" xml:space="preserve">
+    <value>Opus</value>
+  </data>
+  <data name="FlyoutConvertAac" xml:space="preserve">
+    <value>M4A (AAC)</value>
+  </data>
+  <data name="FlyoutConvertAlac" xml:space="preserve">
+    <value>M4A (ALAC)</value>
+  </data>
+  <data name="SendOriginalFormat" xml:space="preserve">
+    <value>元のフォーマットで送信</value>
+  </data>
+  <data name="NumberOfSongs" xml:space="preserve">
+    <value>曲</value>
+  </data>
+  <data name="PlayAll.Text" xml:space="preserve">
+    <value>すべて再生</value>
+  </data>
+  <data name="AddTo.Text" xml:space="preserve">
+    <value>追加</value>
+  </data>
+  <data name="Edit.Text" xml:space="preserve">
+    <value>編集</value>
+  </data>
+  <data name="NumberOfAlbums" xml:space="preserve">
+    <value>アルバム</value>
+  </data>
+  <data name="NumberOfArtists" xml:space="preserve">
+    <value>アーティスト</value>
+  </data>
+  <data name="Artist" xml:space="preserve">
+    <value>アーティスト</value>
+  </data>
+  <data name="Folder" xml:space="preserve">
+    <value>フォルダ</value>
+  </data>
+  <data name="Playlist" xml:space="preserve">
+    <value>プレイリスト</value>
+  </data>
+  <data name="SaveLyricsTextBox.Content" xml:space="preserve">
+    <value>歌詞lrcをローカルに保存する</value>
+  </data>
+  <data name="RemoveFolderTitle" xml:space="preserve">
+    <value>フォルダを削除しますか</value>
+  </data>
+  <data name="PlaybackSpectrum" xml:space="preserve">
+    <value>スペクトラムの重ね表示</value>
+  </data>
+  <data name="PlaybackSpectrumDescription" xml:space="preserve">
+    <value>シェーダー背景が有効な場合にのみ適用されます。</value>
+  </data>
+  <data name="PlaybackSpectrumColor" xml:space="preserve">
+    <value>色</value>
+  </data>
+  <data name="PlaybackSpectrumAdaptiveColor" xml:space="preserve">
+    <value>自動カラー</value>
+  </data>
+  <data name="PlaybackSpectrumAdaptiveGray" xml:space="preserve">
+    <value>自動グレースケール</value>
+  </data>
+  <data name="PlaybackSpectrumCustom" xml:space="preserve">
+    <value>カスタム</value>
+  </data>
+  <data name="PlaybackSpectrumOpacity" xml:space="preserve">
+    <value>不透明度（%）</value>
+  </data>
+  <data name="PlaybackSpectrumPosition" xml:space="preserve">
+    <value>位置</value>
+  </data>
+  <data name="PlaybackSpectrumTop" xml:space="preserve">
+    <value>上部</value>
+  </data>
+  <data name="PlaybackSpectrumBottom" xml:space="preserve">
+    <value>下部</value>
+  </data>
+  <data name="PlaybackSpectrumAroundArtwork" xml:space="preserve">
+    <value>アートワークの周囲</value>
+  </data>
+  <data name="PlaybackSpectrumStyle" xml:space="preserve">
+    <value>スタイル</value>
+  </data>
+  <data name="PlaybackSpectrumCurve" xml:space="preserve">
+    <value>曲線</value>
+  </data>
+  <data name="PlaybackSpectrumBars" xml:space="preserve">
+    <value>バー</value>
+  </data>
+  <data name="PlaybackSpectrumCount" xml:space="preserve">
+    <value>バンド数</value>
+  </data>
+  <data name="PlaybackSpectrumSensitivity" xml:space="preserve">
+    <value>感度（%）</value>
+  </data>
+  <data name="PlaybackSpectrumDelay" xml:space="preserve">
+    <value>遅延（ms）</value>
+  </data>
+  <data name="PlaybackSpectrumBreathing" xml:space="preserve">
+    <value>スペクトラムの伸縮（%）</value>
+  </data>
+  <data name="PlaybackSpectrumBreathingIntensity" xml:space="preserve">
+    <value>伸縮の強度（%）</value>
+  </data>
+  <data name="PlaybackSpectrumGlow" xml:space="preserve">
+    <value>グロー</value>
+  </data>
+  <data name="ShaderBackground.Text" xml:space="preserve">
+    <value>シェーダー背景</value>
+  </data>
+  <data name="BackgroundShader.Text" xml:space="preserve">
+    <value>背景シェーダー</value>
+  </data>
+  <data name="BackgroundShader_Fluid.Content" xml:space="preserve">
+    <value>流体</value>
+  </data>
+  <data name="BackgroundShader_PS3XMB.Content" xml:space="preserve">
+    <value>PS3 XMB</value>
+  </data>
+  <data name="BackgroundShader_GradientFlow.Content" xml:space="preserve">
+    <value>グラデーションフロー</value>
+  </data>
+  <data name="BackgroundShader_WavyBackground.Content" xml:space="preserve">
+    <value>ウェーブ背景</value>
+  </data>
+  <data name="BackgroundShader_ChromaticResonance.Content" xml:space="preserve">
+    <value>カラーバンド</value>
+  </data>
+  <data name="BackgroundShader_LiquidFlow.Content" xml:space="preserve">
+    <value>液体フロー</value>
+  </data>
+  <data name="BackgroundShader_RotatingMesh.Content" xml:space="preserve">
+    <value>回転メッシュ</value>
+  </data>
+  <data name="ReGetLyrics" xml:space="preserve">
+    <value>歌詞を再取得する</value>
+  </data>
+  <data name="SettingsAbout.Text" xml:space="preserve">
+    <value>について</value>
+  </data>
+  <data name="ThirdPartyComponents.Content" xml:space="preserve">
+    <value>サードパーティ製コンポーネント</value>
+  </data>
+  <data name="ThirdPartyComponentsText" xml:space="preserve">
+    <value>サードパーティ製コンポーネント</value>
+  </data>
+  <data name="FlyoutAddToCurrentPlayList" xml:space="preserve">
+    <value>現在のプレイリストに追加</value>
+  </data>
+  <data name="CoverCacheDescription" xml:space="preserve">
+    <value>アルバムジャケットオリジナル画像キャッシュ</value>
+  </data>
+  <data name="AppTitleHeader.Header" xml:space="preserve">
+    <value>Melody</value>
+  </data>
+  <data name="CoverLoadThreadCount.Header" xml:space="preserve">
+    <value>カバーロードスレッド数</value>
+  </data>
+  <data name="CoverLoadThreadCountDescription" xml:space="preserve">
+    <value>アルバムページのロードカバーのスレッド数，再起動アプリケーションの有効化</value>
+  </data>
+  <data name="FolderWatchEnabled.Text" xml:space="preserve">
+    <value>ライブラリフォルダの待ち受け</value>
+  </data>
+  <data name="DiskNumberBox.Text" xml:space="preserve">
+    <value>ディスク番号</value>
+  </data>
+  <data name="ReadLyricsFromFile.Content" xml:space="preserve">
+    <value>ファイルからメタ情報を再取得する</value>
+  </data>
+  <data name="saveConfirm.Text" xml:space="preserve">
+    <value>音楽ファイルにメタ情報を書き込むかどうかを確認</value>
+  </data>
+  <data name="IsCustomAppSize.Text" xml:space="preserve">
+    <value>カスタムウィンドウサイズを有効にするかどうか</value>
+  </data>
+  <data name="AppHeight.Text" xml:space="preserve">
+    <value>ウィンドウの高さ</value>
+  </data>
+  <data name="AppWidth.Text" xml:space="preserve">
+    <value>ウィンドウの幅</value>
+  </data>
+  <data name="CustomAppSizeDescription" xml:space="preserve">
+    <value>アスペクトは画面のdpiに応じて適応します</value>
+  </data>
+  <data name="CreateTime.Text" xml:space="preserve">
+    <value>作成時間</value>
+  </data>
+  <data name="SortOrderCreateTimeASC" xml:space="preserve">
+    <value>時間昇順の作成</value>
+  </data>
+  <data name="SortOrderCreateTimeDESC" xml:space="preserve">
+    <value>時間降順の作成</value>
+  </data>
+  <data name="SortOrderUpdateTimeASC" xml:space="preserve">
+    <value>日付昇順の変更</value>
+  </data>
+  <data name="SortOrderUpdateTimeDESC" xml:space="preserve">
+    <value>日付降順の変更</value>
+  </data>
+  <data name="SortOrderYearASC" xml:space="preserve">
+    <value>年昇順</value>
+  </data>
+  <data name="SortOrderYearDESC" xml:space="preserve">
+    <value>年降順</value>
+  </data>
+  <data name="UpdateTime.Text" xml:space="preserve">
+    <value>更新時間</value>
+  </data>
+  <data name="SaveToDataBase.Content" xml:space="preserve">
+    <value>Сохранить в базу данных</value>
+  </data>
+  <data name="ImportM3u8" xml:space="preserve">
+    <value>m3u8からプレイリストを読み込む</value>
+  </data>
+  <data name="ExportM3u8.Content" xml:space="preserve">
+    <value>m3u8としてエクスポート</value>
+  </data>
+  <data name="LogPath.Content" xml:space="preserve">
+    <value>ログディレクトリを開く</value>
+  </data>
+  <data name="LyricsFontFamily.Text" xml:space="preserve">
+    <value>歌詞フォント</value>
+  </data>
+  <data name="SettingIsGlobalFFmpegEnabled.Header" xml:space="preserve">
+    <value>グローバルFFmpeg復号</value>
+  </data>
+  <data name="TransparentTintStyle.Content" xml:space="preserve">
+    <value>透明</value>
+  </data>
+  <data name="CustomAcrylicStyle.Content" xml:space="preserve">
+    <value>カスタムアクリル</value>
+  </data>
+  <data name="CustomOpacity.Text" xml:space="preserve">
+    <value>不透明度</value>
+  </data>
+  <data name="IsUpdateBackDrop.Text" xml:space="preserve">
+    <value>ウィンドウがフォーカスを失ったときに背景更新を停止する</value>
+  </data>
+  <data name="LyricsAlignment.Text" xml:space="preserve">
+    <value>歌詞のアラインメント</value>
+  </data>
+  <data name="PlayingDetailAlignment.Text" xml:space="preserve">
+    <value>曲情報のアラインメント</value>
+  </data>
+  <data name="UseAlignmentInPortrait.Text" xml:space="preserve">
+    <value>縦画面でアラインメントを適用</value>
+  </data>
+  <data name="ForceLeftWhenOff" xml:space="preserve">
+    <value>オフのときは縦画面で左寄せに強制</value>
+  </data>
+  <data name="MusicInfoVisible.Text" xml:space="preserve">
+    <value>音声情報を表示</value>
+  </data>
+  <data name="Left.Content" xml:space="preserve">
+    <value>左</value>
+  </data>
+  <data name="Center.Content" xml:space="preserve">
+    <value>居中</value>
+  </data>
+  <data name="Right.Content" xml:space="preserve">
+    <value>右</value>
+  </data>
+  <data name="LyricsMargin.Text" xml:space="preserve">
+    <value>歌詞 マージン</value>
+  </data>
+  <data name="SpectrumVisualization.Header" xml:space="preserve">
+    <value>LightRhymes</value>
+  </data>
+  <data name="LyricsFontSize.Text" xml:space="preserve">
+    <value>歌詞のフォントサイズ</value>
+  </data>
+  <data name="AreUSureDeleteFromDisk" xml:space="preserve">
+    <value>音楽をディスクから削除してよろしいですか？</value>
+  </data>
+  <data name="AreUSureDeletePlayList" xml:space="preserve">
+    <value>このプレイリストを削除してもよろしいですか？</value>
+  </data>
+  <data name="SongListCoverEnable.Header" xml:space="preserve">
+    <value>歌曲リストカバー</value>
+  </data>
+  <data name="ListCoverEnable.Header" xml:space="preserve">
+    <value>リストの表紙</value>
+  </data>
+  <data name="ListCoverEnableTooltip" xml:space="preserve">
+    <value>リストの表紙表示を有効にします。パフォーマンスに問題がある場合は、適宜オフにしてください</value>
+  </data>
+  <data name="SongCollectionListCoverEnable.Header" xml:space="preserve">
+    <value>歌曲アンサンブルカバー</value>
+  </data>
+  <data name="FavouriteListCoverEnabled.Header" xml:space="preserve">
+    <value>お気に入りリストの表紙</value>
+  </data>
+  <data name="PlayListCoverEnabled.Header" xml:space="preserve">
+    <value>プレイリストの表紙</value>
+  </data>
+  <data name="ChangeMusicCoverCache.Content" xml:space="preserve">
+    <value>場所を変更</value>
+  </data>
+  <data name="FolderNumberOfSongs.Text" xml:space="preserve">
+    <value>曲</value>
+  </data>
+  <data name="AddFolderPageTitle.Text" xml:space="preserve">
+    <value>音楽フォルダー</value>
+  </data>
+  <data name="AddFolderPageWelcomeTitle.Text" xml:space="preserve">
+    <value>Melody へようこそ</value>
+  </data>
+  <data name="AddFolderPageWelcomeSubtitle.Text" xml:space="preserve">
+    <value>ローカルの音楽フォルダーを追加してライブラリを構築しましょう。一般的な音声フォーマットに対応し、歌詞とジャケットを自動で取得します。</value>
+  </data>
+  <data name="AddFolderPageDragHint.Text" xml:space="preserve">
+    <value>またはフォルダーをここにドラッグ</value>
+  </data>
+  <data name="AddFolderPageDropOverlayText.Text" xml:space="preserve">
+    <value>離してフォルダーを追加</value>
+  </data>
+  <data name="AddFolderPageFolderCountSuffix.Text" xml:space="preserve">
+    <value>フォルダー</value>
+  </data>
+  <data name="OpenFolderToolTip.Content" xml:space="preserve">
+    <value>フォルダーを開く</value>
+  </data>
+  <data name="RescanFolderToolTip.Content" xml:space="preserve">
+    <value>再スキャン</value>
+  </data>
+  <data name="RemoveFolderToolTip.Content" xml:space="preserve">
+    <value>フォルダーを削除</value>
+  </data>
+  <data name="CoverDiskCache.Text" xml:space="preserve">
+    <value>キャッシュの保存先</value>
+  </data>
+  <data name="OfficialWebSite.Content" xml:space="preserve">
+    <value>公式サイト</value>
+  </data>
+  <data name="AlbumSongs.Text" xml:space="preserve">
+    <value>曲</value>
+  </data>
+  <data name="ExportM3u8List.Text" xml:space="preserve">
+    <value>m3u8としてエクスポート</value>
+  </data>
+  <data name="DSD2PCMFreq.Text" xml:space="preserve">
+    <value>DSDtoPCM SampleRate</value>
+  </data>
+  <data name="DsdDopDescription" xml:space="preserve">
+    <value>このモードではイコライザーは無効です。DoP は Wasapi 排他、Native は ASIO でのみ有効で、ハードウェア音量のみ対応します。</value>
+  </data>
+  <data name="DefaultDevice" xml:space="preserve">
+    <value>デフォルトデバイス</value>
+  </data>
+  <data name="FlyoutConvertOggItem.Text" xml:space="preserve">
+    <value>Ogg</value>
+  </data>
+  <data name="FlyoutConvertOpusItem.Text" xml:space="preserve">
+    <value>Opus</value>
+  </data>
+  <data name="WasapiExclusivePushText" xml:space="preserve">
+    <value>Wasapi独占(プッシュ)</value>
+  </data>
+  <data name="WasapiExclusiveEventText" xml:space="preserve">
+    <value>Wasapi独占(イベント)</value>
+  </data>
+  <data name="WasapiSharedText" xml:space="preserve">
+    <value>Wasapi共有</value>
+  </data>
+  <data name="MainGitHub.Content" xml:space="preserve">
+    <value>Main Program GitHub</value>
+  </data>
+  <data name="PlayerGitHub.Content" xml:space="preserve">
+    <value>Audio program GitHub</value>
+  </data>
+  <data name="PlaybackTransitions" xml:space="preserve">
+    <value>再生時の曲間切り替え</value>
+  </data>
+  <data name="PlaybackTransitionsDescription" xml:space="preserve">
+    <value>対応するローカル PCM 曲の再生終了時に適用されます。固定とスマートは、再生中に「次の曲」を押したときもクロスフェードします。</value>
+  </data>
+  <data name="PlaybackTransitionMode" xml:space="preserve">
+    <value>曲間の切り替え方式</value>
+  </data>
+  <data name="PlaybackTransitionNormal" xml:space="preserve">
+    <value>通常</value>
+  </data>
+  <data name="PlaybackTransitionGapless" xml:space="preserve">
+    <value>標準ギャップレス</value>
+  </data>
+  <data name="PlaybackTransitionCrossfade" xml:space="preserve">
+    <value>固定クロスフェード</value>
+  </data>
+  <data name="PlaybackTransitionSmart" xml:space="preserve">
+    <value>スマート</value>
+  </data>
+  <data name="PlaybackTransitionDuration" xml:space="preserve">
+    <value>クロスフェード時間（ミリ秒）</value>
+  </data>
+  <data name="PlaybackTransitionSmartDescription" xml:space="preserve">
+    <value>曲の終わりまで再生した場合、アルバム内の連続する曲はギャップレスでつなぎます。クロスフェードは曲の長さと次の曲の冒頭の音量に応じて調整し、設定時間を上限とします。</value>
+  </data>
+  <data name="ManualPlaybackFades" xml:space="preserve">
+    <value>手動操作時のフェード</value>
+  </data>
+  <data name="ManualPlaybackFadesDescription" xml:space="preserve">
+    <value>再生や一時停止、クロスフェードを伴わない手動の曲切り替えに、300 ミリ秒のフェードを適用します。</value>
+  </data>
+  <data name="WFWLyricsEnabled.Header" xml:space="preserve">
+    <value>逐語歌詞効果</value>
+  </data>
+  <data name="LyricsBlurAmount.Text" xml:space="preserve">
+    <value>歌詞の曖昧さ</value>
+  </data>
+  <data name="CharFloatAmount.Text" xml:space="preserve">
+    <value>文字浮動量</value>
+  </data>
+  <data name="CharScaleAmount.Text" xml:space="preserve">
+    <value>文字スケール量</value>
+  </data>
+  <data name="GlowAmount.Text" xml:space="preserve">
+    <value>グロー効果強度</value>
+  </data>
+  <data name="LongSyllableThreshold.Text" xml:space="preserve">
+    <value>長音節閾値(ms)</value>
+  </data>
+  <data name="UnplayedOpacity.Text" xml:space="preserve">
+    <value>未再生歌詞透明度</value>
+  </data>
+  <data name="TranslatedOpacity.Text" xml:space="preserve">
+    <value>翻訳歌詞透明度</value>
+  </data>
+  <data name="PlayingLineTopOffset.Text" xml:space="preserve">
+    <value>現在行オフセット</value>
+  </data>
+  <data name="TargetFrameRate.Text" xml:space="preserve">
+    <value>歌詞リフレッシュレート</value>
+  </data>
+  <data name="WFWLyricsDescription" xml:space="preserve">
+    <value>効果のプレビュー、本当の逐語歌詞ではありません</value>
+  </data>
+  <data name="LrcTranslation.Text" xml:space="preserve">
+    <value>Lrc翻訳</value>
+  </data>
+  <data name="UseImageDominantTheme.Text" xml:space="preserve">
+    <value>アルバムジャケットテーマを使用する</value>
+  </data>
+  <data name="EnableLightWave.Text" xml:space="preserve">
+    <value>背景光波を有効にする</value>
+  </data>
+  <data name="PaletteAlgorithm.Text" xml:space="preserve">
+    <value>パレットアルゴリズム</value>
+  </data>
+  <data name="RebootToApply" xml:space="preserve">
+    <value>変更を適用するにはアプリを再起動してください。</value>
+  </data>
+  <data name="PlaybackTitleEffect.Text" xml:space="preserve">
+    <value>タイトルアニメーション</value>
+  </data>
+  <data name="TextDefaultEffect" xml:space="preserve">
+    <value>デフォルト(GPU 負荷が低い)</value>
+  </data>
+  <data name="TextFadeEffect" xml:space="preserve">
+    <value>フェード（GPU低負荷）</value>
+  </data>
+  <data name="TextWipeEffect" xml:space="preserve">
+    <value>ワイプ（GPU低負荷）</value>
+  </data>
+  <data name="TextBlurEffect" xml:space="preserve">
+    <value>ぼかし(GPU 負荷が高い)</value>
+  </data>
+  <data name="TextElasticEffect" xml:space="preserve">
+    <value>エラスティック(GPU 負荷が低い)</value>
+  </data>
+  <data name="TextMotionBlurEffect" xml:space="preserve">
+    <value>モーションブラー(GPU 負荷が高い)</value>
+  </data>
+  <data name="TextPivotEffect" xml:space="preserve">
+    <value>ピボット(GPU 負荷が高い)</value>
+  </data>
+  <data name="TextZoomEffect" xml:space="preserve">
+    <value>ズーム(GPU 負荷が低い)</value>
+  </data>
+  <data name="KrcTranslation.Text" xml:space="preserve">
+    <value>Krc 翻訳</value>
+  </data>
+  <data name="LyricsTimeOffset.Content" xml:space="preserve">
+    <value>歌詞タイムオフセット</value>
+  </data>
+  <data name="LyricsTimeOffsetTag.Text" xml:space="preserve">
+    <value>歌詞タイムオフセット</value>
+  </data>
+  <data name="WordLyricsEffects.Text" xml:space="preserve">
+    <value>歌詞の単語ごとのエフェクト</value>
+  </data>
+  <data name="EnableCustomLyricsColor.Text" xml:space="preserve">
+    <value>Custom Lyrics Color</value>
+  </data>
+  <data name="SettingsContent.Content" xml:space="preserve">
+    <value>設定</value>
+  </data>
+  <data name="FogEffect.Text" xml:space="preserve">
+    <value>霧効果</value>
+  </data>
+  <data name="SnowEffect.Text" xml:space="preserve">
+    <value>雪効果</value>
+  </data>
+  <data name="RaindropEffect.Text" xml:space="preserve">
+    <value>雨粒効果</value>
+  </data>
+  <data name="ShaderBackgroundExpander.Text" xml:space="preserve">
+    <value>シェーダー背景</value>
+  </data>
+  <data name="ShortcutTextBoxPlaceholder" xml:space="preserve">
+    <value>クリックしてショートカットを記録</value>
+  </data>
+  <data name="ShortcutTextBoxClearToolTip.Content" xml:space="preserve">
+    <value>ショートカットをクリア</value>
+  </data>
+  <data name="ShortcutTextBoxCheckToolTip.Content" xml:space="preserve">
+    <value>ショートカット登録を確認</value>
+  </data>
+  <data name="SettingsPageShortcuts.Text" xml:space="preserve">
+    <value>ショートカット</value>
+  </data>
+  <data name="SettingsPagePlayPauseShortcut.Text" xml:space="preserve">
+    <value>再生 / 一時停止</value>
+  </data>
+  <data name="SettingsPageNextSongShortcut.Text" xml:space="preserve">
+    <value>次の曲</value>
+  </data>
+  <data name="SettingsPagePreviousSongShortcut.Text" xml:space="preserve">
+    <value>前の曲</value>
+  </data>
+  <data name="ShortcutCheckTitle" xml:space="preserve">
+    <value>確認</value>
+  </data>
+  <data name="ShortcutCheckNoKey" xml:space="preserve">
+    <value>ショートカットが設定されていません。</value>
+  </data>
+  <data name="ShortcutCheckRegistered" xml:space="preserve">
+    <value>ショートカットは登録されています。</value>
+  </data>
+  <data name="ShortcutCheckConflict" xml:space="preserve">
+    <value>ショートカット登録が他のアプリと競合する可能性があります。</value>
+  </data>
+  <data name="SettingsPageVolumeUpShortcut.Text" xml:space="preserve">
+    <value>音量アップ</value>
+  </data>
+  <data name="SettingsPageVolumeDownShortcut.Text" xml:space="preserve">
+    <value>音量ダウン</value>
+  </data>
+  <data name="SettingsPageTogglePlayingDetailShortcut.Text" xml:space="preserve">
+    <value>再生詳細の切り替え</value>
+  </data>
+  <data name="SettingsPageBackShortcut.Text" xml:space="preserve">
+    <value>戻る</value>
+  </data>
+  <data name="SettingsPageShowWindowShortcut.Text" xml:space="preserve">
+    <value>表示 / 非表示</value>
+  </data>
+  <data name="SettingsPageToggleFullScreenShortcut.Text" xml:space="preserve">
+    <value>フルスクリーン切替</value>
+  </data>
+  <data name="SettingsPageToggleDesktopLyricsShortcut.Text" xml:space="preserve">
+    <value>デスクトップ歌詞の表示 / 非表示</value>
+  </data>
+  <data name="SettingsPageToggleDesktopLyricsLockShortcut.Text" xml:space="preserve">
+    <value>デスクトップ歌詞のロック / 解除</value>
+  </data>
+  <data name="SettingsPageToggleDesktopLyricsKaraokeShortcut.Text" xml:space="preserve">
+    <value>デスクトップ歌詞のカラオケ表示の有効 / 無効</value>
+  </data>
+  <data name="SettingsPageResetDesktopLyricsShortcut.Text" xml:space="preserve">
+    <value>デスクトップ歌詞ウィンドウをリセット</value>
+  </data>
+<data name="SettingsPageEnableGlobalHotKey.Text" xml:space="preserve">
+    <value>\u30B0\u30ED\u30FC\u30D0\u30EB\u30B7\u30E7\u30FC\u30C8\u30AB\u30C3\u30C8</value>
+  </data>
+<data name="SettingsPageEnableGlobalHotKeyDescription.Text" xml:space="preserve">
+    <value>登録されたグローバルショートカットが他のプログラムと競合する可能性があります。</value>
+  </data>
+  <data name="GlobalHotKeyConflictTitleFormat" xml:space="preserve">
+    <value>グローバルショートカットが使用中: {0}</value>
+  </data>
+  <data name="GlobalHotKeyConflictPlayPause" xml:space="preserve">
+    <value>再生 / 一時停止</value>
+  </data>
+  <data name="GlobalHotKeyConflictNextSong" xml:space="preserve">
+    <value>次の曲</value>
+  </data>
+  <data name="GlobalHotKeyConflictPreviousSong" xml:space="preserve">
+    <value>前の曲</value>
+  </data>
+  <data name="GlobalHotKeyConflictVolumeUp" xml:space="preserve">
+    <value>音量アップ</value>
+  </data>
+  <data name="GlobalHotKeyConflictVolumeDown" xml:space="preserve">
+    <value>音量ダウン</value>
+  </data>
+  <data name="GlobalHotKeyConflictTogglePlayingDetail" xml:space="preserve">
+    <value>再生詳細の切り替え</value>
+  </data>
+  <data name="GlobalHotKeyConflictBack" xml:space="preserve">
+    <value>戻る</value>
+  </data>
+  <data name="GlobalHotKeyConflictShowWindow" xml:space="preserve">
+    <value>表示 / 非表示</value>
+  </data>
+<data name="GlobalHotKeyConflictToggleFullScreen" xml:space="preserve">
+    <value>フルスクリーン切替</value>
+  </data>
+<data name="GlobalHotKeyConflictToggleDesktopLyrics" xml:space="preserve">
+  <value>デスクトップ歌詞の表示 / 非表示</value>
+</data>
+<data name="GlobalHotKeyConflictToggleDesktopLyricsLock" xml:space="preserve">
+  <value>デスクトップ歌詞のロック / 解除</value>
+</data>
+<data name="GlobalHotKeyConflictToggleDesktopLyricsKaraoke" xml:space="preserve">
+  <value>デスクトップ歌詞のカラオケ表示の有効 / 無効</value>
+</data>
+<data name="GlobalHotKeyConflictResetDesktopLyrics" xml:space="preserve">
+  <value>デスクトップ歌詞ウィンドウをリセット</value>
+</data>
+  <data name="Advanced.Text" xml:space="preserve">
+    <value>詳細設定</value>
+  </data>
+  <data name="ArtistSplitSymbols.Text" xml:space="preserve">
+    <value>アーティスト区切り記号</value>
+  </data>
+  <data name="ArtistSplitSymbolsDescription.Text" xml:space="preserve">
+    <value>アーティスト欄内の複数アーティストを分割する記号（カンマ区切り）。例：", ; / 、 &amp; feat. :"。変更後すぐに反映されます。</value>
+  </data>
+  <data name="SelectArtist" xml:space="preserve">
+    <value>アーティストを選択</value>
+  </data>
+  <data name="WindowBoundsDescription.Text" xml:space="preserve">
+    <value>メインウィンドウの位置</value>
+  </data>
+  <data name="WindowBoundsHint.Text" xml:space="preserve">
+    <value>アプリ終了時にウィンドウの位置とサイズが自動保存され、次回起動時に復元されます。ウィンドウが画面外の場合はリセットをクリックしてください。</value>
+  </data>
+  <data name="ResetWindowBounds.Content" xml:space="preserve">
+    <value>ウィンドウ位置をリセット</value>
+  </data>
+  <data name="UpdateGuide.Text" xml:space="preserve">
+    <value>ユーザーガイド</value>
+  </data>
+  <data name="GuideLink.Content" xml:space="preserve">
+    <value>ユーザーガイドを見る</value>
+  </data>
+  <data name="UpdateFaq.Text" xml:space="preserve">
+    <value>よくある質問</value>
+  </data>
+  <data name="FaqLink.Content" xml:space="preserve">
+    <value>FAQを見る</value>
+  </data>
+  <data name="ScrollEasingType.Text" xml:space="preserve">
+    <value>スクロールイージング曲線</value>
+  </data>
+  <data name="EasingTypeDescription" xml:space="preserve">
+    <value>歌詞行間のスクロールアニメーション曲線の形状</value>
+  </data>
+  <data name="ScrollEasingMode.Text" xml:space="preserve">
+    <value>スクロールイージング方向</value>
+  </data>
+  <data name="EaseModeDescription" xml:space="preserve">
+    <value>開始時、終了時、または両方にイージングを適用するか</value>
+  </data>
+  <data name="EasingTypeLinear.Content" xml:space="preserve">
+    <value>Linear</value>
+  </data>
+  <data name="EasingTypeSmoothStep.Content" xml:space="preserve">
+    <value>SmoothStep</value>
+  </data>
+  <data name="EasingTypeSine.Content" xml:space="preserve">
+    <value>Sine</value>
+  </data>
+  <data name="EasingTypeQuad.Content" xml:space="preserve">
+    <value>Quad</value>
+  </data>
+  <data name="EasingTypeCubic.Content" xml:space="preserve">
+    <value>Cubic</value>
+  </data>
+  <data name="EasingTypeQuart.Content" xml:space="preserve">
+    <value>Quart</value>
+  </data>
+  <data name="EasingTypeQuint.Content" xml:space="preserve">
+    <value>Quint</value>
+  </data>
+  <data name="EasingTypeExpo.Content" xml:space="preserve">
+    <value>Expo</value>
+  </data>
+  <data name="EasingTypeCircle.Content" xml:space="preserve">
+    <value>Circle</value>
+  </data>
+  <data name="EasingTypeBack.Content" xml:space="preserve">
+    <value>Back</value>
+  </data>
+  <data name="EasingTypeElastic.Content" xml:space="preserve">
+    <value>Elastic</value>
+  </data>
+  <data name="EasingTypeBounce.Content" xml:space="preserve">
+    <value>Bounce</value>
+  </data>
+  <data name="EaseModeIn.Content" xml:space="preserve">
+    <value>In</value>
+  </data>
+  <data name="EaseModeOut.Content" xml:space="preserve">
+    <value>Out</value>
+  </data>
+  <data name="EaseModeInOut.Content" xml:space="preserve">
+    <value>InOut</value>
+  </data>
+  <data name="EaseModeContinuous.Content" xml:space="preserve">
+    <value>Continuous</value>
+  </data>
+  <data name="IconDesktopLyrics.Text" xml:space="preserve">
+    <value>デスクトップ歌詞</value>
+  </data>
+  <data name="DesktopLyricsModeMenu.Text" xml:space="preserve">
+    <value>デスクトップ歌詞モード</value>
+  </data>
+  <data name="DesktopLyricsModeFloating" xml:space="preserve">
+    <value>フローティングウィンドウ</value>
+  </data>
+  <data name="DesktopLyricsModeTaskbar" xml:space="preserve">
+    <value>タスクバー</value>
+  </data>
+  <data name="DesktopLyricsPreviousButtonTooltip" xml:space="preserve">
+    <value>前の曲</value>
+  </data>
+  <data name="DesktopLyricsPlayPauseButtonTooltip" xml:space="preserve">
+    <value>再生または一時停止</value>
+  </data>
+  <data name="DesktopLyricsNextButtonTooltip" xml:space="preserve">
+    <value>次の曲</value>
+  </data>
+  <data name="IconLockDesktopLyrics" xml:space="preserve">
+    <value>デスクトップ歌詞をロック</value>
+  </data>
+  <data name="IconUnlockDesktopLyrics" xml:space="preserve">
+    <value>デスクトップ歌詞のロック解除</value>
+  </data>
+  <data name="IconShowDesktopLyrics" xml:space="preserve">
+    <value>デスクトップ歌詞を表示</value>
+  </data>
+  <data name="IconHideDesktopLyrics" xml:space="preserve">
+    <value>デスクトップ歌詞を非表示</value>
+  </data>
+  <data name="IconEnableDesktopLyricsKaraoke" xml:space="preserve">
+    <value>デスクトップ歌詞カラオケを有効にする</value>
+  </data>
+  <data name="IconDisableDesktopLyricsKaraoke" xml:space="preserve">
+    <value>デスクトップ歌詞カラオケを無効にする</value>
+  </data>
+  <data name="IconResetDesktopLyrics.Text" xml:space="preserve">
+    <value>デスクトップ歌詞ウィンドウをリセット</value>
+  </data>
+  <data name="DesktopLyricsFontSize.Text" xml:space="preserve">
+    <value>デスクトップ歌詞フォントサイズ</value>
+  </data>
+  <data name="DesktopLyricsTaskbarLyricsWidth.Header" xml:space="preserve">
+    <value>タスクバー歌詞の幅</value>
+  </data>
+  <data name="DesktopLyricsTaskbarLyricsWidth.Description" xml:space="preserve">
+    <value>メディア操作ボタンの横に確保する歌詞領域の幅（ピクセル）。</value>
+  </data>
+  <data name="DesktopLyricsFontFamily.Text" xml:space="preserve">
+    <value>デスクトップ歌詞フォント</value>
+  </data>
+  <data name="DesktopLyricsColor.Text" xml:space="preserve">
+    <value>デスクトップ歌詞の色</value>
+  </data>
+  <data name="DesktopLyricsCustomColor.Text" xml:space="preserve">
+    <value>カスタム色で上書き</value>
+  </data>
+  <data name="DesktopLyricsTranslation.Text" xml:space="preserve">
+    <value>デスクトップ歌詞の翻訳</value>
+  </data>
+  <data name="DesktopLyricsPronunciation.Text" xml:space="preserve">
+    <value>デスクトップ歌詞に発音を表示</value>
+  </data>
+  <data name="DesktopLyricsKaraoke.Text" xml:space="preserve">
+    <value>デスクトップ歌詞のカラオケエフェクト</value>
+  </data>
+  <data name="DesktopLyricsGlow.Text" xml:space="preserve">
+    <value>デスクトップ歌詞のグロー</value>
+  </data>
+  <data name="DesktopLyricsCharFloat.Text" xml:space="preserve">
+    <value>デスクトップ歌詞の文字フロート</value>
+  </data>
+  <data name="DesktopLyricsCharScale.Text" xml:space="preserve">
+    <value>デスクトップ歌詞の文字スケール</value>
+  </data>
+  <data name="DesktopLyricsLongSyllableThreshold.Text" xml:space="preserve">
+    <value>デスクトップ歌詞の長い音節のしきい値(ms)</value>
+  </data>
+  <data name="DesktopLyricsGlowAmount.Text" xml:space="preserve">
+    <value>デスクトップ歌詞のグロー量</value>
+  </data>
+  <data name="DesktopLyricsCharFloatAmount.Text" xml:space="preserve">
+    <value>デスクトップ歌詞の文字フロート量</value>
+  </data>
+  <data name="DesktopLyricsCharScaleAmount.Text" xml:space="preserve">
+    <value>デスクトップ歌詞の文字スケール量</value>
+  </data>
+  <data name="DesktopLyricsShadowAmount.Text" xml:space="preserve">
+    <value>デスクトップ歌詞の影の量</value>
+  </data>
+  <data name="DesktopLyricsFontWeight.Text" xml:space="preserve">
+    <value>デスクトップ歌詞フォントの太さ</value>
+  </data>
+  <data name="DesktopLyricsWeightNormal.Content" xml:space="preserve">
+    <value>標準</value>
+  </data>
+  <data name="DesktopLyricsWeightMedium.Content" xml:space="preserve">
+    <value>中太</value>
+  </data>
+  <data name="DesktopLyricsWeightSemiBold.Content" xml:space="preserve">
+    <value>準太字</value>
+  </data>
+  <data name="DesktopLyricsWeightBold.Content" xml:space="preserve">
+    <value>太字</value>
+  </data>
+  <data name="LyricsFontWeight.Text" xml:space="preserve">
+    <value>歌詞フォントの太さ</value>
+  </data>
+  <data name="RtssWarningTitle" xml:space="preserve">
+    <value>注入型ソフトウェア（FPS 計測 / システムカスタマイズ）とは互換性がありません</value>
+  </data>
+  <data name="RtssWarningBody" xml:space="preserve">
+    <value>「デスクトップ歌詞」とシェーダ背景を同時に有効にすると、RTSS / MSI Afterburner などの DXGI フックと衝突してクラッシュする可能性があります。Windhawk / StartAllBack などの注入型システムカスタマイズ（美化）ソフトも同様です。これらを終了するか、フック / 注入の除外リストに本プレイヤーを追加してください。</value>
+  </data>
+  <data name="SettingsSectionAudio.Text" xml:space="preserve">
+    <value>オーディオ</value>
+  </data>
+  <data name="SettingsSectionGeneral.Text" xml:space="preserve">
+    <value>全般</value>
+  </data>
+  <data name="SettingsSectionShortcuts.Text" xml:space="preserve">
+    <value>ショートカット</value>
+  </data>
+  <data name="SettingsSectionCoverBackground.Text" xml:space="preserve">
+    <value>カバーと背景</value>
+  </data>
+  <data name="SettingsSectionLyrics.Text" xml:space="preserve">
+    <value>歌詞</value>
+  </data>
+  <data name="SettingsSectionAppearance.Text" xml:space="preserve">
+    <value>外観</value>
+  </data>
+  <data name="SettingsSectionAbout.Text" xml:space="preserve">
+    <value>このアプリ</value>
+  </data>
+  <data name="AboutAppTitle.Text" xml:space="preserve">
+    <value>Melody</value>
+  </data>
+  <data name="AboutSlogan.Text" xml:space="preserve">
+    <value>モダンなリスニングのためのローカル音楽プレーヤー</value>
+  </data>
+  <data name="AboutSloganSub.Text" xml:space="preserve">
+    <value>没入感のあるUI · 高音質 · 高度なカスタマイズ</value>
+  </data>
+  <data name="AboutCacheExpander.Header" xml:space="preserve">
+    <value>キャッシュ</value>
+  </data>
+  <data name="AboutCacheExpander.Description" xml:space="preserve">
+    <value>カバーと WebDAV の共通キャッシュ保存先</value>
+  </data>
+  <data name="OpenCacheFolderButton.Content" xml:space="preserve">
+    <value>キャッシュフォルダーを開く</value>
+  </data>
+  <data name="AboutLogCard.Header" xml:space="preserve">
+    <value>ログ</value>
+  </data>
+  <data name="AboutLogCard.Description" xml:space="preserve">
+    <value>アプリの動作ログの保存場所。問題の調査に使用します</value>
+  </data>
+  <data name="OpenLogFolderButton.Content" xml:space="preserve">
+    <value>ログフォルダーを開く</value>
+  </data>
+  <data name="AboutSettingsCard.Header" xml:space="preserve">
+    <value>設定ファイル</value>
+  </data>
+  <data name="AboutSettingsCard.Description" xml:space="preserve">
+    <value>アプリの設定と状態データ（Settings.json など）が保存されるフォルダー</value>
+  </data>
+  <data name="OpenSettingsFolderButton.Content" xml:space="preserve">
+    <value>設定フォルダーを開く</value>
+  </data>
+  <data name="AboutDisclaimerHeader.Text" xml:space="preserve">
+    <value>免責事項</value>
+  </data>
+  <data name="ClearCoverCacheButton.Content" xml:space="preserve">
+    <value>カバーキャッシュを削除</value>
+  </data>
+  <data name="AreUSureClearCoverCache" xml:space="preserve">
+    <value>カバーキャッシュをクリアしますか？</value>
+  </data>
+  <data name="EqQDescription" xml:space="preserve">
+    <value>Q が大きいほど帯域が狭く、小さいほど広くなります。範囲: 0.1～20、既定値: 1。</value>
+  </data>
+  <data name="SettingsSectionDsp.Text" xml:space="preserve">
+    <value>音響効果</value>
+  </data>
+  <data name="DspSection.Text" xml:space="preserve">
+    <value>音響効果（DSP）</value>
+  </data>
+  <data name="DspIntro.Text" xml:space="preserve">
+    <value>効果は PCM にのみ適用されます。DoP / Native DSD では設定を保持してすべての効果をバイパスします。</value>
+  </data>
+  <data name="DspEqualizer" xml:space="preserve">
+    <value>イコライザー</value>
+  </data>
+  <data name="DspEqualizerDescription" xml:space="preserve">
+    <value>10 バンド EQ とプリセットを調整します。</value>
+  </data>
+  <data name="DspOpenEqualizer.Content" xml:space="preserve">
+    <value>イコライザーを開く</value>
+  </data>
+  <data name="DspNormalize" xml:space="preserve">
+    <value>ラウドネス正規化</value>
+  </data>
+  <data name="DspNormalizeDescription" xml:space="preserve">
+    <value>再生中の曲をバックグラウンドで解析し、固定ゲインを滑らかに適用して結果をキャッシュします。</value>
+  </data>
+  <data name="DspTarget" xml:space="preserve">
+    <value>目標ラウドネス（LUFS）</value>
+  </data>
+  <data name="DspTargetDescription" xml:space="preserve">
+    <value>既定値は −12。ピークの余裕が不足する場合は増幅を抑え、ダイナミクスを維持します。</value>
+  </data>
+  <data name="DspHeadroom" xml:space="preserve">
+    <value>Preamp gain (dB)</value>
+  </data>
+  <data name="DspHeadroomDescription" xml:space="preserve">
+    <value>Shared by EQ and convolution. Auto targets a −1 dB response peak, with up to +24 dB boost; this is not loudness normalization or a limiter.</value>
+  </data>
+  <data name="DspChannels.Text" xml:space="preserve">
+    <value>チャンネルとヘッドホン</value>
+  </data>
+  <data name="DspBalance" xml:space="preserve">
+    <value>左右バランス</value>
+  </data>
+  <data name="DspBalanceDescription" xml:space="preserve">
+    <value>−100：左、0：中央、100：右。</value>
+  </data>
+  <data name="DspSwap" xml:space="preserve">
+    <value>左右チャンネルを交換</value>
+  </data>
+  <data name="DspMono" xml:space="preserve">
+    <value>モノラルに合成</value>
+  </data>
+  <data name="DspCrossfeed" xml:space="preserve">
+    <value>ヘッドホン・クロスフィード</value>
+  </data>
+  <data name="DspCrossfeedDescription" xml:space="preserve">
+    <value>低域を反対側のチャンネルに少量混ぜ、極端な左右分離を和らげます。</value>
+  </data>
+  <data name="DspCrossfeedOff.Content" xml:space="preserve">
+    <value>オフ</value>
+  </data>
+  <data name="DspCrossfeedLight.Content" xml:space="preserve">
+    <value>弱</value>
+  </data>
+  <data name="DspCrossfeedMedium.Content" xml:space="preserve">
+    <value>中</value>
+  </data>
+  <data name="DspWidth" xml:space="preserve">
+    <value>ステレオ幅（%）</value>
+  </data>
+  <data name="DspWidthDescription" xml:space="preserve">
+    <value>100 は元の幅、0 はモノラル。幅を広げるときはピークの余裕を確保するため減衰します。</value>
+  </data>
+  <data name="DspReset.Content" xml:space="preserve">
+    <value>このページの効果をリセット</value>
+  </data>
+  <data name="DspBitstreamBypass" xml:space="preserve">
+    <value>DoP / Native DSD 再生中：すべての DSP をバイパスしています。設定は保持され、PCM に戻ると復元されます。</value>
+  </data>
+  <data name="DspStateUnavailable" xml:space="preserve">
+    <value>再生状態を確認中です。音響効果の操作は一時的に無効です。</value>
+  </data>
+  <data name="DspStereoOnly" xml:space="preserve">
+    <value>この構成ではステレオ効果をバイパスします。対応するマルチチャンネル畳み込みとラウドネス解析は使用できます。</value>
+  </data>
+  <data name="DspAnalyzing" xml:space="preserve">
+    <value>曲を解析中です。完了までは控えめに減衰して再生し、測定したゲインへ滑らかに移行して保存します。</value>
+  </data>
+  <data name="DspApplied" xml:space="preserve">
+    <value>統合ラウドネス {0:F1} LUFS · 固定ゲイン {1:+0.0;-0.0;0.0} dB</value>
+  </data>
+  <data name="DspPeakLimited" xml:space="preserve">
+    <value>統合 {0:F1} LUFS · ゲイン {1:+0.0;-0.0;0.0} dB。ピークの余裕またはゲイン上限により増幅を抑え、ダイナミクスを維持します。</value>
+  </data>
+  <data name="DspAnalysisUnavailable" xml:space="preserve">
+    <value>解析できません（マルチチャンネル、無音、短すぎる音声など）。控えめな減衰を維持します。</value>
+  </data>
+  <data name="DspAnalysisFailed" xml:space="preserve">
+    <value>解析に失敗しました。控えめな減衰を維持します。再度有効にすると再試行します。</value>
+  </data>
+  <data name="DspAnalysisOff" xml:space="preserve">
+    <value>正規化がオフ、または PCM の曲が開かれていません。</value>
+  </data>
+  <data name="DspMaster" xml:space="preserve">
+    <value>DSP を有効にする</value>
+  </data>
+  <data name="DspMasterOn" xml:space="preserve">
+    <value>オン</value>
+  </data>
+  <data name="DspMasterOff" xml:space="preserve">
+    <value>オフ</value>
+  </data>
+  <data name="DspMasterDescription" xml:space="preserve">
+    <value>速度変更、ダイナミクス、その他の PCM 音声効果をバイパスし、設定を保持します。ギャップレス再生は個別に制御します。</value>
+  </data>
+  <data name="DspMasterBypass" xml:space="preserve">
+    <value>DSP はオフです。すべての効果をバイパスし、設定を保持しています。「設定 → 音響効果」で有効にできます。</value>
+  </data>
+  <data name="DspConvolutionSection.Text" xml:space="preserve"><value>Convolution correction</value></data>
+  <data name="DspConvolution" xml:space="preserve"><value>Enable convolution correction</value></data>
+  <data name="DspConvolutionToggle.AutomationProperties.Name" xml:space="preserve"><value>Enable convolution correction</value></data>
+  <data name="DspIrDescription.Text" xml:space="preserve"><value>WAV IR は 1～8 チャンネルに対応します。モノラルは全出力に適用し、それ以外は出力チャンネル数と一致させます。再サンプリング後も最大 2 秒、各チャンネル 262144 タップ、出力全体 1048576 タップ。DSD はバイパスします。</value></data>
+  <data name="DspIrFile" xml:space="preserve"><value>Impulse response file</value></data>
+  <data name="DspIrImport.Content" xml:space="preserve"><value>Import WAV…</value></data>
+  <data name="DspIrClear.Content" xml:space="preserve"><value>Remove</value></data>
+  <data name="DspIrEmpty" xml:space="preserve"><value>No IR imported</value></data>
+  <data name="DspIrTrim" xml:space="preserve"><value>Correction gain (dB)</value></data>
+  <data name="DspIrTrimInput.AutomationProperties.Name" xml:space="preserve"><value>Convolution correction gain in decibels</value></data>
+  <data name="DspIrTrimDescription" xml:space="preserve"><value>Defaults to −6 dB to reserve peak headroom. Reduce the gain further if distortion occurs.</value></data>
+  <data name="DspIrBypass" xml:space="preserve"><value>Convolution is bypassed. The imported file and settings are retained.</value></data>
+  <data name="DspIrLoading" xml:space="preserve"><value>Loading and preparing the impulse response…</value></data>
+  <data name="DspIrActive" xml:space="preserve"><value>Convolution correction is active.</value></data>
+  <data name="DspIrFailed" xml:space="preserve"><value>IR を使用できません。ファイル、チャンネル数、時間またはタップ数の上限を確認して再読み込みしてください。</value></data>
+  <data name="DspIrUnsupported" xml:space="preserve"><value>畳み込みは 1～8 PCM チャンネルに対応。IR はモノラルか出力と同じチャンネル数が必要です。</value></data>
+  <data name="DspIrOff" xml:space="preserve"><value>Convolution is inactive. Import an IR and enable correction to apply it during PCM playback.</value></data>
+  <data name="DspIrImportError" xml:space="preserve"><value>チャンネル数、時間、タップ数の上限を満たす有効な WAV IR を選択してください。</value></data>
+  <data name="ResponseTitle.Text" xml:space="preserve"><value>Combined frequency response</value></data>
+  <data name="ResponsePlotName" xml:space="preserve"><value>EQ and convolution frequency response. Frequency in Hz, gain in dB.</value></data>
+  <data name="ResponseLeft.Content" xml:space="preserve"><value>Left</value></data>
+  <data name="ResponseRight.Content" xml:space="preserve"><value>Right</value></data>
+  <data name="ResponseCombinedLegend.Text" xml:space="preserve"><value>━ Combined</value></data>
+  <data name="ResponseEqLegend.Text" xml:space="preserve"><value>┄ EQ</value></data>
+  <data name="ResponseFirLegend.Text" xml:space="preserve"><value>┈ Convolution</value></data>
+  <data name="ResponsePreparing" xml:space="preserve"><value>Calculating the filter response…</value></data>
+  <data name="ResponseReady" xml:space="preserve"><value>Output {0:0.##} kHz · Gain compensation {1:+0.0;-0.0;0.0} dB · Steady-state response</value></data>
+  <data name="ResponseBypass" xml:space="preserve"><value>Bypassed or inactive; preview at {0:0.##} kHz. Gain compensation {1:+0.0;-0.0;0.0} dB.</value></data>
+  <data name="ResponseScope.Text" xml:space="preserve"><value>Combined = EQ + convolution + shared preamp. Auto compensation uses their combined peak. Excludes loudness normalization, channel mixing and master volume. The gain axis scales with the response.</value></data>
+  <data name="ResponseFailed" xml:space="preserve"><value>Cannot calculate this IR response. The file may be unavailable or exceed the length limit after resampling. No stale response is shown.</value></data>
+  <data name="CurveEditorTitle" xml:space="preserve"><value>Draw correction curve</value></data>
+  <data name="CurveIntro.Text" xml:space="preserve"><value>変更は自動的に適用されます。グローバルモードでは自動保存され、デバイスモードでは「関連付け / 関連付けを更新」で補正を保存します。出力を切り替えると保存済みの補正に戻ります。周波数ゲインから最小位相 FIR を生成でき、WAV は不要です。ヘッドホンや部屋の自動測定は行いません。</value></data>
+  <data name="CurveNodeHint.Text" xml:space="preserve"><value>The dotted line with nodes is the requested curve; Convolution shows the realized FIR including gain. Drag nodes or use the numeric fields below.</value></data>
+  <data name="CurveNodePicker.Header" xml:space="preserve"><value>Control point</value></data>
+  <data name="CurveFrequency.Header" xml:space="preserve"><value>Frequency (Hz)</value></data>
+  <data name="CurveGain.Header" xml:space="preserve"><value>Gain (dB)</value></data>
+  <data name="CurveAdd.Content" xml:space="preserve"><value>Add point</value></data>
+  <data name="CurveRemove.Content" xml:space="preserve"><value>Remove point</value></data>
+  <data name="CurveFlat.Content" xml:space="preserve"><value>Flatten</value></data>
+  <data name="CurveAutoHeadroom.Content" xml:space="preserve"><value>Automatic gain/attenuation (EQ + convolution, 1 dB margin)</value></data>
+  <data name="CurveTrim.Header" xml:space="preserve"><value>Shared preamp gain (dB)</value></data>
+  <data name="CurvePresetHeading.Text" xml:space="preserve"><value>Curve presets</value></data>
+  <data name="CurvePresets.AutomationProperties.Name" xml:space="preserve"><value>Curve presets</value></data>
+  <data name="CurveSavePreset.Content" xml:space="preserve"><value>Save preset…</value></data>
+  <data name="CurvePresetName.Header" xml:space="preserve"><value>Preset name</value></data>
+  <data name="CurveSaveNewPreset.Content" xml:space="preserve"><value>Save new preset</value></data>
+  <data name="CurvePresetError" xml:space="preserve"><value>Could not read or save curve presets. Check the file and write access.</value></data>
+  <data name="CurvePresetNameError" xml:space="preserve"><value>Use a nonempty, unique name. Up to 100 presets can be saved.</value></data>
+  <data name="CurveSource" xml:space="preserve"><value>Correction source</value></data>
+  <data name="CurveSourceDraw.Content" xml:space="preserve"><value>Draw curve</value></data>
+  <data name="CurveSourceWave.Content" xml:space="preserve"><value>Import WAV</value></data>
+  <data name="CurveEditorDescription" xml:space="preserve"><value>No IR file needed. Edit frequency and gain, and preview the response combined with EQ.</value></data>
+  <data name="CurveEdit.Content" xml:space="preserve"><value>Edit curve…</value></data>
+  <data name="ResponseCombinedToggle.Content" xml:space="preserve"><value>━ Combined</value></data>
+  <data name="ResponseEqToggle.Content" xml:space="preserve"><value>┄ EQ</value></data>
+  <data name="ResponseFirToggle.Content" xml:space="preserve"><value>┈ FIR</value></data>
+  <data name="CurveCustom" xml:space="preserve"><value>Custom curve</value></data>
+  <data name="CurvePresetEmpty" xml:space="preserve"><value>No saved curves</value></data>
+  <data name="DspAutoPreamp" xml:space="preserve"><value>Automatic gain/attenuation</value></data>
+  <data name="EasingTypeFlowWave.Content" xml:space="preserve">
+    <value>フローウェーブ（ばね）</value>
+  </data>
+  <data name="EaseModeFlowWave.Content" xml:space="preserve">
+    <value>フローウェーブ（行ごとに遅延）</value>
+  </data>
+  <data name="CurveUpdatePreset.Content" xml:space="preserve">
+    <value>選択したプリセットを更新</value>
+  </data>
+  <data name="CurveDeletePreset.Content" xml:space="preserve">
+    <value>プリセットを削除</value>
+  </data>
+  <data name="CurveDeletePresetConfirmation" xml:space="preserve">
+    <value>プリセット「{0}」を削除しますか？編集中のカーブは保持されます。</value>
+  </data>
+  <data name="ExperimentalSurround51Title" xml:space="preserve">
+    <value>5.1 出力</value>
+  </data>
+  <data name="ExperimentalSurround51Description" xml:space="preserve">
+    <value>対応する5.1 PCM曲はWASAPI排他へ自動切替、他の曲は出力設定を維持。ASIOは元のモードを維持し、出力1～6はL、R、C、LFE、Ls、Rsの順です。失敗時はステレオへ戻ります。Atmosオブジェクト描画は非対応。</value>
+  </data>
+  <data name="ExperimentalAtmosTitle" xml:space="preserve">
+    <value>Atmos HDMI パススルーを優先</value>
+  </data>
+  <data name="ExperimentalAtmosDescription" xml:space="preserve">
+    <value>対応曲はWASAPI排他へ自動切替、他の曲は出力設定を維持。48 kHz・6チャンネルのE-AC-3 / Atmosに対応（TrueHD非対応）。直通中はアプリの音量と音響効果を適用しません。音量はAVアンプで調整してください。</value>
+  </data>
+  <data name="DspAtmosBitstreamBypass" xml:space="preserve">
+    <value>実験的な E-AC-3 / Atmos HDMI ビットストリーム：アプリの音量と音響効果は適用されません。アンプで音量を調整してください。PCM に戻ると設定が復元されます。</value>
+  </data>
+  <data name="ProcessingDataHint.Text" xml:space="preserve">
+    <value>データ処理を行っています、しばらくお待ちください...</value>
+  </data>
+  <data name="StarOnGitHub.Text" xml:space="preserve">
+    <value>このプロジェクトを気に入ったら、GitHub でスターをお願いします！</value>
+  </data>
+  <data name="MetadataWriteQueued" xml:space="preserve"><value>編集内容を保存しました。ファイルが書き込み可能になったらタグを自動保存します。未完了の処理は次回起動時に再開します。</value></data>
+  <data name="DspDeviceMode" xml:space="preserve"><value>出力デバイスごとに補正を適用</value></data>
+  <data name="DspDeviceDescription" xml:space="preserve"><value>デバイスモードの編集やプリセット変更は現在の再生にのみ反映されます。「関連付け / 関連付けを更新」で保存し、「保存済みの補正を読み込む」で復元します。未登録のデバイスは初期状態では畳み込みをバイパスします。有効設定とプリアンプはグローバルです。</value></data>
+  <data name="DspDeviceTarget" xml:space="preserve"><value>出力デバイスに登録</value></data>
+  <data name="DspDeviceCurrent" xml:space="preserve"><value>現在の実際の出力（自動検出）</value></data>
+  <data name="DspDeviceActual" xml:space="preserve"><value>実際の出力：{0}</value></data>
+  <data name="DspDeviceNoOutput" xml:space="preserve"><value>実際の出力がありません。再生するかデバイスを選択してください。</value></data>
+  <data name="DspDeviceUnbound" xml:space="preserve"><value>未登録：デバイスモードでは畳み込みをバイパスします。</value></data>
+  <data name="DspDeviceBound" xml:space="preserve"><value>登録済み：{0}（編集後に登録を更新）</value></data>
+  <data name="DspDeviceBind" xml:space="preserve"><value>現在の補正を登録</value></data>
+  <data name="DspDeviceUpdate" xml:space="preserve"><value>登録を更新</value></data>
+  <data name="DspDeviceLoad" xml:space="preserve"><value>保存済みの補正を読み込む</value></data>
+  <data name="DspDeviceRemove" xml:space="preserve"><value>登録を解除</value></data>
+  <data name="DspDeviceRefresh" xml:space="preserve"><value>更新</value></data>
+  <data name="DspDeviceError" xml:space="preserve"><value>デバイス補正を保存または読み込めませんでした。再試行してください。</value></data>
+  <data name="DspDeviceRetry" xml:space="preserve"><value>保存 / 同期を再試行</value></data>
+  <data name="DspDeviceApplyError" xml:space="preserve"><value>校正の同期が確認できません。再試行してください。</value></data>
+  <data name="DspDeviceSaveError" xml:space="preserve"><value>校正を保存できませんでした。既存の割り当ては変更されていません。</value></data>
+  <data name="CurveLiveSaveError" xml:space="preserve"><value>補正を保存できませんでした。ストレージを確認し、もう一度閉じて再試行してください。</value></data>
+  <data name="CurveApplyPreset.Content" xml:space="preserve"><value>プリセットを適用</value></data>
+  <data name="LicenseRestrictedDsp" xml:space="preserve"><value>すべての機能が利用できます。</value></data>
+  <data name="LicenseTrialRemaining" xml:space="preserve"><value>すべての機能が利用できます。</value></data>
+  <data name="LicenseDsdLocked" xml:space="preserve"><value>すべての機能が利用できます。</value></data>
+  <data name="LicensePurchase" xml:space="preserve"><value>すべての機能が利用できます。</value></data>
+  <data name="LicenseSurround51Locked" xml:space="preserve"><value>すべての機能が利用できます。</value></data>
+  <data name="LicenseAtmosLocked" xml:space="preserve"><value>すべての機能が利用できます。</value></data>
+  <data name="LicenseRestrictedOutput" xml:space="preserve"><value>すべての機能が利用できます。</value></data>
+  <data name="DesktopLyricsAutoHide.Header" xml:space="preserve">
+    <value>再生詳細ページ表示中はデスクトップ歌詞を隠す</value>
+  </data>
+  <data name="DesktopLyricsAutoHide.Description" xml:space="preserve">
+    <value>デスクトップ歌詞が有効な場合のみ適用されます。ページを離れるか、プレーヤーをトレイに格納すると再表示します。</value>
+  </data>
+  <data name="DesktopLyricsAutoHideFloating.Header" xml:space="preserve">
+    <value>再生詳細でデスクトップ歌詞を隠す（フローティング）</value>
+  </data>
+  <data name="DesktopLyricsAutoHideFloating.Description" xml:space="preserve">
+    <value>フローティング歌詞ウィンドウだけを制御します。</value>
+  </data>
+  <data name="DesktopLyricsAutoHideTaskbar.Header" xml:space="preserve">
+    <value>再生詳細でデスクトップ歌詞を隠す（タスクバー）</value>
+  </data>
+  <data name="DesktopLyricsAutoHideTaskbar.Description" xml:space="preserve">
+    <value>タスクバー歌詞ウィンドウだけを制御します。</value>
+  </data>
+  <data name="DesktopLyricsAutoHideFloatingMode.Text" xml:space="preserve">
+    <value>フローティングウィンドウ</value>
+  </data>
+  <data name="DesktopLyricsAutoHideTaskbarMode.Text" xml:space="preserve">
+    <value>タスクバーウィンドウ</value>
+  </data>
+  <data name="DesktopLyricsIconLabel.Text" xml:space="preserve">
+    <value>词</value>
+  </data>
+  <data name="LicenseRestrictedFeatures" xml:space="preserve"><value>すべての機能が利用できます。</value></data>
+  <data name="LicenseConvolutionLocked" xml:space="preserve"><value>すべての機能が利用できます。</value></data>
+  <data name="LicenseStatusHeader" xml:space="preserve"><value>すべての機能が利用できます。</value></data>
+  <data name="LicenseFull" xml:space="preserve"><value>すべての機能が利用できます。</value></data>
+  <data name="LicenseUnavailable" xml:space="preserve"><value>すべての機能が利用できます。</value></data>
+  <data name="AgreementTitle" xml:space="preserve"><value>ご利用の前に</value></data>
+  <data name="AgreementAccept" xml:space="preserve"><value>同意して続行</value></data>
+  <data name="AgreementDecline" xml:space="preserve"><value>同意せず終了</value></data>
+  <data name="AgreementIntroduction" xml:space="preserve"><value>以下の文書をお読みください。「同意して続行」を選ぶと、利用規約に同意し、プライバシーポリシーと免責事項を確認したことになります。中国語と英語の全文をオフラインで閲覧できます。</value></data>
+  <data name="AgreementDocument" xml:space="preserve"><value>文書</value></data>
+  <data name="AgreementLanguage" xml:space="preserve"><value>文書の言語</value></data>
+  <data name="AgreementSaveFailed" xml:space="preserve"><value>同意の記録を保存できません。保存先のアクセス権を確認して再試行するか、アプリを終了してください。</value></data>
+  <data name="AgreementImportant" xml:space="preserve"><value>重要な条項</value></data>
+  <data name="LegalTerms" xml:space="preserve"><value>利用規約</value></data>
+  <data name="LegalPrivacy" xml:space="preserve"><value>プライバシーポリシー</value></data>
+  <data name="AgreementOnline" xml:space="preserve"><value>オンラインで読む</value></data>
+  <data name="CurveOfflineEditing" xml:space="preserve">
+    <value>音声出力はまだありません。カスタムカーブは再生開始時に適用され、出力デバイスの切り替えにも追従します。プリセットを選択または再適用すると、デバイスごとの自動割り当てに戻ります。未保存の草稿はアプリ終了時に失われます。</value>
+  </data>
+  <data name="OneShotOpenFailedTitle" xml:space="preserve"><value>ファイルを再生できません</value></data>
+  <data name="OneShotOpenFailedContent" xml:space="preserve"><value>選択した音楽ファイルを解析または開けませんでした：{0}</value></data>
+  <data name="AtmosNotificationTitle" xml:space="preserve">
+    <value>Atmos HDMI パススルー</value>
+  </data>
+  <data name="AtmosWaiting" xml:space="preserve">
+    <value>対応曲を待機中。他の曲は通常の出力を使用します。</value>
+  </data>
+  <data name="AtmosReady" xml:space="preserve">
+    <value>パススルー準備完了。再生再開時に機器を確認します。</value>
+  </data>
+  <data name="AtmosActive" xml:space="preserve">
+    <value>E-AC-3 / Atmos ビットストリーム出力確立・WASAPI 排他。音量調整と Atmos デコード状態の確認は AV アンプで行ってください。</value>
+  </data>
+  <data name="AtmosFallback" xml:space="preserve">
+    <value>Atmos パススルーを利用できないため、通常の PCM で再生中。</value>
+  </data>
+  <data name="AtmosStopped" xml:space="preserve">
+    <value>Atmos パススルーに失敗し、再生を停止しました。出力機器を確認または選び直してください。</value>
+  </data>
+  <data name="AtmosOff" xml:space="preserve">
+    <value>Atmos 自動パススルーはオフです。</value>
+  </data>
+  <data name="AtmosUnsupported" xml:space="preserve">
+    <value>機器がこの E-AC-3 / Atmos 形式に対応していません。</value>
+  </data>
+  <data name="AtmosDeviceUnavailable" xml:space="preserve">
+    <value>出力機器が切断・変更されたか、利用できません。</value>
+  </data>
+  <data name="AtmosDeviceBusy" xml:space="preserve">
+    <value>他のアプリが出力機器を使用しています。</value>
+  </data>
+  <data name="AtmosExclusiveDenied" xml:space="preserve">
+    <value>Windows またはドライバーが排他モードを許可していません。</value>
+  </data>
+  <data name="AtmosOutputFailed" xml:space="preserve">
+    <value>機器がビットストリーム出力を開始または維持できませんでした。</value>
+  </data>
+  <data name="AtmosDecodeFailed" xml:space="preserve">
+    <value>音源ビットストリームを読み取れないか、非対応データが含まれています。</value>
+  </data>
+  <data name="AtmosSelectDevice" xml:space="preserve">
+    <value>ASIO 使用時は、下で Atmos HDMI 出力機器を選択してください。</value>
+  </data>
+  <data name="AtmosCurrentDevice" xml:space="preserve">
+    <value>現在の出力機器を使用（ASIO を除く）</value>
+  </data>
+  <data name="AtmosSavedDeviceUnavailable" xml:space="preserve">
+    <value>保存済み機器（未接続）</value>
+  </data>
+  <data name="AtmosDeviceTitle" xml:space="preserve">
+    <value>Atmos 出力機器</value>
+  </data>
+  <data name="AtmosDeviceDescription" xml:space="preserve">
+    <value>対応曲のパススルーと PCM フォールバックにのみ適用。表示機器の Atmos 対応は再生時に確認します。他の機器へ自動変更しません。</value>
+  </data>
+  <data name="SurroundNotificationTitle" xml:space="preserve">
+    <value>5.1 出力</value>
+  </data>
+  <data name="SurroundWaiting" xml:space="preserve">
+    <value>対応する 5.1 PCM 曲を待機中。他の曲は通常の出力を使用します。</value>
+  </data>
+  <data name="SurroundReady" xml:space="preserve">
+    <value>5.1 曲の準備完了。再開時に排他または ASIO 出力を確認します。</value>
+  </data>
+  <data name="SurroundActive" xml:space="preserve">
+    <value>5.1 PCM 出力確立。音量と対応する音響効果を利用できます。</value>
+  </data>
+  <data name="SurroundFallback" xml:space="preserve">
+    <value>5.1 出力に失敗したため、同じ機器で通常の PCM に戻りました。</value>
+  </data>
+  <data name="SurroundStopped" xml:space="preserve">
+    <value>5.1 出力に失敗したか機器が変更されたため停止しました。出力機器を確認してください。</value>
+  </data>
+  <data name="SurroundOff" xml:space="preserve">
+    <value>5.1 自動出力はオフです。</value>
+  </data>
+  <data name="ExternalImportsFolderName" xml:space="preserve">
+    <value>外部インポート</value>
+  </data>
+  <data name="RemoveExternalImportsTitle" xml:space="preserve">
+    <value>外部インポートした楽曲をすべて削除しますか</value>
+  </data>
+  <data name="WebDavAllSources" xml:space="preserve">
+    <value>すべてのソース</value>
+  </data>
+  <data name="WebDavLocalSources" xml:space="preserve">
+    <value>ローカル</value>
+  </data>
+  <data name="WebDavOpening" xml:space="preserve">
+    <value>リモート曲を開いています…</value>
+  </data>
+  <data name="WebDavBuffering" xml:space="preserve">
+    <value>バッファリング中…</value>
+  </data>
+  <data name="WebDavReady" xml:space="preserve">
+    <value>準備完了</value>
+  </data>
+  <data name="WebDavPlaying" xml:space="preserve">
+    <value>ストリーミング再生</value>
+  </data>
+  <data name="WebDavPaused" xml:space="preserve">
+    <value>一時停止中</value>
+  </data>
+  <data name="WebDavEnded" xml:space="preserve">
+    <value>再生終了</value>
+  </data>
+  <data name="WebDavStopped" xml:space="preserve">
+    <value>停止</value>
+  </data>
+  <data name="WebDavFailed" xml:space="preserve">
+    <value>接続に失敗しました。再試行できます</value>
+  </data>
+  <data name="WebDavScanning" xml:space="preserve">
+    <value>フォルダーを更新中</value>
+  </data>
+  <data name="WebDavMetadata" xml:space="preserve">
+    <value>曲情報を読み込み中</value>
+  </data>
+  <data name="WebDavCompleted" xml:space="preserve">
+    <value>更新完了</value>
+  </data>
+  <data name="WebDavCancelled" xml:space="preserve">
+    <value>スキャンを一時停止しました</value>
+  </data>
+  <data name="WebDavScanSummary" xml:space="preserve">
+    <value>{0} · {1} 曲検出 · {2} 曲処理済み</value>
+  </data>
+  <data name="WebDavConnecting" xml:space="preserve">
+    <value>接続中…</value>
+  </data>
+  <data name="WebDavConnected" xml:space="preserve">
+    <value>フォルダーに接続しました。音楽フォルダーを選択してください。</value>
+  </data>
+  <data name="WebDavEntireRoot" xml:space="preserve">
+    <value>ルートフォルダー全体</value>
+  </data>
+  <data name="WebDavTestFirst" xml:space="preserve">
+    <value>先に現在のアドレスとアカウントを検証してください。</value>
+  </data>
+  <data name="WebDavChooseFolder" xml:space="preserve">
+    <value>フォルダーを1つ以上選択してください。</value>
+  </data>
+  <data name="WebDavRemoveConfirm" xml:space="preserve">
+    <value>このソースとライブラリ登録を削除しますか？リモートファイルは削除されません。</value>
+  </data>
+  <data name="WebDavReadOnly" xml:space="preserve">
+    <value>リモートファイルは読み取り専用です。タグの書き込みやローカルファイル操作はできません。</value>
+  </data>
+  <data name="WebDavBrowserHint" xml:space="preserve">
+    <value>選択した登録済みの曲をチェックした順に再生します。</value>
+  </data>
+  <data name="WebDavBrowserTreeHelp.Text" xml:space="preserve">
+    <value>フォルダーを展開して曲を選択します。フォルダーの選択は表示済みの曲にのみ適用されます。</value>
+  </data>
+  <data name="WebDavFolderTreeHelp.Text" xml:space="preserve">
+    <value>フォルダーを展開し、音楽フォルダーを1つ以上選択します。親フォルダーには子フォルダーも含まれます。</value>
+  </data>
+  <data name="WebDavPlaySelectedButton.Content" xml:space="preserve">
+    <value>選択した曲を再生</value>
+  </data>
+  <data name="WebDavSelectedCountLabel.Text" xml:space="preserve">
+    <value>選択した曲:</value>
+  </data>
+  <data name="WebDavIndexFirst" xml:space="preserve">
+    <value>先にこのソースを更新して曲を登録してください。</value>
+  </data>
+  <data name="WebDavCacheUnavailable" xml:space="preserve">
+    <value>キャッシュ先を利用できません。オンライン再生は可能です。</value>
+  </data>
+  <data name="WebDavErrorConnectionFailed" xml:space="preserve">
+    <value>リモートデータを読み込めません。接続を確認して再試行してください。</value>
+  </data>
+  <data name="OpenLocationFileMissing" xml:space="preserve">
+    <value>ファイルが存在しないか、移動されています。</value>
+  </data>
+  <data name="WebDavAuthenticationError" xml:space="preserve">
+    <value>認証情報または権限が無効です。ソースを編集してください。</value>
+  </data>
+  <data name="WebDavAddressError" xml:space="preserve">
+    <value>有効な HTTP(S) サーバーアドレスを入力してください。リダイレクト先は許可された範囲内である必要があります。</value>
+  </data>
+  <data name="WebDavNameError" xml:space="preserve">
+    <value>重複しないソース名を入力してください。</value>
+  </data>
+  <data name="WebDavMissingError" xml:space="preserve">
+    <value>ソースが無効か、曲が削除されています。ソースを更新してください。</value>
+  </data>
+  <data name="WebDavChangedError" xml:space="preserve">
+    <value>リモートファイルが変更されました。ソースを更新して再生してください。</value>
+  </data>
+  <data name="WebDavRangeError" xml:space="preserve">
+    <value>範囲読み取り非対応のため、シークやタグ取得ができない場合があります。</value>
+  </data>
+  <data name="WebDavConnectionDialog.PrimaryButtonText" xml:space="preserve">
+    <value>保存してスキャン</value>
+  </data>
+  <data name="WebDavConnectionDialog.CloseButtonText" xml:space="preserve">
+    <value>キャンセル</value>
+  </data>
+  <data name="WebDavConnectionHelp" xml:space="preserve">
+    <value>NAS と OpenList/AList に対応。読み取り専用。HTTP は暗号化されません。匿名接続はアカウントを空欄にします。</value>
+  </data>
+  <data name="WebDavName.Header" xml:space="preserve">
+    <value>ソース名</value>
+  </data>
+  <data name="WebDavAddress" xml:space="preserve">
+    <value>WebDAV アドレス</value>
+  </data>
+  <data name="WebDavUserName.Header" xml:space="preserve">
+    <value>ユーザー名</value>
+  </data>
+  <data name="WebDavPassword.Header" xml:space="preserve">
+    <value>パスワード（編集時に空欄で維持）</value>
+  </data>
+  <data name="WebDavConnectButton" xml:space="preserve">
+    <value>接続してフォルダーを選択</value>
+  </data>
+  <data name="WebDavReadMetadata.Content" xml:space="preserve">
+    <value>バックグラウンドで曲情報を取得</value>
+  </data>
+  <data name="WebDavScanOnStartup" xml:space="preserve">
+    <value>起動後にフォルダーを更新</value>
+  </data>
+  <data name="WebDavSourceEnabled.Content" xml:space="preserve">
+    <value>このソースを有効にする</value>
+  </data>
+<data name="WebDavBrowseButton.Content" xml:space="preserve">
+    <value>参照</value>
+  </data>
+<data name="WebDavPauseButton.Content" xml:space="preserve">
+    <value>スキャンを停止</value>
+  </data>
+<data name="WebDavRemoveButton.Content" xml:space="preserve">
+    <value>削除</value>
+  </data>
+  <data name="WebDavBrowserDialog.CloseButtonText" xml:space="preserve">
+    <value>閉じる</value>
+  </data>
+  <data name="WebDavUpButton.Content" xml:space="preserve">
+    <value>上の階層</value>
+  </data>
+<data name="WebDavCacheTitle.Text" xml:space="preserve">
+    <value>WebDAV 再生キャッシュ</value>
+  </data>
+  <data name="WebDavCacheCard.Header" xml:space="preserve">
+    <value>再生中に自動キャッシュ</value>
+  </data>
+<data name="WebDavCacheHelp.Text" xml:space="preserve">
+    <value>再生する元音源を保存します。上限に達すると古いキャッシュを削除します。オフにすると補完を停止し、保存済みの曲は再生できます。</value>
+  </data>
+  <data name="WebDavClearCacheButton.Content" xml:space="preserve">
+    <value>再生キャッシュを削除</value>
+  </data>
+  <data name="MusicSources.Text" xml:space="preserve"><value>音楽ソース</value></data>
+  <data name="WebDavPauseMenu.Text" xml:space="preserve"><value>スキャンを停止</value></data>
+  <data name="WebDavEditMenu.Text" xml:space="preserve"><value>編集</value></data>
+  <data name="WebDavRemoveMenu.Text" xml:space="preserve"><value>削除</value></data>
+  <data name="MusicSourcesSubtitle.Text" xml:space="preserve">
+    <value>ローカルフォルダーを追加するか、リモートの音楽ソースに接続します。</value>
+  </data>
+  <data name="MusicSourcesAdd" xml:space="preserve">
+    <value>音楽ソースを追加</value>
+  </data>
+  <data name="MusicSourcesLocal" xml:space="preserve">
+    <value>ローカルフォルダー</value>
+  </data>
+  <data name="MusicSourcesLocalEmpty.Text" xml:space="preserve">
+    <value>ローカルフォルダーを追加するか、ここにドラッグしてください。</value>
+  </data>
+  <data name="WebDavSourcesEmpty.Text" xml:space="preserve">
+    <value>リモートの音楽ソースを追加します。</value>
+  </data>
+  <data name="WebDavCacheExpander.Header" xml:space="preserve">
+    <value>WebDAV 再生キャッシュ</value>
+  </data>
+  <data name="WebDavCacheExpander.Description" xml:space="preserve">
+    <value>再生中の音楽を保存し、ダウンロードと容量を管理します。</value>
+  </data>
+  <data name="WebDavCacheToggleLabel" xml:space="preserve">
+    <value>再生中にキャッシュする</value>
+  </data>
+  <data name="WebDavCacheLimitLabel" xml:space="preserve">
+    <value>キャッシュ容量の上限（GiB）</value>
+  </data>
+  <data name="WebDavCacheCleanupCard.Header" xml:space="preserve">
+    <value>ダウンロードした音声を削除</value>
+  </data>
+  <data name="WebDavMoreAction" xml:space="preserve">
+    <value>その他の操作</value>
+  </data>
+  <data name="WebDavScanAction" xml:space="preserve">
+    <value>更新</value>
+  </data>
+  <data name="WebDavCacheLocationCard.Header" xml:space="preserve">
+    <value>キャッシュの保存先</value>
+  </data>
+  <data name="WebDavCacheLocationCard.Description" xml:space="preserve">
+    <value>上で指定したキャッシュ保存先の WebDav サブフォルダーを使用します。</value>
+  </data>
+  <data name="CacheRootDescription" xml:space="preserve">
+    <value>カバー、WebDAV音声、音楽特徴量・ラウドネスのキャッシュで共用します。変更後は必要に応じて作成し、旧フォルダーのファイルは保持します。</value>
+  </data>
+  <data name="WebDavTlsError" xml:space="preserve">
+    <value>HTTPS の安全な接続を確立できません。NAS の証明書と TLS 設定を確認してください。</value>
+  </data>
+  <data name="WebDavCertificateUntrusted" xml:space="preserve">
+    <value>サーバー証明書を検証できませんでした。接続を編集して確認すると、この接続先に限り信頼できます。</value>
+  </data>
+  <data name="WebDavCertificateChanged" xml:space="preserve">
+    <value>サーバー証明書が保存済みの証明書と異なります。接続を編集して再確認してください。</value>
+  </data>
+  <data name="WebDavCertificateTitle" xml:space="preserve">
+    <value>サーバー証明書の確認</value>
+  </data>
+  <data name="WebDavCertificateHelp" xml:space="preserve">
+    <value>NAS の管理画面で SHA-256 フィンガープリントを照合してください。確認はこのアドレスと証明書にのみ適用され、証明書が変わると再確認が必要です。システムの証明書信頼設定は変更しません。</value>
+  </data>
+  <data name="WebDavCertificateDetails" xml:space="preserve">
+    <value>アドレス: {0}
+サブジェクト: {1}
+発行者: {2}
+有効期間: {3:g} — {4:g}
+SHA-256: {5}
+{6}</value>
+  </data>
+  <data name="WebDavCertificateNameMismatch" xml:space="preserve">
+    <value>アクセス先と証明書の名前が一致しません。</value>
+  </data>
+  <data name="WebDavCertificateChainError" xml:space="preserve">
+    <value>証明書チェーンがシステムの検証に失敗しました。</value>
+  </data>
+  <data name="WebDavCertificateExpired" xml:space="preserve">
+    <value>証明書が期限切れか、まだ有効ではありません。先に NAS の証明書を更新してください。</value>
+  </data>
+  <data name="WebDavTrustCertificate" xml:space="preserve">
+    <value>この証明書を確認して再接続</value>
+  </data>
+  <data name="WebDavCertificateRemembered" xml:space="preserve">
+    <value>この接続先の証明書を確認済みです。保存時に記憶します。証明書が変わると再確認まで接続を停止します。</value>
+  </data>
+  <data name="WebDavForgetCertificate" xml:space="preserve">
+    <value>確認済みの証明書を忘れる</value>
+  </data>
+  <data name="WebDavCachedAudio" xml:space="preserve">
+    <value>音声をキャッシュ済み</value>
+  </data>
+  <data name="DspPlaybackRate" xml:space="preserve">
+    <value>再生速度</value>
+  </data>
+  <data name="DspPlaybackRateDescription" xml:space="preserve">
+    <value>音程を維持して 0.25～5 倍速で再生します。変更時は現在位置から再バッファーし、1 倍速では元のサンプルを保持します。 シークできないネットワークストリームは 1 倍速で再生します。</value>
+  </data>
+  <data name="DspCompressor" xml:space="preserve">
+    <value>コンプレッサー／リミッター</value>
+  </data>
+  <data name="DspCompressorDescription" xml:space="preserve">
+    <value>大きな音を抑え、補償ゲインで小さな音を持ち上げます。チャンネルを連動し、サンプルピークには下の共通上限を適用します。</value>
+  </data>
+  <data name="DspCompressorThreshold" xml:space="preserve">
+    <value>しきい値（dBFS）</value>
+  </data>
+  <data name="DspCompressorRatio" xml:space="preserve">
+    <value>圧縮比（:1）</value>
+  </data>
+  <data name="DspCompressorMakeup" xml:space="preserve">
+    <value>補償ゲイン（dB）</value>
+  </data>
+  <data name="WindowBackgroundTitle" xml:space="preserve"><value>メインウィンドウの画像背景</value></data>
+  <data name="WindowBackgroundImage" xml:space="preserve"><value>背景画像</value></data>
+  <data name="WindowBackgroundDescription" xml:space="preserve"><value>メインウィンドウの背景に使うローカル画像を選択します。画像を解除すると元のウィンドウ素材に戻ります。</value></data>
+  <data name="WindowBackgroundChoose" xml:space="preserve"><value>画像を選択</value></data>
+  <data name="WindowBackgroundClear" xml:space="preserve"><value>画像を解除</value></data>
+  <data name="WindowBackgroundBlur" xml:space="preserve"><value>ぼかしの強さ</value></data>
+  <data name="WindowBackgroundLoadError" xml:space="preserve"><value>背景画像を読み込めません。アクセス可能な JPG、PNG、BMP または WebP 画像を選び直してください。</value></data>
+  <data name="CacheCleanupCard.Header" xml:space="preserve">
+    <value>キャッシュの削除</value>
+  </data>
+  <data name="LyricsFilePriority.Header" xml:space="preserve">
+    <value>歌詞ファイルの優先順位</value>
+  </data>
+  <data name="LyricsFilePriority.Description" xml:space="preserve">
+    <value>この順序で最初の有効な同名ファイルを使用します。翻訳は _Translated.lrc を優先します。</value>
+  </data>
+  <data name="LyricsOriginalTab.Text" xml:space="preserve">
+    <value>歌詞</value>
+  </data>
+  <data name="LyricsTranslationTab.Text" xml:space="preserve">
+    <value>翻訳</value>
+  </data>
+  <data name="LyricsRestoreLegacyLrc.Content" xml:space="preserve">
+    <value>旧 LRC を復元</value>
+  </data>
+  <data name="LyricsRestoreLegacyKrc.Content" xml:space="preserve">
+    <value>旧 KRC を復元</value>
+  </data>
+  <data name="LyricsEditConflict" xml:space="preserve">
+    <value>別の操作で歌詞が変更されました。下書きを保持し、開き直してから保存してください。</value>
+  </data>
+  <data name="LyricsInvalid" xml:space="preserve">
+    <value>歌詞、時刻、またはファイル操作が無効です。</value>
+  </data>
+  <data name="LyricsMigrationDiagnostic" xml:space="preserve">
+    <value>一部の旧歌詞を変換できませんでした。元の内容は保持され、復元ボタンから確認できます。</value>
+  </data>
+  <data name="LyricsFilePriorityLabel" xml:space="preserve">
+    <value>歌詞ファイルの優先順位</value>
+  </data>
+  <data name="LyricsFilesSaved" xml:space="preserve">
+    <value>歌詞ファイルを保存しました：</value>
+  </data>
+  <data name="LyricsSourcePriority.Header" xml:space="preserve"><value>歌詞ソースの優先順位</value></data>
+  <data name="LyricsSourceFile" xml:space="preserve"><value>歌詞ファイル</value></data>
+  <data name="LyricsSourceDatabase" xml:space="preserve"><value>データベース</value></data>
+  <data name="LyricsSourceOnline" xml:space="preserve"><value>オンライン検索</value></data>
+  <data name="LyricsPriorityFirst" xml:space="preserve"><value>優先順位 1</value></data>
+  <data name="LyricsPrioritySecond" xml:space="preserve"><value>優先順位 2</value></data>
+  <data name="LyricsPriorityThird" xml:space="preserve"><value>優先順位 3</value></data>
+  <data name="LyricsPriorityFourth" xml:space="preserve"><value>優先順位 4</value></data>
+  <data name="PlayListEdit" xml:space="preserve">
+    <value>編集</value>
+  </data>
+  <data name="PlayListEditDone" xml:space="preserve">
+    <value>完了</value>
+  </data>
+  <data name="PlayListSelectAll.Text" xml:space="preserve">
+    <value>すべて選択</value>
+  </data>
+  <data name="PlayListBatchDelete.Text" xml:space="preserve">
+    <value>削除</value>
+  </data>
+  <data name="AreUSureDeletePlayLists" xml:space="preserve">
+    <value>選択したプレイリストを削除してもよろしいですか？</value>
+  </data>
+
+  <data name="LlmTranslation.Header" xml:space="preserve"><value>AI歌詞翻訳</value></data>
+  <data name="LlmTranslation.Description" xml:space="preserve"><value>再生開始時、OpenAI互換またはAnthropicサービスで未翻訳の歌詞を翻訳します。</value></data>
+  <data name="LlmBaseUrl.Header" xml:space="preserve"><value>APIベースURL</value></data>
+  <data name="LlmModel.Header" xml:space="preserve"><value>モデル</value></data>
+  <data name="LlmTargetLanguage.Header" xml:space="preserve"><value>対象言語</value></data>
+  <data name="LlmThinkingLevel.Header" xml:space="preserve"><value>思考レベル</value></data>
+  <data name="LlmApiKey.Header" xml:space="preserve"><value>APIキー（Windows資格情報マネージャーに保存）</value></data>
+  <data name="LlmSave.Content" xml:space="preserve"><value>保存</value></data>
+  <data name="LlmClearApiKey.Content" xml:space="preserve"><value>保存済みキーを削除</value></data>
+  <data name="LlmSaved" xml:space="preserve"><value>AI翻訳設定を保存しました。</value></data>
+  <data name="LlmApiKeyCleared" xml:space="preserve"><value>保存済みAPIキーを削除しました。</value></data>
+
+  <data name="LlmApiKeyConfigured" xml:space="preserve"><value>保存済みのAPIキーがあります。</value></data>
+  <data name="LlmApiKeyNotConfigured" xml:space="preserve"><value>APIキーは保存されていません。</value></data>
+
+  <data name="LlmConfigure.Content" xml:space="preserve"><value>AI翻訳を設定</value></data>
+  <data name="LlmClose.Content" xml:space="preserve"><value>閉じる</value></data>
+  <data name="LlmEnabled.Header" xml:space="preserve"><value>再生時に未翻訳の歌詞を翻訳</value></data>
+  <data name="LlmWorking" xml:space="preserve"><value>処理中…</value></data>
+  <data name="LlmTranslationInProgress" xml:space="preserve"><value>AI翻訳中です。時間がかかる場合があります。お待ちください…</value></data>
+  <data name="LlmDialogSaveButton" xml:space="preserve"><value>保存</value></data>
+  <data name="LlmDialogCloseButton" xml:space="preserve"><value>閉じる</value></data>
+  <data name="LlmBaseUrl.Description" xml:space="preserve"><value>アドレスからプロトコルを自動判定します（/anthropic は Anthropic、それ以外の互換 /v1 は OpenAI）。</value></data>
+
+  <data name="LlmTranslateButton.Content" xml:space="preserve"><value>AIで歌詞を翻訳</value></data>
+  <data name="LlmManualTranslationFailed" xml:space="preserve"><value>AIによる歌詞翻訳に失敗しました。設定とログを確認してください。</value></data>
+  <data name="LlmManualTranslationCompleted" xml:space="preserve"><value>AI翻訳を生成しました。ファイルまたはデータベースに保存するには歌詞を保存してください。</value></data>
+  <data name="LyricsPronunciationTab.Text" xml:space="preserve"><value>発音</value></data>
+  <data name="LyricsShowTranslation.Header" xml:space="preserve"><value>歌詞の翻訳を表示</value></data>
+  <data name="LyricsShowTranslation.Description" xml:space="preserve"><value>翻訳がある場合に翻訳トラックを表示します。</value></data>
+  <data name="LyricsShowPronunciation.Header" xml:space="preserve"><value>歌詞の発音を表示</value></data>
+  <data name="LyricsShowPronunciation.Description" xml:space="preserve"><value>発音がある場合に発音トラックを表示します。</value></data>
+  <data name="LyricsPronunciationLanguages.Header" xml:space="preserve"><value>発音の言語</value></data>
+  <data name="LyricsPronunciationLanguages.Description" xml:space="preserve"><value>歌詞タグまたは文字体系で発音を選択します。広東語には明示的なタグが必要です。</value></data>
+  <data name="LyricsPronunciationMandarin.Header" xml:space="preserve"><value>中国語（普通話）</value></data>
+  <data name="LyricsPronunciationMandarin.Description" xml:space="preserve"><value>普通話の発音を表示します。</value></data>
+  <data name="LyricsPronunciationCantonese.Header" xml:space="preserve"><value>広東語</value></data>
+  <data name="LyricsPronunciationCantonese.Description" xml:space="preserve"><value>広東語の発音を表示します。</value></data>
+  <data name="LyricsPronunciationJapanese.Header" xml:space="preserve"><value>日本語</value></data>
+  <data name="LyricsPronunciationJapanese.Description" xml:space="preserve"><value>日本語の発音を表示します。</value></data>
+  <data name="LyricsPronunciationKorean.Header" xml:space="preserve"><value>韓国語</value></data>
+  <data name="LyricsPronunciationKorean.Description" xml:space="preserve"><value>韓国語の発音を表示します。</value></data>
+  <data name="LyricsTranslationToggle" xml:space="preserve"><value>歌詞の翻訳を切り替え</value></data>
+  <data name="LyricsPronunciationToggle" xml:space="preserve"><value>歌詞の発音を切り替え</value></data>
+  <data name="LyricsTranslationIcon.Text" xml:space="preserve"><value>T</value></data>
+  <data name="LyricsPronunciationIcon.Text" xml:space="preserve"><value>A</value></data>
+  <data name="SpectralEnhancementTitle" xml:space="preserve"><value>アップサンプリング</value></data>
+  <data name="SpectralEnhancementDescription" xml:space="preserve"><value>48 kHz 以下のモノラル／ステレオ PCM の高域を補完・アップサンプリングします。</value></data>
+  <data name="SpectralEnhancementOff" xml:space="preserve"><value>オフ</value></data>
+  <data name="SpectralEnhancementLossy" xml:space="preserve"><value>非可逆圧縮の曲のみ</value></data>
+  <data name="SpectralEnhancementAll" xml:space="preserve"><value>非可逆圧縮＋48 kHz 以下の可逆音源</value></data>
+  <data name="LastFmEnable" xml:space="preserve"><value>Last.fm に送信</value></data>
+  <data name="LastFmEnableDescription" xml:space="preserve"><value>再生中・条件を満たした再生履歴・お気に入りの変更を送信し、ローカル統計を保持します。</value></data>
+  <data name="LastFmCredentials" xml:space="preserve"><value>アプリの認証情報</value></data>
+  <data name="LastFmCredentialsHelp" xml:space="preserve"><value>API Key と Shared Secret をご自身で取得し、保存してからアカウントを接続してください。認証情報を変更すると接続と未送信履歴が削除されます。</value></data>
+  <data name="LastFmSecretSaved" xml:space="preserve"><value>安全に保存済みです。空欄のままなら保存済みの Secret を使用します。</value></data>
+  <data name="LastFmSecretRequired" xml:space="preserve"><value>アプリの Shared Secret を入力してください。</value></data>
+  <data name="LastFmSaveCredentials" xml:space="preserve"><value>認証情報を保存</value></data>
+  <data name="LastFmApplyCredentials" xml:space="preserve"><value>認証情報を取得</value></data>
+  <data name="LastFmAuthorize" xml:space="preserve"><value>アカウントを接続</value></data>
+  <data name="LastFmCompleteAuthorization" xml:space="preserve"><value>認証を完了</value></data>
+  <data name="LastFmDisconnect" xml:space="preserve"><value>接続を解除</value></data>
+  <data name="LastFmDisconnectHelp" xml:space="preserve"><value>接続解除で送信を停止し、未送信履歴を削除します。アクセス権の取り消しは Last.fm のアプリ設定でも行ってください。</value></data>
+  <data name="LastFmManageApplications" xml:space="preserve"><value>Last.fm のアプリ認証を管理</value></data>
+  <data name="LastFmWorking" xml:space="preserve"><value>処理中…</value></data>
+  <data name="LastFmAuthorizationHelp" xml:space="preserve"><value>ブラウザーでアクセスを許可した後、ここに戻って「認証を完了」を選択してください。</value></data>
+  <data name="LastFmUsageHelp" xml:space="preserve"><value>実際の再生時間のみを記録します。30 秒を超える曲を半分または 4 分間聴くと送信します。アーティスト情報のない曲は送信しません。</value></data>
+  <data name="LastFmPendingCount" xml:space="preserve"><value>未送信：{0} 件</value></data>
+  <data name="LastFmQueueHelp" xml:space="preserve"><value>オンライン時に古い履歴から自動送信します。送信をオフにすると一時停止し、再度オンにすると再開します。最大 10,000 件を保持します。</value></data>
+  <data name="LastFmRetry" xml:space="preserve"><value>今すぐ再試行</value></data>
+  <data name="LastFmBrowserError" xml:space="preserve"><value>ブラウザーを開けませんでした。もう一度アカウントを接続してください。</value></data>
+  <data name="LastFmConnected" xml:space="preserve"><value>接続済み：{0}</value></data>
+  <data name="LastFmNotConnected" xml:space="preserve"><value>Last.fm に未接続</value></data>
+  <data name="LastFmErrorNetwork" xml:space="preserve"><value>Last.fm に接続できません。履歴はローカルに保持し、自動で再試行します。</value></data>
+  <data name="LastFmErrorCredentials" xml:space="preserve"><value>API Key と Shared Secret を確認し、再保存してください。</value></data>
+  <data name="LastFmErrorAuthorizationPending" xml:space="preserve"><value>まだ認証されていません。ブラウザーで許可してから、認証を完了してください。</value></data>
+  <data name="LastFmErrorAuthorizationExpired" xml:space="preserve"><value>認証要求の期限が切れました。再度接続してください。</value></data>
+  <data name="LastFmErrorSessionExpired" xml:space="preserve"><value>アカウントの認証が無効です。再接続してください。未送信履歴は保持されます。</value></data>
+  <data name="LastFmErrorRejected" xml:space="preserve"><value>Last.fm が無効な曲情報や古い日時の履歴を拒否したため、その履歴をスキップしました。</value></data>
+  <data name="LastFmErrorStorage" xml:space="preserve"><value>設定または履歴を読み書きできません。ファイルのアクセス権を確認して再試行してください。既存ファイルは保持します。</value></data>
+  <data name="LastFmErrorQueueFull" xml:space="preserve"><value>未送信履歴が上限に達しました。オンラインにして送信してください。既存履歴は保持します。</value></data>
+  <data name="LastFmAccountActions" xml:space="preserve"><value>アカウント認証</value></data>
+  <data name="LastFmHistoryTitle" xml:space="preserve"><value>ローカル再生履歴</value></data>
+  <data name="LastFmHistoryHelp" xml:space="preserve"><value>既定では過去14日間の履歴を元の時刻で送信します。上の設定で古い履歴も含められます。送信前にオンラインで既存の履歴を照合します。</value></data>
+  <data name="LastFmImportHistory" xml:space="preserve"><value>ローカル履歴を送信</value></data>
+  <data name="LastFmCancelHistory" xml:space="preserve"><value>送信準備を中止</value></data>
+  <data name="LastFmHistoryResult" xml:space="preserve"><value>キュー追加：{0}件、うちインポート日の時刻に変更：{5}件、登録済み：{1}件、14日超で除外：{2}件、条件未達または情報不足：{3}件、保留：{4}件（うち旧版の対応関係が不明で要確認：{6}件）。</value></data>
+  <data name="LastFmIncludeOlderHistory" xml:space="preserve"><value>古い履歴をインポート日の時刻で送信</value></data>
+  <data name="LastFmIncludeOlderHistoryHelp" xml:space="preserve"><value>既定ではオフです。14日を超える履歴は Last.fm でインポート日の統計に加算されます。元のローカル再生時刻は変更されません。手動の履歴送信にのみ適用されます。</value></data>
+  <data name="ApplicationLanguage" xml:space="preserve">
+    <value>アプリの言語</value>
+  </data>
+  <data name="ApplicationLanguageRestart" xml:space="preserve">
+    <value>言語の変更はアプリの再起動後に反映されます。</value>
+  </data>
+  <data name="SystemLanguage" xml:space="preserve">
+    <value>システム言語</value>
+  </data>
+  <data name="ApplicationFont" xml:space="preserve">
+    <value>アプリのフォント</value>
+  </data>
+  <data name="UseIndependentLyricsFont" xml:space="preserve">
+    <value>歌詞専用のフォントを使用</value>
+  </data>
+  <data name="IndependentLyricsFontDescription" xml:space="preserve">
+    <value>オフの場合、歌詞はアプリのフォントを使用します。選択済みの専用フォントは保持されます。</value>
+  </data>
+  <data name="UseIndependentDesktopLyricsFont" xml:space="preserve">
+    <value>デスクトップ歌詞専用のフォントを使用</value>
+  </data>
+  <data name="IndependentDesktopLyricsFontDescription" xml:space="preserve">
+    <value>オフの場合、デスクトップ歌詞はアプリのフォントを使用します。選択済みの専用フォントは保持されます。</value>
+  </data>
+  <data name="LastFmFavoritesTitle" xml:space="preserve"><value>お気に入りの送信</value></data>
+  <data name="LastFmFavoritesHelp" xml:space="preserve"><value>ローカルのお気に入り追加・解除を Last.fm に送信します。リモートのお気に入りは取得せず、ローカルのリストや順序は変更しません。オフラインや送信停止中は最新の操作を保持し、再開後に送信します。連携解除やアカウント切り替え時は待機中の操作を削除します。既存のお気に入りは手動で送信できます。</value></data>
+  <data name="LastFmFavoritePendingCount" xml:space="preserve"><value>送信待ちのお気に入り変更：{0} 件</value></data>
+  <data name="LastFmImportFavorites" xml:space="preserve"><value>既存のお気に入りを送信</value></data>
+  <data name="LastFmFavoriteResult" xml:space="preserve"><value>{0} 曲を追加しました。曲名・アーティスト情報の不足：{1} 曲。</value></data>
+  <data name="LastFmCancelFavoriteImport" xml:space="preserve"><value>読み込みをキャンセル</value></data>
+  <data name="LastFmFavoriteImportCanceled" xml:space="preserve"><value>読み込みを中止しました。追加済みのお気に入りは引き続き送信します。</value></data>
+  <data name="DspPcmResample" xml:space="preserve"><value>PCM リサンプリング</value></data>
+  <data name="DspPcmResampleHelp" xml:space="preserve"><value>変更時は現在位置から再バッファします。DSD ビットストリームはバイパスし、既存の機器フォールバックを使用します。</value></data>
+  <data name="DspPcmSourceRate" xml:space="preserve"><value>元のサンプルレート</value></data>
+  <data name="DspPcmFixedRate" xml:space="preserve"><value>指定サンプルレート</value></data>
+  <data name="DspPcmIntegerRate" xml:space="preserve"><value>元の整数倍</value></data>
+  <data name="DspPcmTargetRate" xml:space="preserve"><value>目標サンプリング周波数</value></data>
+  <data name="DspTruePeakLimiter" xml:space="preserve"><value>True Peak 保護</value></data>
+  <data name="DspTruePeakHelp" xml:space="preserve"><value>4 倍補間と 5 ms 先読みによる最終 PCM の保護。システムミキサーや機器内部の処理は対象外です。</value></data>
+  <data name="DspTruePeakCeiling" xml:space="preserve"><value>共通ピーク上限（dB）</value></data>
+  <data name="DspPcmDither" xml:space="preserve"><value>整数出力 TPDF ディザー</value></data>
+  <data name="DspPcmDitherHelp" xml:space="preserve"><value>初期設定はオフ。処理後の量子化に使用します。ビット透過再生ではオフにしてください。</value></data>
+  <data name="DspCrossfeedCutoff" xml:space="preserve"><value>Crossfeed カットオフ（Hz）</value></data>
+  <data name="DspCrossfeedAmount" xml:space="preserve"><value>Crossfeed 強度（%）</value></data>
+  <data name="SortOrderAlbumArtist" xml:space="preserve">
+    <value>アルバムアーティスト</value>
+  </data>
+  <data name="SortOrderGenre" xml:space="preserve">
+    <value>ジャンル</value>
+  </data>
+  <data name="MusicTagAlbumArtist.Text" xml:space="preserve">
+    <value>アルバムアーティスト</value>
+  </data>
+  <data name="MusicTagAlbumArtistInput.PlaceholderText" xml:space="preserve">
+    <value>未設定（任意）</value>
+  </data>
+  <data name="MusicTagGenre.Text" xml:space="preserve">
+    <value>ジャンル</value>
+  </data>
+  <data name="MusicTagGenreInput.PlaceholderText" xml:space="preserve">
+    <value>未設定（任意）</value>
+  </data>
+  <data name="MusicTagComposer.Text" xml:space="preserve">
+    <value>作曲者</value>
+  </data>
+  <data name="MusicTagComposerInput.PlaceholderText" xml:space="preserve">
+    <value>未設定（任意）</value>
+  </data>
+  <data name="MusicTagLyricist.Text" xml:space="preserve">
+    <value>作詞者</value>
+  </data>
+  <data name="MusicTagLyricistInput.PlaceholderText" xml:space="preserve">
+    <value>未設定（任意）</value>
+  </data>
+  <data name="MusicTagConductor.Text" xml:space="preserve">
+    <value>指揮者</value>
+  </data>
+  <data name="MusicTagConductorInput.PlaceholderText" xml:space="preserve">
+    <value>未設定（任意）</value>
+  </data>
+  <data name="MusicTagCatalogNumber.Text" xml:space="preserve">
+    <value>カタログ番号</value>
+  </data>
+  <data name="MusicTagCatalogNumberInput.PlaceholderText" xml:space="preserve">
+    <value>未設定（任意）</value>
+  </data>
+  <data name="DspPcmIntegerLimit" xml:space="preserve"><value>整数倍サンプリング周波数の上限</value></data>
+  <data name="DspPeakCeilingHelp" xml:space="preserve"><value>共通の上限です。ラウドネス正規化は音源の推定ピーク、コンプレッサーは音量処理前のサンプルピーク、True Peak は最終 PCM の推定トゥルーピークを制限します。</value></data>
+  <data name="DspCrossfeedCustom" xml:space="preserve"><value>カスタム</value></data>
+  <data name="HomeNav.Text" xml:space="preserve"><value>ホーム</value></data>
+  <data name="HomeTitle.Text" xml:space="preserve"><value>ホーム</value></data>
+  <data name="HomeCombox.Content" xml:space="preserve"><value>ホーム</value></data>
+  <data name="HomeRefresh.Content" xml:space="preserve"><value>別のおすすめ</value></data>
+  <data name="HomeFeatured.Text" xml:space="preserve"><value>あなたのライブラリから</value></data>
+  <data name="HomePlay.Text" xml:space="preserve"><value>再生する</value></data>
+  <data name="HomePlayTheme.AutomationProperties.Name" xml:space="preserve"><value>特集を再生</value></data>
+  <data name="HomePlaySong.AutomationProperties.Name" xml:space="preserve"><value>この曲を再生</value></data>
+  <data name="HomeFavorite.AutomationProperties.Name" xml:space="preserve"><value>お気に入りを切り替え</value></data>
+  <data name="HomeAddToQueue.AutomationProperties.Name" xml:space="preserve"><value>現在の再生キューに追加</value></data>
+  <data name="HomePrevious.AutomationProperties.Name" xml:space="preserve"><value>前の特集</value></data>
+  <data name="HomeNext.AutomationProperties.Name" xml:space="preserve"><value>次の特集</value></data>
+  <data name="HomeFamiliarTitle.Text" xml:space="preserve"><value>最近よく聴く曲</value></data>
+  <data name="HomeSoundalikesTitle.Text" xml:space="preserve"><value>似たサウンド</value></data>
+  <data name="HomeRediscoverTitle.Text" xml:space="preserve"><value>久しぶりの一曲</value></data>
+  <data name="HomeReasonRediscover" xml:space="preserve"><value>以前再生した曲で、過去30日間に有効な再生記録がありません</value></data>
+  <data name="HomeDiscoveryTitle.Text" xml:space="preserve"><value>別のジャンルを聴く</value></data>
+  <data name="HomeLoading.Text" xml:space="preserve"><value>音楽を準備しています</value></data>
+  <data name="HomeEmptyTitle.Text" xml:space="preserve"><value>あなたの音楽から始めよう</value></data>
+  <data name="HomeEmptySubtitle.Text" xml:space="preserve"><value>音楽フォルダーを追加して、ライブラリを楽しみましょう。再生履歴とお気に入りをもとにおすすめを作成します。</value></data>
+  <data name="HomeAddFolder.Content" xml:space="preserve"><value>音楽フォルダーを追加</value></data>
+  <data name="HomeUnavailable" xml:space="preserve"><value>音楽ソースを利用できません。接続を確認するか、音楽ソースのページで管理してください。</value></data>
+  <data name="HomeRetry.Content" xml:space="preserve"><value>再試行</value></data>
+  <data name="HomeExplore" xml:space="preserve"><value>ライブラリを探索</value></data>
+  <data name="HomeForYou" xml:space="preserve"><value>あなたへのおすすめ</value></data>
+  <data name="HomeFamiliar" xml:space="preserve"><value>最近よく聴く曲</value></data>
+  <data name="HomeDiscovery" xml:space="preserve"><value>別のジャンルを聴く</value></data>
+  <data name="HomeFeaturedDescription" xml:space="preserve"><value>お気に入りの旋律も、新しい発見も、あなたのライブラリから。</value></data>
+  <data name="HomeFamiliarDescription" xml:space="preserve"><value>最近じっくり聴いた音楽を、もう一度。</value></data>
+  <data name="HomeDiscoveryDescription" xml:space="preserve"><value>いつもと違うジャンルで、今日に少し変化を。</value></data>
+  <data name="HomeReasonArtist" xml:space="preserve"><value>{0} をよく聴くあなたへ</value></data>
+  <data name="HomeReasonGenre" xml:space="preserve"><value>好きなジャンルから：{0}</value></data>
+  <data name="HomeReasonFavorite" xml:space="preserve"><value>お気に入りから</value></data>
+  <data name="HomeReasonFamiliar" xml:space="preserve"><value>最近よく聴く旋律</value></data>
+  <data name="HomeReasonExplore" xml:space="preserve"><value>ライブラリの新しい一面を</value></data>
+  <data name="HomeError" xml:space="preserve"><value>おすすめを更新できませんでした。再試行してください。</value></data>
+  <data name="HomePlaybackError" xml:space="preserve"><value>音楽を再生できませんでした。再試行してください。</value></data>
+  <data name="HomeFollowing.AutomationProperties.Name" xml:space="preserve"><value>別の特集に切り替え</value></data>
+  <data name="HomeFavorite.ToolTipService.ToolTip" xml:space="preserve"><value>お気に入りを切り替え</value></data>
+  <data name="HomePlaySong.ToolTipService.ToolTip" xml:space="preserve"><value>この曲を再生</value></data>
+  <data name="HomePrevious.ToolTipService.ToolTip" xml:space="preserve"><value>前の特集</value></data>
+  <data name="HomeNext.ToolTipService.ToolTip" xml:space="preserve"><value>次の特集</value></data>
+  <data name="HomeAddToQueue.ToolTipService.ToolTip" xml:space="preserve"><value>現在の再生キューに追加</value></data>
+  <data name="HomeShelfPrevious.AutomationProperties.Name" xml:space="preserve"><value>前の曲へ</value></data>
+  <data name="HomeShelfPrevious.ToolTipService.ToolTip" xml:space="preserve"><value>前の曲へ</value></data>
+  <data name="HomeShelfNext.AutomationProperties.Name" xml:space="preserve"><value>次の曲へ</value></data>
+  <data name="HomeShelfNext.ToolTipService.ToolTip" xml:space="preserve"><value>次の曲へ</value></data>
+  <data name="HomeNoPlaylists" xml:space="preserve"><value>プレイリストがありません</value></data>
+  <data name="HomePlaylistAddFailed" xml:space="preserve"><value>曲をプレイリストに追加できませんでした。もう一度お試しください。</value></data>
+  <data name="HomeSongTags.Text" xml:space="preserve"><value>曲情報</value></data>
+  <data name="HomeSongAudio.Text" xml:space="preserve"><value>オーディオのプロパティ</value></data>
+  <data name="HomeSongChannels.Text" xml:space="preserve"><value>チャンネル</value></data>
+  <data name="HomeSongFormat.Text" xml:space="preserve"><value>形式</value></data>
+  <data name="HomeSongOpen.AutomationProperties.HelpText" xml:space="preserve"><value>曲のプロパティを開く</value></data>
+  <data name="HomeDetailsOpenLocation.AutomationProperties.Name" xml:space="preserve"><value>ファイルの場所を開く</value></data>
+  <data name="HomeDetailsOpenLocation.ToolTipService.ToolTip" xml:space="preserve"><value>ファイルの場所を開く</value></data>
+  <data name="HomeDetailsReadEmbedded.AutomationProperties.Name" xml:space="preserve"><value>ファイルからメタ情報を再取得する</value></data>
+  <data name="HomeDetailsReadEmbedded.ToolTipService.ToolTip" xml:space="preserve"><value>ファイルからメタ情報を再取得する</value></data>
+  <data name="HomeDetailsExportLyrics.AutomationProperties.Name" xml:space="preserve"><value>歌詞lrcをローカルに保存する</value></data>
+  <data name="HomeDetailsExportLyrics.ToolTipService.ToolTip" xml:space="preserve"><value>歌詞lrcをローカルに保存する</value></data>
+  <data name="HomeDetailsRefreshLyrics.AutomationProperties.Name" xml:space="preserve"><value>オンラインで歌詞を照合</value></data>
+  <data name="HomeDetailsRefreshLyrics.ToolTipService.ToolTip" xml:space="preserve"><value>オンラインで歌詞を照合</value></data>
+  <data name="HomeDetailsFindCover.AutomationProperties.Name" xml:space="preserve"><value>オンラインでジャケットを照合</value></data>
+  <data name="HomeDetailsFindCover.ToolTipService.ToolTip" xml:space="preserve"><value>オンラインでジャケットを照合</value></data>
+  <data name="HomeDetailsExportCover.AutomationProperties.Name" xml:space="preserve"><value>ローカルに保存</value></data>
+  <data name="HomeDetailsExportCover.ToolTipService.ToolTip" xml:space="preserve"><value>ローカルに保存</value></data>
+  <data name="HomeDetailsChooseCover.AutomationProperties.Name" xml:space="preserve"><value>ジャケットを編集</value></data>
+  <data name="HomeDetailsChooseCover.ToolTipService.ToolTip" xml:space="preserve"><value>ジャケットを編集</value></data>
+  <data name="HomeDetailsFiles.Text" xml:space="preserve"><value>ファイル情報</value></data>
+  <data name="HomeDetailsCredits.Header" xml:space="preserve"><value>クレジットとリリース</value></data>
+  <data name="HomeDetailsArtworkMenu.AutomationProperties.Name" xml:space="preserve"><value>アートワークの操作</value></data>
+  <data name="HomeDetailsArtworkMenu.ToolTipService.ToolTip" xml:space="preserve"><value>アートワークの操作</value></data>
+  <data name="HomeDetailsLyricsTools.AutomationProperties.Name" xml:space="preserve"><value>歌詞の操作</value></data>
+  <data name="HomeDetailsLyricsTools.ToolTipService.ToolTip" xml:space="preserve"><value>歌詞の操作</value></data>
+  <data name="HomeDetailsLyricsTab.Text" xml:space="preserve"><value>歌詞</value></data>
+  <data name="HomeDetailsRestoreLrc.Text" xml:space="preserve"><value>旧 LRC を復元</value></data>
+  <data name="HomeDetailsRestoreKrc.Text" xml:space="preserve"><value>旧 KRC を復元</value></data>
+  <data name="HomeDetailsOpenLocation.Content" xml:space="preserve"><value>ファイルの場所を開く</value></data>
+  <data name="HomeDetailsFindCover.Text" xml:space="preserve"><value>オンラインでジャケットを照合</value></data>
+  <data name="HomeDetailsChooseCover.Text" xml:space="preserve"><value>ジャケットを編集</value></data>
+  <data name="HomeDetailsExportCover.Text" xml:space="preserve"><value>ローカルに保存</value></data>
+  <data name="HomeDetailsReadEmbedded.Text" xml:space="preserve"><value>ファイルからメタ情報を再取得する</value></data>
+  <data name="HomeDetailsRefreshLyrics.Text" xml:space="preserve"><value>オンラインで歌詞を照合</value></data>
+  <data name="HomeDetailsExportLyrics.Text" xml:space="preserve"><value>歌詞lrcをローカルに保存する</value></data>
+  <data name="LocateCurrentTrackButton.[using:Microsoft.UI.Xaml.Automation]AutomationProperties.Name" xml:space="preserve"><value>再生中の曲を表示</value></data>
+  <data name="LocateCurrentTrackButton.[using:Microsoft.UI.Xaml.Controls]ToolTipService.ToolTip" xml:space="preserve"><value>再生中の曲を表示</value></data>
+  <data name="AnalysisTitle" xml:space="preserve"><value>バックグラウンド音楽分析</value></data>
+  <data name="AnalysisDescription" xml:space="preserve"><value>音色やリズムなどを分析して、似たスタイルの曲を見つけ、ホームのおすすめを改善します。</value></data>
+  <data name="AnalysisProgress" xml:space="preserve"><value>完了 {0} / 検出 {1} · 待機 {2} · 失敗 {3}</value></data>
+  <data name="AnalysisIdle" xml:space="preserve"><value>新しい曲を待機中</value></data>
+  <data name="AnalysisDisabled" xml:space="preserve"><value>分析は無効です</value></data>
+  <data name="AnalysisScanning" xml:space="preserve"><value>分析可能なファイルを確認中</value></data>
+  <data name="AnalysisRunning" xml:space="preserve"><value>分析中</value></data>
+  <data name="AnalysisError" xml:space="preserve"><value>分析が中断されました。後で再試行します</value></data>
+  <data name="HomeReasonAudio" xml:space="preserve"><value>音楽スタイルが似ています</value></data>
+  <data name="HomeReasonCommunity" xml:space="preserve"><value>Last.fmの類似推薦</value></data>
+  <data name="AnalysisScope" xml:space="preserve"><value>ローカルファイルと完全にキャッシュされたWebDAVの曲のみが対象です。音声はダウンロードしません。CPU 1コアの稼働率10%を目安に実行し、待機時に分析プロセスを終了します。</value></data>
+  <data name="AlbumDetailsInfoTab.Text" xml:space="preserve"><value>アルバム情報</value></data>
+  <data name="AlbumDetailsTracksTab.Text" xml:space="preserve"><value>曲目</value></data>
+  <data name="AlbumDetailsWriteFailed" xml:space="preserve"><value>{0} 個のファイルに書き込めませんでした: {1}</value></data>
+  <data name="SpectrumTab.Text" xml:space="preserve"><value>スペクトル</value></data>
+  <data name="SpectrumReset.ToolTipService.ToolTip" xml:space="preserve"><value>表示をリセット</value></data>
+  <data name="SpectrumOptions.ToolTipService.ToolTip" xml:space="preserve"><value>スペクトル設定</value></data>
+  <data name="SpectrumChannel.Header" xml:space="preserve"><value>チャンネル</value></data>
+  <data name="SpectrumCombined.Content" xml:space="preserve"><value>合成</value></data>
+  <data name="SpectrumLeft.Content" xml:space="preserve"><value>左</value></data>
+  <data name="SpectrumRight.Content" xml:space="preserve"><value>右</value></data>
+  <data name="SpectrumResolution.Header" xml:space="preserve"><value>周波数分解能（FFT）</value></data>
+  <data name="SpectrumMinimum.Header" xml:space="preserve"><value>最小レベル（dBFS）</value></data>
+  <data name="SpectrumMaximum.Header" xml:space="preserve"><value>最大レベル（dBFS）</value></data>
+  <data name="SpectrumAnalyzing" xml:space="preserve"><value>音声を解析中…</value></data>
+  <data name="SpectrumNeedsCache" xml:space="preserve"><value>表示するには音声ファイル全体のキャッシュが必要です。</value></data>
+  <data name="SpectrumFailed" xml:space="preserve"><value>この曲を解析できませんでした。再試行してください。</value></data>
+  <data name="SpectrumDownmix" xml:space="preserve"><value>ステレオダウンミックス</value></data>
+  <data name="SpectrumChart.AutomationProperties.Name" xml:space="preserve"><value>音声スペクトログラム</value></data>
+  <data name="SpectrumChart.AutomationProperties.HelpText" xml:space="preserve"><value>ホイールで時間軸、Shift+ホイールで周波数軸を拡大縮小。ドラッグで移動、左右キーで時間軸を移動、上下キーで周波数軸を拡大縮小、Homeでリセット。ダブルクリックで再生中の曲をシークします。</value></data>
+  <data name="SpectrumReset.AutomationProperties.Name" xml:space="preserve"><value>表示をリセット</value></data>
+  <data name="SpectrumOptions.AutomationProperties.Name" xml:space="preserve"><value>スペクトル設定</value></data>
+  <data name="SpectrumTransparency.ToolTipService.ToolTip" xml:space="preserve"><value>不透明モード（オフ時は低レベルを透明化）</value></data>
+  <data name="SpectrumTransparency.AutomationProperties.Name" xml:space="preserve"><value>不透明モード</value></data>
+  <data name="SpectrumInteractionHint.Text" xml:space="preserve"><value>ホイール：時間軸の拡大縮小 · Shift+ホイール：周波数軸の拡大縮小 · ドラッグ：移動</value></data>
+  <data name="HomeNoNewRecommendations" xml:space="preserve"><value>新しいおすすめはありません。お気に入りやプレイリストと同名の曲は除外します。曲を追加して再度お試しください。</value></data>
+  <data name="FolderBrowserTitle" xml:space="preserve">
+    <value>フォルダー</value>
+  </data>
+  <data name="FolderBrowserEmpty" xml:space="preserve">
+    <value>このフォルダーに曲はありません</value>
+  </data>
+  <data name="FolderBrowserEmptyHint" xml:space="preserve">
+    <value>左側のツリーでフォルダーを選択するか、音楽フォルダーを追加してください。</value>
+  </data>
+  <data name="FolderBrowserLoadError" xml:space="preserve">
+    <value>フォルダーを読み込めませんでした。再試行してください。</value>
+  </data>
+  <data name="FolderBrowserSummary" xml:space="preserve">
+    <value>{0} 曲</value>
+  </data>
+  <data name="FolderBrowserRetry" xml:space="preserve">
+    <value>再試行</value>
+  </data>
+  <data name="FolderBrowserResizePanes" xml:space="preserve">
+    <value>フォルダーと曲の領域の幅を調整</value>
+  </data>
+  <data name="SongVersions" xml:space="preserve"><value>バージョン</value></data>
+  <data name="SongVersionsAuto" xml:space="preserve"><value>自動再生では、利用可能なローカルファイル、完全にキャッシュされたバージョン、オンラインのバージョンの順に選びます。同種のバージョンでは音質が高いものを優先します。</value></data>
+  <data name="SongVersionsRemoveMissing" xml:space="preserve"><value>見つからないバージョンを削除</value></data>
+  <data name="SongVersionsManual" xml:space="preserve"><value>優先バージョンを固定中。通常再生では利用不可の場合に代替を使用します。</value></data>
+  <data name="SongVersionsPreferred" xml:space="preserve"><value>優先</value></data>
+  <data name="SongVersionsPlaying" xml:space="preserve"><value>再生中</value></data>
+  <data name="SongVersionsOwnLyrics" xml:space="preserve"><value>個別の歌詞</value></data>
+  <data name="SongVersionsMissing" xml:space="preserve"><value>ファイルなし</value></data>
+  <data name="SongVersionsOffline" xml:space="preserve"><value>オフライン</value></data>
+  <data name="SongVersionsAvailable" xml:space="preserve"><value>利用可能</value></data>
+  <data name="SongVersionsPlay" xml:space="preserve"><value>このバージョンを再生</value></data>
+  <data name="SongVersionsSetPreferred" xml:space="preserve"><value>優先に設定</value></data>
+  <data name="SongVersionsUseAuto" xml:space="preserve"><value>自動選択</value></data>
+  <data name="SongVersionsLink" xml:space="preserve"><value>既存のバージョンを関連付け</value></data>
+  <data name="SongVersionsSplit" xml:space="preserve"><value>独立した曲に分離</value></data>
+  <data name="SongVersionsUndo" xml:space="preserve"><value>前のグループ操作を元に戻す</value></data>
+  <data name="SongVersionsUseSharedLyrics" xml:space="preserve"><value>共有の歌詞を使用</value></data>
+  <data name="SongVersionsNoCandidates" xml:space="preserve"><value>タイトル・アーティスト・アルバムが一致する他の曲はありません。</value></data>
+  <data name="SongVersionsLinkDescription" xml:space="preserve"><value>一致するファイルを選択。タグと画像は個別に保持します。リマスターや別演奏は分けてください。</value></data>
+  <data name="SongVersionsMergeTitle" xml:space="preserve"><value>曲のグループ化を確認</value></data>
+  <data name="SongVersionsMergeDescription" xml:space="preserve"><value>ファイルは変更しません。お気に入りを統合し、プレイリスト位置を保持します。共有歌詞を選択し、異なる歌詞は個別・復元用に保持します。再生は継続します。</value></data>
+  <data name="SongVersionsSharedLyricsChoice" xml:space="preserve"><value>既定の共有歌詞</value></data>
+  <data name="SongVersionsLyricsTarget" xml:space="preserve"><value>現在の曲の歌詞を使用</value></data>
+  <data name="SongVersionsLyricsOther" xml:space="preserve"><value>関連付ける曲の歌詞を使用</value></data>
+  <data name="SongVersionsCollapseDuplicates" xml:space="preserve"><value>プレイリストの重複位置をまとめる（既定では保持）</value></data>
+  <data name="SongVersionsConfirm" xml:space="preserve"><value>確認</value></data>
+  <data name="SongVersionsCancel" xml:space="preserve"><value>キャンセル</value></data>
+  <data name="SongVersionsConflict" xml:space="preserve"><value>曲情報が変更されたか、バージョンが一致しません。更新して再確認してください。</value></data>
+  <data name="SongVersionsRecoveryConflict" xml:space="preserve"><value>後の変更を保護するため一括で元に戻せません。現在の情報を保持し、必要に応じて分離してください。</value></data>
+  <data name="SongVersionsNoOperation" xml:space="preserve"><value>元に戻せるグループ操作はありません。</value></data>
+  <data name="SongVersionsSaved" xml:space="preserve"><value>保存しました。</value></data>
+  <data name="SongVersionsUnavailable" xml:space="preserve"><value>このバージョン、または範囲内の全バージョンを再生できません。</value></data>
+  <data name="SongVersionsFileChanged" xml:space="preserve"><value>ファイルが変更されました。書き込みを保留しています。対象を確認してください。</value></data>
+  <data name="MusicMetadataConflict" xml:space="preserve"><value>別の操作でタグが変更されました。下書きを保持して確認してください。</value></data>
+  <data name="SongVersionsDraftHint" xml:space="preserve"><value>関連付け・分離・元に戻す操作の前に各版の下書きを保存してください。</value></data>
+  <data name="SongVersionsMergeStats" xml:space="preserve"><value>{0} 版、{1} グループがお気に入り、プレイリスト内 {2} 項目（重複 {3} 項目は任意で統合）。</value></data>
+  <data name="MusicDetailsDatabaseSaveFailed" xml:space="preserve"><value>曲の変更を保存できませんでした。曲の詳細を開き直して、もう一度お試しください。</value></data>
+  <data name="UsbExportFailed" xml:space="preserve"><value>{0} への転送中にエラーが発生しました：{1}。コピー済みのファイルは保持されます。詳細はログを確認してください。</value></data>
+  <data name="UsbExportIncomplete" xml:space="preserve"><value>転送が一部完了していません</value></data>
+  <data name="UsbExportSummary" xml:space="preserve"><value>{0}: 音声 {1}/{2} 曲を送信、未送信 {3} 曲、歌詞未完了 {4} 曲。</value></data>
+  <data name="UsbExportFailureExamples" xml:space="preserve"><value>失敗例：
+{0}
+詳細はログを確認してください。</value></data>
+  <data name="UsbExportStatusFailed" xml:space="preserve"><value>コピー済みのファイルは保持されますが、転送記録を完全に更新できませんでした。</value></data>
+  <data name="UsbExportPathConflict" xml:space="preserve"><value>転送先のパスが競合するか、ファイルの対応を確認できません。上書きを避けるためスキップしました：{0}</value></data>
+  <data name="PlaybackHdr" xml:space="preserve"><value>再生ページの HDR</value></data>
+  <data name="PlaybackHdrDescription" xml:space="preserve"><value>Windows で HDR を有効にし、シェーダー背景またはカスタム背景画像を使用する必要があります。</value></data>
+  <data name="PlaybackHdrWhite" xml:space="preserve"><value>基準白の輝度</value></data>
+  <data name="PlaybackHdrPeak" xml:space="preserve"><value>ハイライトのピーク輝度</value></data>
+  <data name="PlaybackHdrGlowAmountDescription" xml:space="preserve"><value>HDR 再生ページでは、歌詞の発光輝度の上限は、強度 0 の基準白から強度 10 の設定ピーク輝度まで直線的に変化します。上限はディスプレイのピーク輝度です。</value></data>
+  <data name="CueSharedSource" xml:space="preserve"><value>複数の CUE トラックがこの音声ファイルを使用しています。変更はライブラリに保存してください。</value></data>
+  <data name="LyricsWordAnimation.Header" xml:space="preserve">
+    <value>単語ごとのアニメーション</value>
+  </data>
+  <data name="LyricsWordAnimationAuto.Content" xml:space="preserve">
+    <value>自動</value>
+  </data>
+  <data name="LyricsWordAnimationNever.Content" xml:space="preserve">
+    <value>使用しない</value>
+  </data>
+  <data name="LyricsWordAnimationAlways.Content" xml:space="preserve">
+    <value>常に使用</value>
+  </data>
+  <data name="LyricsEdgeFeathering.Header" xml:space="preserve">
+    <value>端の歌詞をフェード</value>
+  </data>
+  <data name="LyricsFan.Header" xml:space="preserve">
+    <value>扇形の歌詞</value>
+  </data>
+  <data name="LyricsFanAngle.Header" xml:space="preserve">
+    <value>扇形の角度（°）</value>
+  </data>
+  <data name="LyricsParallaxTilt.Header" xml:space="preserve">
+    <value>パララックス傾斜</value>
+  </data>
+  <data name="LyricsTiltAuto.Header" xml:space="preserve">
+    <value>ポインターに追従</value>
+  </data>
+  <data name="LyricsTiltXAngle.Header" xml:space="preserve">
+    <value>X 軸回転（°）</value>
+  </data>
+  <data name="LyricsTiltYAngle.Header" xml:space="preserve">
+    <value>Y 軸回転（°）</value>
+  </data>
+  <data name="LyricsTiltZAngle.Header" xml:space="preserve">
+    <value>Z 軸回転（°）</value>
+  </data>
+  <data name="LyricsTiltDepth.Header" xml:space="preserve">
+    <value>遠近の深さ</value>
+  </data>
+  <data name="PlaybackLyricsWordAnimation.Text" xml:space="preserve">
+    <value>単語ごとのアニメーション</value>
+  </data>
+  <data name="PlaybackLyricsEdgeFeathering.Text" xml:space="preserve">
+    <value>端の歌詞をフェード</value>
+  </data>
+  <data name="PlaybackLyricsFan.Text" xml:space="preserve">
+    <value>扇形の歌詞</value>
+  </data>
+  <data name="PlaybackLyricsFanAngle.Text" xml:space="preserve">
+    <value>扇形の角度（°）</value>
+  </data>
+  <data name="PlaybackLyricsParallaxTilt.Text" xml:space="preserve">
+    <value>パララックス傾斜</value>
+  </data>
+  <data name="PlaybackLyricsTiltAuto.Text" xml:space="preserve">
+    <value>ポインターに追従</value>
+  </data>
+  <data name="PlaybackLyricsTiltXAngle.Text" xml:space="preserve">
+    <value>X 軸回転（°）</value>
+  </data>
+  <data name="PlaybackLyricsTiltYAngle.Text" xml:space="preserve">
+    <value>Y 軸回転（°）</value>
+  </data>
+  <data name="PlaybackLyricsTiltZAngle.Text" xml:space="preserve">
+    <value>Z 軸回転（°）</value>
+  </data>
+  <data name="PlaybackLyricsTiltDepth.Text" xml:space="preserve">
+    <value>遠近の深さ</value>
+  </data>
+  <data name="PlaybackSettingsSectionSpatial.Text" xml:space="preserve">
+    <value>空間エフェクト</value>
+  </data>
+  <data name="SongListPreparing.Text" xml:space="preserve">
+    <value>曲を準備しています…</value>
+  </data>
+  <data name="DspQuickPresetTitle" xml:space="preserve">
+    <value>クイックサウンドプリセット</value>
+  </data>
+  <data name="DspQuickPresetDescription" xml:space="preserve">
+    <value>シーンはステレオ幅、クロスフィード、コンプレッション、リバーブ、イコライザーを調整します。イコライザー付きのシーンでは専用のカーブを一時的に適用します。</value>
+  </data>
+  <data name="DspQuickPresetOriginal" xml:space="preserve">
+    <value>オリジナル</value>
+  </data>
+  <data name="DspQuickPresetWide" xml:space="preserve">
+    <value>ワイドステレオ</value>
+  </data>
+  <data name="DspQuickPresetConcertHall" xml:space="preserve">
+    <value>コンサートホール</value>
+  </data>
+  <data name="DspQuickPresetClearVocals" xml:space="preserve">
+    <value>クリアなボーカル</value>
+  </data>
+  <data name="DspQuickPresetWarmBass" xml:space="preserve">
+    <value>温かみのある低音</value>
+  </data>
+  <data name="DspQuickPresetRadio" xml:space="preserve">
+    <value>レトロラジオ</value>
+  </data>
+  <data name="DspQuickPresetClub" xml:space="preserve">
+    <value>クラブ</value>
+  </data>
+  <data name="DspQuickPresetBright" xml:space="preserve">
+    <value>明るくクリア</value>
+  </data>
+  <data name="DspSceneEqualizerMessage" xml:space="preserve">
+    <value>選択中のイコライザーカーブ: {0}。個人設定は保持されています。</value>
+  </data>
+  <data name="DspSceneUsePersonalEqualizer" xml:space="preserve">
+    <value>自分のイコライザーを使用</value>
+  </data>
+  <data name="DspQuickPresetCustom" xml:space="preserve">
+    <value>カスタム</value>
+  </data>
+  <data name="MusicSourcesRemote" xml:space="preserve">
+    <value>リモートソース</value>
+  </data>
+  <data name="MusicSourcesServerHelp" xml:space="preserve">
+    <value>サーバーのアドレスとアカウント情報を入力します。このアカウントでアクセスできる音楽を取り込みます。</value>
+  </data>
+  <data name="MusicSourcesFeiNiu" xml:space="preserve">
+    <value>FeiNiu Music</value>
+  </data>
+  <data name="MusicSourcesFeiNiuHelp" xml:space="preserve">
+    <value>FNOS NAS のアドレスとアカウントの認証情報を入力してください。サーバーのベースアドレス、または http://nas.local:5666/music/ のような音楽サービスのアドレスを使用できます。</value>
+  </data>
+  <data name="MusicSourcesServerAddress" xml:space="preserve">
+    <value>サーバーアドレス</value>
+  </data>
+  <data name="MusicSourcesTestConnection" xml:space="preserve">
+    <value>接続をテスト</value>
+  </data>
+  <data name="MusicSourcesSyncOnStartup" xml:space="preserve">
+    <value>起動後にライブラリを同期</value>
+  </data>
+  <data name="MusicSourcesTestSucceeded" xml:space="preserve">
+    <value>接続を確認しました。保存してライブラリをスキャンできます。</value>
+  </data>
+  <data name="MusicSourcesScanning" xml:space="preserve">
+    <value>ライブラリを同期中</value>
+  </data>
+  <data name="MusicSourcesRemoteAudio" xml:space="preserve">
+    <value>リモート音声</value>
+  </data>
+  <data name="MusicSourcesSaving" xml:space="preserve">
+    <value>リモートソースを保存しています…</value>
+  </data>
+  <data name="MusicSourcesSaveFailed" xml:space="preserve">
+    <value>「{0}」を保存できませんでした。ソースを追加または編集して、もう一度お試しください。</value>
+  </data>
+  <data name="MusicSourcesNameRequired" xml:space="preserve">
+    <value>ソース名を入力してください。</value>
+  </data>
+  <data name="ListeningReportEntry.Description" xml:space="preserve">
+    <value>月ごと・年ごとのリスニング履歴を振り返る</value>
+  </data>
+  <data name="ListeningReportTitle" xml:space="preserve">
+    <value>リスニングレポート</value>
+  </data>
+  <data name="ListeningReportAnnual.Content" xml:space="preserve">
+    <value>年別</value>
+  </data>
+  <data name="ListeningReportMonthly.Content" xml:space="preserve">
+    <value>月別</value>
+  </data>
+  <data name="ListeningReportYear.Header" xml:space="preserve">
+    <value>年</value>
+  </data>
+  <data name="ListeningReportMonth.Header" xml:space="preserve">
+    <value>月</value>
+  </data>
+  <data name="ListeningReportRefresh.Content" xml:space="preserve">
+    <value>更新</value>
+  </data>
+  <data name="ListeningReportExport.Content" xml:space="preserve">
+    <value>まとめ画像を出力</value>
+  </data>
+  <data name="ListeningReportGoRecent.Content" xml:space="preserve">
+    <value>記録のある最新の期間を表示</value>
+  </data>
+  <data name="ListeningReportDuration.Text" xml:space="preserve">
+    <value>有効な再生時間</value>
+  </data>
+  <data name="ListeningReportPlays.Text" xml:space="preserve">
+    <value>有効な再生回数</value>
+  </data>
+  <data name="ListeningReportDays.Text" xml:space="preserve">
+    <value>再生した日数</value>
+  </data>
+  <data name="ListeningReportTopSongs.Text" xml:space="preserve">
+    <value>よく聴いた曲</value>
+  </data>
+  <data name="ListeningReportTopArtists.Text" xml:space="preserve">
+    <value>よく聴いたアーティスト</value>
+  </data>
+  <data name="ListeningReportTopArtist.Text" xml:space="preserve">
+    <value>最も聴いたアーティスト</value>
+  </data>
+  <data name="ListeningReportHabits.Text" xml:space="preserve">
+    <value>リスニング習慣</value>
+  </data>
+  <data name="ListeningReportHabitBasis.Text" xml:space="preserve">
+    <value>再生回数は現地時間で集計します。リピート再生は期間内の各曲の2回目からカウントします。</value>
+  </data>
+  <data name="ListeningReportDistinctSongs" xml:space="preserve">
+    <value>聴いた曲数（重複なし）</value>
+  </data>
+  <data name="ListeningReportReplayShare" xml:space="preserve">
+    <value>リピート再生の割合</value>
+  </data>
+  <data name="ListeningReportLongestStreak" xml:space="preserve">
+    <value>最長連続リスニング日数</value>
+  </data>
+  <data name="ListeningReportPeakWeekday" xml:space="preserve">
+    <value>最も聴いた曜日</value>
+  </data>
+  <data name="ListeningReportPeakHour" xml:space="preserve">
+    <value>最も聴いた時間帯</value>
+  </data>
+  <data name="ListeningReportTopSongHistory" xml:space="preserve">
+    <value>期間内で最も聴いた曲を初めて再生したのは{0}で、計{1:N0}日間聴きました。</value>
+  </data>
+  <data name="ListeningReportTopAlbums.Text" xml:space="preserve">
+    <value>よく聴いたアルバム</value>
+  </data>
+  <data name="ListeningReportMonthlyArtists.Text" xml:space="preserve">
+    <value>月ごとに最も長く聴いたアーティスト</value>
+  </data>
+  <data name="ListeningReportRules.Text" xml:space="preserve">
+    <value>現在のルール：曲の 50% 以上を再生したセッションを終了後に記録します。時間は再生位置に基づき、早送りが含まれることがあります。再生は開始した日に集計します。</value>
+  </data>
+  <data name="ListeningReportPreviewDialog.Title" xml:space="preserve">
+    <value>サマリー画像のプレビュー</value>
+  </data>
+  <data name="ListeningReportPreviewDialog.PrimaryButtonText" xml:space="preserve">
+    <value>PNG を保存</value>
+  </data>
+  <data name="ListeningReportMonthTitle" xml:space="preserve">
+    <value>{0}のリスニングレポート</value>
+  </data>
+  <data name="ListeningReportYearTitle" xml:space="preserve">
+    <value>{0} 年のリスニングレポート</value>
+  </data>
+  <data name="ListeningReportInProgress" xml:space="preserve">
+    <value>集計中 · {0} から {1} まで</value>
+  </data>
+  <data name="ListeningReportFirstRecord" xml:space="preserve">
+    <value>この端末に保存された有効な再生のみを集計。最も古い記録は {0} です。</value>
+  </data>
+  <data name="ListeningReportHistoryOnly" xml:space="preserve">
+    <value>この端末に保存された有効な再生のみ</value>
+  </data>
+  <data name="ListeningReportSeconds" xml:space="preserve">
+    <value>{0:N0} 秒</value>
+  </data>
+  <data name="ListeningReportMinutes" xml:space="preserve">
+    <value>{0:N0} 分</value>
+  </data>
+  <data name="ListeningReportHoursMinutes" xml:space="preserve">
+    <value>{0:N0} 時間 {1} 分</value>
+  </data>
+  <data name="ListeningReportDaily" xml:space="preserve">
+    <value>日ごとの再生回数</value>
+  </data>
+  <data name="ListeningReportMonthlyTrend" xml:space="preserve">
+    <value>月ごとの再生回数</value>
+  </data>
+  <data name="ListeningReportPeakDay" xml:space="preserve">
+    <value>最も多く聴いた日：{0}・有効な再生 {1:N0} 回</value>
+  </data>
+  <data name="ListeningReportPeakMonth" xml:space="preserve">
+    <value>最も多く聴いた月：{0}・有効な再生 {1:N0} 回</value>
+  </data>
+  <data name="ListeningReportFuture" xml:space="preserve">
+    <value>{0}・未到来</value>
+  </data>
+  <data name="ListeningReportNoRecords" xml:space="preserve">
+    <value>{0}・保存された記録なし</value>
+  </data>
+  <data name="ListeningReportTileCount" xml:space="preserve">
+    <value>{0}・有効な再生 {1:N0} 回</value>
+  </data>
+  <data name="ListeningReportPlayOccurrences" xml:space="preserve">
+    <value>有効な再生 {0:N0} 回</value>
+  </data>
+  <data name="ListeningReportUnknownSong" xml:space="preserve">
+    <value>不明な曲</value>
+  </data>
+  <data name="ListeningReportEmpty" xml:space="preserve">
+    <value>この期間に保存された有効な再生はありません。基準を満たして終了した再生がレポートに表示されます。</value>
+  </data>
+  <data name="ListeningReportLoadFailed" xml:space="preserve">
+    <value>リスニングレポートを読み込めませんでした。更新してやり直してください。</value>
+  </data>
+  <data name="ListeningReportSaved" xml:space="preserve">
+    <value>画像を {0} に保存しました</value>
+  </data>
+  <data name="ListeningReportSaveFailed" xml:space="preserve">
+    <value>画像を保存できませんでした。もう一度お試しいただくか、別の保存先を選んでください。</value>
+  </data>
+  <data name="ListeningReportShader.Header" xml:space="preserve">
+    <value>背景シェーダー</value>
+  </data>
+  <data name="PlaybackMoreActions" xml:space="preserve">
+    <value>その他の再生オプション</value>
+  </data>
+  <data name="DspEditCorrectionCurve" xml:space="preserve">
+    <value>補正カーブを編集</value>
+  </data>
+  <data name="PlaylistOriginLabelLocal" xml:space="preserve">
+    <value>ローカル</value>
+  </data>
+  <data name="PlaylistOriginLabelRemote" xml:space="preserve">
+    <value>リモート</value>
+  </data>
+  <data name="PlaylistOriginLocal" xml:space="preserve">
+    <value>ローカルで作成</value>
+  </data>
+  <data name="PlaylistOriginJellyfin" xml:space="preserve">
+    <value>Jellyfin のプレイリスト</value>
+  </data>
+  <data name="PlaylistOriginNavidrome" xml:space="preserve">
+    <value>Navidrome のプレイリスト</value>
+  </data>
+  <data name="PlaylistOriginFeiNiu" xml:space="preserve">
+    <value>FeiNiu Music で作成</value>
+  </data>
+  <data name="PlaylistAccessibleName" xml:space="preserve">
+    <value>{0}（{1}）</value>
+  </data>
+  <data name="RemoteSyncSource" xml:space="preserve">
+    <value>メディアサーバーの接続</value>
+  </data>
+  <data name="RemoteSyncEnabled" xml:space="preserve">
+    <value>同期を有効にする</value>
+  </data>
+  <data name="RemoteSyncEnabledHelp" xml:space="preserve">
+    <value>この接続のお気に入りの曲とプレイリストを同期し、再生履歴を送信します。</value>
+  </data>
+  <data name="RemoteSyncPartialHelp" xml:space="preserve">
+    <value>現在有効な機能：{0}。同期を一度オフにしてからオンにすると、すべての機能が有効になります。</value>
+  </data>
+  <data name="RemoteSyncFavorites" xml:space="preserve">
+    <value>お気に入りの曲を同期</value>
+  </data>
+  <data name="RemoteSyncPlaylists" xml:space="preserve">
+    <value>プレイリストを同期</value>
+  </data>
+  <data name="RemoteSyncPlayback" xml:space="preserve">
+    <value>再生を報告</value>
+  </data>
+  <data name="RemoteSyncNow" xml:space="preserve">
+    <value>今すぐ同期</value>
+  </data>
+  <data name="RemoteSyncLoading" xml:space="preserve">
+    <value>設定を読み込み中…</value>
+  </data>
+  <data name="RemoteSyncNoSources" xml:space="preserve">
+    <value>同期を設定するには、「音楽ソース」で FeiNiu Music、Jellyfin、Navidrome のいずれかへの接続を追加してください。</value>
+  </data>
+  <data name="RemoteSyncOff" xml:space="preserve">
+    <value>同期はオフです。</value>
+  </data>
+  <data name="RemoteSyncBusy" xml:space="preserve">
+    <value>処理中…</value>
+  </data>
+  <data name="RemoteSyncReady" xml:space="preserve">
+    <value>同期はオンです。</value>
+  </data>
+  <data name="RemoteSyncLastSuccess" xml:space="preserve">
+    <value>最後に成功した同期 {0}</value>
+  </data>
+  <data name="RemoteSyncAuthentication" xml:space="preserve">
+    <value>このメディアサーバーに保存したログイン情報を確認してください。</value>
+  </data>
+  <data name="RemoteSyncForbidden" xml:space="preserve">
+    <value>現在のアカウントでこの操作を完了できません。</value>
+  </data>
+  <data name="RemoteSyncAccountChanged" xml:space="preserve">
+    <value>この接続は現在、別のアカウントに関連付けられています。</value>
+  </data>
+  <data name="RemoteSyncConnection" xml:space="preserve">
+    <value>メディアサーバーに接続できません。ローカルの変更は保存されています。</value>
+  </data>
+  <data name="RemoteSyncUnknown" xml:space="preserve">
+    <value>サーバーがリクエストを受信した可能性があります。要確認項目を確認してください。</value>
+  </data>
+  <data name="RemoteSyncInvalidResponse" xml:space="preserve">
+    <value>サーバーから不完全または予期しない応答が返されました。</value>
+  </data>
+  <data name="RemoteSyncRejected" xml:space="preserve">
+    <value>サーバーがリクエストを拒否しました。</value>
+  </data>
+  <data name="RemoteSyncError" xml:space="preserve">
+    <value>同期処理を完了できませんでした。</value>
+  </data>
+  <data name="RemoteSyncLocalPlaylist" xml:space="preserve">
+    <value>このデバイスのプレイリスト</value>
+  </data>
+  <data name="RemoteSyncRemotePlaylist" xml:space="preserve">
+    <value>サーバー上のプレイリスト</value>
+  </data>
+  <data name="RemoteSyncBoundPlaylistName" xml:space="preserve">
+    <value>{0}（関連付け済み）</value>
+  </data>
+  <data name="RemoteSyncReadOnlyPlaylistName" xml:space="preserve">
+    <value>{0}（読み取り専用）</value>
+  </data>
+  <data name="RemoteSyncRemotePlaylistPermissionPending" xml:space="preserve">
+    <value>{0}（編集権限は未確認）</value>
+  </data>
+  <data name="RemoteSyncPublishPlaylist" xml:space="preserve">
+    <value>サーバーに公開</value>
+  </data>
+  <data name="RemoteSyncImportPlaylist" xml:space="preserve">
+    <value>このデバイスに取り込む</value>
+  </data>
+  <data name="RemoteSyncPreviewBinding" xml:space="preserve">
+    <value>関連付けをプレビュー</value>
+  </data>
+  <data name="RemoteSyncBindingPreview" xml:space="preserve">
+    <value>このデバイス — {0}&#10;{1}&#10;&#10;サーバー — {2}&#10;{3}</value>
+  </data>
+  <data name="RemoteSyncPreviewPermissionPending" xml:space="preserve">
+    <value>サーバーで編集権限を確認できていません。リンクを確定すると、アプリが同期対象の曲の追加を試みる場合があります。</value>
+  </data>
+  <data name="RemoteSyncNoTracks" xml:space="preserve">
+    <value>曲がありません</value>
+  </data>
+  <data name="RemoteSyncUseCloudName" xml:space="preserve">
+    <value>サーバー上のプレイリスト名「{0}」を使用する</value>
+  </data>
+  <data name="RemoteSyncBindPlaylist" xml:space="preserve">
+    <value>プレイリストを関連付ける</value>
+  </data>
+  <data name="RemoteSyncDetachPlaylist" xml:space="preserve">
+    <value>関連付けを解除して両方保持</value>
+  </data>
+  <data name="RemoteSyncDeleteBoth" xml:space="preserve">
+    <value>両方のプレイリストを削除</value>
+  </data>
+  <data name="RemoteSyncDeleteBothConfirm" xml:space="preserve">
+    <value>両方のプレイリストを完全に削除しますか？
+
+ローカル：{0}
+サーバー：{1}</value>
+  </data>
+  <data name="RemoteSyncIssues" xml:space="preserve">
+    <value>同期の要確認項目</value>
+  </data>
+  <data name="RemoteSyncIssueTrack" xml:space="preserve">
+    <value>このサーバーのアカウントから曲のバージョンを選択してください。</value>
+  </data>
+  <data name="RemoteSyncIssuePlaylist" xml:space="preserve">
+    <value>両側でプレイリストが変更されました。残す変更を選択してください。</value>
+  </data>
+  <data name="RemoteSyncIssueMissing" xml:space="preserve">
+    <value>このプレイリストはサーバーの一覧に表示されなくなりました。ローカルのコピーは引き続き利用できます。</value>
+  </data>
+  <data name="RemoteSyncIssueUnknownCreate" xml:space="preserve">
+    <value>サーバーですでにプレイリストが作成された可能性があります。再試行の前に一覧を確認してください。</value>
+  </data>
+  <data name="RemoteSyncIssueUnknownPlayback" xml:space="preserve">
+    <value>サーバーが再生履歴を受信した可能性があります。この履歴は自動で再送されません。</value>
+  </data>
+  <data name="RemoteSyncIssueGeneric" xml:space="preserve">
+    <value>続行する前にこの操作を確認してください。</value>
+  </data>
+  <data name="RemoteSyncKeepLocal" xml:space="preserve">
+    <value>ローカルを保持</value>
+  </data>
+  <data name="RemoteSyncUseRemote" xml:space="preserve">
+    <value>サーバー上の内容を使用</value>
+  </data>
+  <data name="RemoteSyncRetryIssue" xml:space="preserve">
+    <value>操作を再試行</value>
+  </data>
+  <data name="RemoteSyncTrackChoice" xml:space="preserve">
+    <value>サーバー上の曲のバージョン</value>
+  </data>
+  <data name="RemoteSyncChooseTrack" xml:space="preserve">
+    <value>このバージョンを使用</value>
+  </data>
+  <data name="RemoteSyncUnavailableTrack" xml:space="preserve">
+    <value>この曲はローカルライブラリで再生できません。</value>
+  </data>
+  <data name="RemoteSyncPlaybackCounts" xml:space="preserve">
+    <value>再生報告 — 保留中 {0} · 未確認 {1} · 未送信 {2}</value>
+  </data>
+  <data name="RemoteSyncPendingPlaylistName" xml:space="preserve">
+    <value>{0}（作成の確認待ち）</value>
+  </data>
+  <data name="RemoteSyncSameName" xml:space="preserve">
+    <value>同名のプレイリスト</value>
+  </data>
+  <data name="RemoteSyncSameNameAction" xml:space="preserve">
+    <value>同名のプレイリストを同期</value>
+  </data>
+  <data name="RemoteSyncSameNameHelp" xml:space="preserve">
+    <value>両方に同じ名前のプレイリストが1つずつある場合はペアにし、確認済みの権限に従って曲を同期します。</value>
+  </data>
+  <data name="RemoteSyncSameNameResult" xml:space="preserve">
+    <value>新規連携 {0} 件、連携済み {1} 件、選択待ち {2} 組、スキップ {3} 組。</value>
+  </data>
+  <data name="RemoteSyncSameNameEmpty" xml:space="preserve">
+    <value>連携できる同名のプレイリストはありません。</value>
+  </data>
+  <data name="RemoteSyncOtherPlaylists" xml:space="preserve">
+    <value>プレイリストを管理</value>
+  </data>
+  <data name="RemoteSyncOtherPlaylistsHelp" xml:space="preserve">
+    <value>ペアを確認し、プレイリストのアップロード、インポート、手動ペアリングを行います。</value>
+  </data>
+  <data name="RemoteSyncIssueSameName" xml:space="preserve">
+    <value>同じ名前のプレイリストが複数あります。連携する 2 件を選択してください。</value>
+  </data>
+  <data name="RemoteSyncIssuesEmpty" xml:space="preserve">
+    <value>対応が必要な項目はありません。</value>
+  </data>
+  <data name="RemoteSyncIssuesCount" xml:space="preserve">
+    <value>対応が必要な項目 ({0})</value>
+  </data>
+  <data name="RemoteSyncChoosePlaylists" xml:space="preserve">
+    <value>プレイリストを選ぶ</value>
+  </data>
+  <data name="RemoteSyncReviewIssue" xml:space="preserve">
+    <value>競合を確認</value>
+  </data>
+  <data name="RemoteSyncNoTrackChoices" xml:space="preserve">
+    <value>サーバーに利用できる曲のバージョンがありません。</value>
+  </data>
+  <data name="RemoteSyncStatusHeading" xml:space="preserve">
+    <value>同期の状態</value>
+  </data>
+  <data name="RemoteSyncSetFailed" xml:space="preserve">
+    <value>同期設定を保存できませんでした。</value>
+  </data>
+  <data name="RemoteSyncIssueDelete" xml:space="preserve">
+    <value>このプレイリストが削除されたかどうかをサーバーで確認できていません。</value>
+  </data>
+  <data name="RemoteSyncIssueFavorite" xml:space="preserve">
+    <value>サーバーでお気に入りの変更を確認できていません。</value>
+  </data>
+  <data name="RemoteSyncPendingCount" xml:space="preserve">
+    <value>送信待ち ({0})</value>
+  </data>
+  <data name="RemoteSyncChooseTrackAction" xml:space="preserve">
+    <value>サーバー上のバージョンを選択</value>
+  </data>
+  <data name="RemoteSyncSameNameAwaitingPermission" xml:space="preserve">
+    <value>うち {0} 件は編集権限の確認待ちです。</value>
+  </data>
+  <data name="RemoteSyncIssueVerification" xml:space="preserve">
+    <value>サーバーで完全な編集権限を確認できていません。確認済みの変更は引き続き同期できます。</value>
+  </data>
+  <data name="SettingsSectionSync.Text" xml:space="preserve">
+    <value>同期</value>
+  </data>
+  <data name="RemoteSyncNoLocalPlaylists" xml:space="preserve">
+    <value>選べるローカルプレイリストはありません</value>
+  </data>
+  <data name="RemoteSyncNoRemotePlaylists" xml:space="preserve">
+    <value>サーバー上に選択できるプレイリストがありません</value>
+  </data>
+  <data name="RemoteSyncHeading" xml:space="preserve">
+    <value>メディアサービスの同期</value>
+  </data>
+  <data name="RemoteSyncConnectionLabel" xml:space="preserve">
+    <value>{0} · {1}</value>
+  </data>
+  <data name="RemoteSyncDisabledConnectionLabel" xml:space="preserve">
+    <value>{0} · {1}（無効）</value>
+  </data>
+  <data name="RemoteSyncConnectionDisabled" xml:space="preserve">
+    <value>この接続は「音楽ソース」で無効になっています。</value>
+  </data>
+  <data name="RemoteSyncConflictCount" xml:space="preserve">
+    <value>競合（{0} 件）</value>
+  </data>
+  <data name="RemoteSyncLastFmNotice" xml:space="preserve">
+    <value>Navidrome サーバーからも Last.fm に再生履歴を送信している場合、同じ再生が二重に記録されることがあります。</value>
+  </data>
+  <data name="RemoteSyncSharedPlaylistName" xml:space="preserve">
+    <value>{0}（共有・編集可）</value>
+  </data>
+  <data name="RemoteSyncPairedPlaylists" xml:space="preserve">
+    <value>ペア設定済み</value>
+  </data>
+  <data name="RemoteSyncPullPlaylists" xml:space="preserve">
+    <value>サーバーからプレイリストを取得</value>
+  </data>
+  <data name="RemoteSyncPullSelected" xml:space="preserve">
+    <value>選択した項目を取得</value>
+  </data>
+  <data name="RemoteSyncPullAll" xml:space="preserve">
+    <value>すべて取得</value>
+  </data>
+  <data name="RemoteSyncNoPullPlaylists" xml:space="preserve">
+    <value>取得できるサーバーのプレイリストはありません。</value>
+  </data>
+  <data name="RemoteSyncPulledPlaylists" xml:space="preserve">
+    <value>取得したプレイリスト：{0}</value>
+  </data>
+  <data name="RemoteSyncAddPlaylists" xml:space="preserve">
+    <value>追加</value>
+  </data>
+  <data name="RemoteSyncPairPlaylists" xml:space="preserve">
+    <value>手動ペアリング</value>
+  </data>
+  <data name="RemoteSyncNoPairedPlaylists" xml:space="preserve">
+    <value>この接続にはペア設定済みのプレイリストがありません。</value>
+  </data>
+  <data name="RemoteSyncPairLocalName" xml:space="preserve">
+    <value>ローカル：{0}</value>
+  </data>
+  <data name="RemoteSyncPairRemoteName" xml:space="preserve">
+    <value>サーバー：{0}</value>
+  </data>
+  <data name="RemoteSyncPairedUnavailable" xml:space="preserve">
+    <value>プレイリストを利用できません</value>
+  </data>
+  <data name="RemoteSyncCheckPlaylistCoverage" xml:space="preserve">
+    <value>曲の対応を確認</value>
+  </data>
+  <data name="RemoteSyncPlaylistCoverage" xml:space="preserve">
+    <value>ローカルの{0}件のうち、{1}件に対応する曲があり、{2}件にはありません。重複を除いた対応曲{4}曲のうち、{3}曲がサーバーのプレイリストにあります。</value>
+  </data>
+  <data name="RemoteSyncPairedHelp" xml:space="preserve">
+    <value>ペアを解除すると両方のプレイリストが残り、相互の同期が停止します。</value>
+  </data>
+  <data name="RemoteSyncPairDeleteRestricted" xml:space="preserve">
+    <value>サーバーのプレイリストを利用できないか、このアカウントに削除権限がありません。</value>
+  </data>
+  <data name="RemoteSyncPairPlaylistsHelp" xml:space="preserve">
+    <value>両側でプレイリストを1つずつ選び、曲をプレビューしてからペアにします。</value>
+  </data>
+  <data name="RemoteSyncPendingPublishHelp" xml:space="preserve">
+    <value>同期の保留項目でアップロードを確認するか、サーバーにあるプレイリストと手動でペアにしてください。</value>
+  </data>
+  <data name="OutputDeviceLabel" xml:space="preserve">
+    <value>出力デバイス</value>
+  </data>
+  <data name="OutputActualStatus" xml:space="preserve">
+    <value>実際の出力：{0}</value>
+  </data>
+  <data name="OutputWaiting" xml:space="preserve">
+    <value>再生待機中</value>
+  </data>
+  <data name="OutputDeviceNameUnavailable" xml:space="preserve">
+    <value>デバイス名不明</value>
+  </data>
+  <data name="OutputFormatUnavailable" xml:space="preserve">
+    <value>形式不明</value>
+  </data>
+  <data name="OutputWasapiExclusive" xml:space="preserve">
+    <value>WASAPI 排他</value>
+  </data>
+  <data name="OutputMixFormat" xml:space="preserve">
+    <value>ミックス {0}</value>
+  </data>
+  <data name="OutputSubmittedFormat" xml:space="preserve">
+    <value>送信 {0}</value>
+  </data>
+  <data name="OutputCarrier" xml:space="preserve">
+    <value>キャリア {0}</value>
+  </data>
+  <data name="OutputBitDepth" xml:space="preserve">
+    <value>{0} ビット</value>
+  </data>
+  <data name="OutputFloatBitDepth" xml:space="preserve">
+    <value>{0} ビット浮動小数点</value>
+  </data>
+  <data name="OutputContainerBitDepth" xml:space="preserve">
+    <value>{0}（{1} ビットコンテナー）</value>
+  </data>
+  <data name="OutputChannels" xml:space="preserve">
+    <value>{0} ch</value>
+  </data>
+  <data name="ShowAudioQualityBadges" xml:space="preserve">
+    <value>音質バッジ</value>
+  </data>
+  <data name="AudioQualityBadgeCd" xml:space="preserve">
+    <value>CD 音質</value>
+  </data>
+  <data name="AudioQualityBadgeHr" xml:space="preserve">
+    <value>ハイレゾ音源</value>
+  </data>
+  <data name="AudioQualityBadgeDsd" xml:space="preserve">
+    <value>DSD 音源</value>
+  </data>
+  <data name="AudioQualityBadgeSq" xml:space="preserve">
+    <value>標準音質のロスレス音源</value>
+  </data>
+  <data name="OutputDisconnectedDevice" xml:space="preserve">
+    <value>{0}（未接続）</value>
+  </data>
+  <data name="TaskbarShowMainWindow" xml:space="preserve">
+    <value>メインウィンドウを表示</value>
+  </data>
+  <data name="TaskbarPlaybackControls" xml:space="preserve">
+    <value>再生コントロール</value>
+  </data>
+</root>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ResourceDictionary
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:converters="using:WinUIMusicPlayer.Converters">
+    <!-- 歌库字母索引直接绑定 View，确保 View 变为 null 时也更新目标。 -->
+    <converters:CollectionViewGroupsConverter x:Key="CollectionViewGroupsConverter" />
+    <converters:BooleanNegationConverter x:Key="BooleanNegationConverter" />
+    <converters:AdvancedThumbToolTipValueConverter x:Key="AdvancedThumbToolTipValueConverter" />
+    <converters:ThicknessToDoubleConverter x:Key="ThicknessToDoubleConverter" />
+    <converters:EnumToStringConverter x:Key="EnumToStringConverter" />
+</ResourceDictionary>

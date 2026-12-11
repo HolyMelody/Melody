@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<linker>
+	<assembly fullname="Melody">
+		<!-- RemoteSync settings XAML is rooted through compiled bindings and DI; SQLite rows below are read by reflection. -->
+		<type fullname="WinUIMusicPlayer.Model.PlayListMusic" preserve="all"/>
+		<type fullname="WinUIMusicPlayer.Model.PlayList" preserve="all"/>
+		<type fullname="WinUIMusicPlayer.Services.RemoteSyncConfigurationRow" preserve="all"/>
+		<type fullname="WinUIMusicPlayer.Services.RemoteSyncFavoritePair" preserve="all"/>
+		<type fullname="WinUIMusicPlayer.Services.RemoteSyncFavoriteSong" preserve="all"/>
+		<type fullname="WinUIMusicPlayer.Services.RemoteSyncPlaylistBinding" preserve="all"/>
+		<type fullname="WinUIMusicPlayer.Services.RemoteSyncPlaylistEntry" preserve="all"/>
+		<type fullname="WinUIMusicPlayer.Services.RemoteSyncOperation" preserve="all"/>
+		<type fullname="WinUIMusicPlayer.Services.RemoteTrackCandidate" preserve="all"/>
+		<type fullname="WinUIMusicPlayer.Services.RemoteSyncService/PlaylistTrackTitle" preserve="all"/>
+		<type fullname="WinUIMusicPlayer.Services.RemoteSync.RemotePlaybackEvent" preserve="all"/>
+		<type fullname="WinUIMusicPlayer.Model.Music" preserve="all"/>
+		<type fullname="WinUIMusicPlayer.Services.MusicDatabaseService">
+			<method name="FindCueTrackAsync" />
+			<method name="GetMusicByPhysicalPathAsync" />
+		</type>
+		<type fullname="WinUIMusicPlayer.Model.WebDavSource" preserve="all"/>
+		<type fullname="WinUIMusicPlayer.Model.RemoteTrack" preserve="all"/>
+		<type fullname="WinUIMusicPlayer.Model.WebDavCacheSettings" preserve="all"/>
+		<type fullname="WinUIMusicPlayer.Model.PendingMetadataWrite" preserve="all"/>
+		<type fullname="WinUIMusicPlayer.Model.Folder" preserve="all"/>
+		<type fullname="WinUIMusicPlayer.Model.SaveEqualizer" preserve="all"/>
+		<type fullname="WinUIMusicPlayer.Model.LastPlayListState" preserve="all"/>
+		<type fullname="WinUIMusicPlayer.Model.SubFolder" preserve="all"/>
+		<type fullname="WinUIMusicPlayer.Model.UsbDeviceMusic" preserve="all"/>
+		<type fullname="WinUIMusicPlayer.Model.MusicLyrics" preserve="all"/>
+		<type fullname="WinUIMusicPlayer.Model.AutomaticLyricsRecord" preserve="all"/>
+	</assembly>
+	<!-- PlaybackHdrProbe subscribes to these existing events against the published controls assembly. -->
+	<assembly fullname="AnimatedWin2dControls">
+		<type fullname="AnimatedWin2dControls.Controls.NowPlayingCanvas">
+			<method name="add_DrawHdrForeground" />
+			<method name="remove_DrawHdrForeground" />
+			<method name="add_HdrFramePresented" />
+			<method name="remove_HdrFramePresented" />
+		</type>
+	</assembly>
+</linker>

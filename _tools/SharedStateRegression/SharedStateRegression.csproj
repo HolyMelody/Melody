@@ -1,0 +1,42 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType><TargetFramework>net11.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings><Nullable>enable</Nullable><LangVersion>preview</LangVersion>
+  </PropertyGroup>
+  <ItemGroup>
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+    <PackageReference Include="CommunityToolkit.Mvvm" Version="8.4.2" />
+    <Compile Include="../../State/DesktopLyricsState.cs" />
+    <Compile Include="../../Model/DesktopLyricsMode.cs" />
+    <Compile Include="../../State/PlaybackQueueState.cs" />
+    <Compile Include="../../Services/SettingsSaveQueue.cs" />
+    <Compile Include="../../Services/EditorSessions.cs" />
+    <Compile Include="../../State/HotKeyState.cs" />
+    <Compile Include="../../State/ShellState.cs" />
+    <Compile Include="../../Services/ApplicationTasks.cs" />
+    <Compile Include="../../Services/AppLifecycle.cs" />
+    <Compile Include="../../Helper/UsbWriterHelper.cs" />
+    <Compile Include="../../Helper/UsbExportPaths.cs" />
+    <Compile Include="../../Helper/UsbExportConflicts.cs" />
+    <Compile Include="../../Model/UsbExportResult.cs;../../Model/UsbDeviceMusic.cs;../../Services/UsbDeviceMusicPresence.cs" />
+    <PackageReference Include="sqlite-net-pcl" Version="1.11.285" />
+    <Compile Include="../../Model/UsbStorageDevice.cs;../../Model/LyricsDocument.cs" />
+    <Compile Include="../../ViewModel/StatsViewModel.cs" />
+    <Compile Include="../../Services/ShutdownCoordinator.cs" />
+    <Compile Include="../../Model/Stats/StatsSnapshot.cs" />
+    <Compile Include="../../Model/Stats/HeatmapNode.cs" />
+    <Compile Include="../../Model/Stats/HourlyActivityItem.cs" />
+    <Compile Include="../../Model/Stats/MonthLabel.cs" />
+    <Compile Include="../../Services/LibraryProjectionService.cs" />
+    <Compile Include="../../Utils/CjkStringComparer.cs" />
+    <Compile Include="../../Services/LibraryQueries.cs" />
+    <Compile Include="../../Model/MusicGroup.cs;../../Model/ObservableListUpdates.cs" />
+    <Compile Include="../../Services/SongVersionPolicy.cs" />
+    <Compile Include="../../State/LibraryState.cs" />
+    <Compile Include="../../Model/FolderLocation.cs;../../State/BrowseState.cs" />
+    <Compile Include="../../ViewModel/Pages/FolderViewModel.cs;../../Services/FolderBrowserIndex.cs;../../Model/FolderBrowserNode.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="../../Model/AdditionalMusicMetadata.cs" />
+  </ItemGroup>
+</Project>

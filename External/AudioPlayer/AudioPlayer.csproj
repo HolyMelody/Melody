@@ -1,0 +1,39 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <!-- 拼装名 = 进程名：发布产物直接部署为 Player\AudioPlayer.exe -->
+    <AssemblyName>AudioPlayer</AssemblyName>
+    <RootNamespace>AudioPlayer</RootNamespace>
+    <TargetFramework>net11.0</TargetFramework>
+    <RuntimeIdentifier>win-x64</RuntimeIdentifier>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <PublishAot>true</PublishAot>
+    <!-- 发布版不包含 EventPipe 诊断组件；需要采样时单独构建诊断版本。 -->
+    <EventSourceSupport>false</EventSourceSupport>
+    <InvariantGlobalization>true</InvariantGlobalization>
+    <Platforms>x64</Platforms>
+    <SatelliteResourceLanguages>en</SatelliteResourceLanguages>
+    <ApplicationIcon>Assets\icon.ico</ApplicationIcon>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="AudioEnhancement/Coefficients/Assets/dsp-tables.bin" LogicalName="AudioPlayer.AudioEnhancement.Coefficients.dsp-tables.bin" />
+    <Content Include="Assets\icon.ico" />
+    <None Include="..\..\Libraries\WavPack\x64\wavpackdll.dll" Link="wavpackdll.dll"
+          CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+    <None Include="..\..\Libraries\WavPack\LICENSE.txt" Link="Licenses\WavPack.txt"
+          CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="FFmpeg.AutoGen" Version="9.0.1.1" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- 与主程序共用管道分帧、版本握手和载荷序列化；两端须同步部署 -->
+    <ProjectReference Include="..\BassPlayerIpc.Shared\BassPlayerIpc.Shared.csproj" />
+  </ItemGroup>
+
+</Project>
