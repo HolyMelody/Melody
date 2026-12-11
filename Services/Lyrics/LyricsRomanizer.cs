@@ -28,6 +28,7 @@ public sealed class LyricsRomanizer : IDisposable
     private readonly string _japaneseDictionaryPath;
     private readonly IReadOnlyDictionary<LyricsLanguage, Func<string, string>>? _engines;
     private MeCabIpaDicTagger? _japaneseTagger;
+    private bool _japaneseDictionaryUnavailable;
     private bool _disposed;
 
     public LyricsRomanizer() : this(Path.Combine(AppContext.BaseDirectory, "IpaDic")) { }
@@ -126,7 +127,7 @@ public sealed class LyricsRomanizer : IDisposable
                 {
                     case LyricsLanguage.Mandarin: _ = Pinyin.Pinyin.Instance; break;
                     case LyricsLanguage.Cantonese: _ = Jyutping.Instance; break;
-                    case LyricsLanguage.Japanese: _ = GetJapaneseTagger(); break;
+                    case LyricsLanguage.Japanese: _ = TryGetJapaneseTagger(); break;
                 }
                 token.ThrowIfCancellationRequested();
             }
@@ -176,14 +177,33 @@ public sealed class LyricsRomanizer : IDisposable
         return result.ToString();
     }
 
-    private MeCabIpaDicTagger GetJapaneseTagger()
-        => _japaneseTagger ??= MeCabIpaDicTagger.Create(_japaneseDictionaryPath, []);
+    /// <summary>
+    /// The IPADIC dictionary is optional: when the dictionary folder is absent the
+    /// tagger cannot be created, so Japanese falls back to kana-only romanization
+    /// instead of failing the whole line.
+    /// </summary>
+    private MeCabIpaDicTagger? TryGetJapaneseTagger()
+    {
+        if (_japaneseTagger is not null) return _japaneseTagger;
+        if (_japaneseDictionaryUnavailable) return null;
+        try
+        {
+            _japaneseTagger = MeCabIpaDicTagger.Create(_japaneseDictionaryPath, []);
+            return _japaneseTagger;
+        }
+        catch (Exception ex) when (ex is not OperationCanceledException and not OutOfMemoryException)
+        {
+            _japaneseDictionaryUnavailable = true;
+            return null;
+        }
+    }
 
     private string RomanizeJapanese(string text)
     {
+        if (TryGetJapaneseTagger() is null) return RomanizeJapaneseKanaOnly(text);
         var result = new StringBuilder(text.Length * 2);
         int cursor = 0;
-        foreach (var node in GetJapaneseTagger().Parse(text))
+        foreach (var node in _japaneseTagger!.Parse(text))
         {
             if (string.IsNullOrEmpty(node.Surface)) continue;
             int start = text.IndexOf(node.Surface, cursor, StringComparison.Ordinal);
@@ -203,6 +223,32 @@ public sealed class LyricsRomanizer : IDisposable
             cursor = start + node.Surface.Length;
         }
         result.Append(text, cursor, text.Length - cursor);
+        return result.ToString();
+    }
+
+    /// <summary>
+    /// Dictionary-free Japanese romanization: kana runs become romaji, kanji is left
+    /// untouched so the caller marks the line as a fallback rather than guessing a
+    /// reading it cannot know.
+    /// </summary>
+    private static string RomanizeJapaneseKanaOnly(string text)
+    {
+        var result = new StringBuilder(text.Length * 2);
+        int index = 0;
+        while (index < text.Length)
+        {
+            if (!LyricsLanguagePolicy.IsKana(text[index]))
+            {
+                result.Append(text[index++]);
+                continue;
+            }
+            int start = index++;
+            while (index < text.Length && LyricsLanguagePolicy.IsKana(text[index])) index++;
+            string run = text[start..index];
+            if (start > 0 && char.IsLetterOrDigit(text[start - 1])) result.Append(' ');
+            result.Append(Kana.Kana.KanaToRomaji(run, Kana.Error.Default, true).ToStr(""));
+            if (index < text.Length && char.IsLetterOrDigit(text[index])) result.Append(' ');
+        }
         return result.ToString();
     }
 
